@@ -1,0 +1,1019 @@
+fecha,tf,ref,tipo,dir,hora,entrada,contexto,abre,stop_ext,a_poc,a_opuesto,va_ticks,barrido,cierre_en_vela,vol_rel,vwap_favor,ema_favor,poc_ov_vs_sa,x,regla,stop,objetivo
+2017-12-05,15,ov,ruptura,-1,10:00,2640.5,desequilibrio abajo,dentro,13,-16,-6,15,6,1.0,3.14,True,True,-55,32.64,B,48,60
+2017-12-08,15,ov,ruptura,1,11:00,2651.0,desequilibrio arriba,dentro,7,-18,-1,22,1,1.0,1.19,True,True,24,5.64,B,48,60
+2017-12-11,15,ov,ruptura,1,10:00,2659.0,desequilibrio arriba,dentro,17,-13,-8,9,8,0.94,5.82,True,True,20,15.64,B,48,60
+2017-12-12,15,ov,ruptura,1,11:00,2667.75,desequilibrio arriba,dentro,4,-7,-3,8,3,0.38,1.79,True,True,21,-2.3600000000000003,B,48,60
+2017-12-18,15,ov,ruptura,1,09:45,2696.75,desequilibrio arriba,dentro,22,-20,-15,19,15,0.81,28.58,True,True,57,-11.36,B,48,60
+2017-12-21,30,sa,upthrust,-1,10:00,2685.75,balance,arriba,20,5,16,18,17,0.83,,True,False,-7,-25.36,A,24,opuesto
+2017-12-27,15,ov,ruptura,-1,10:00,2687.75,desequilibrio arriba,dentro,4,-6,-1,6,1,0.6,3.93,True,True,11,12.64,B,48,60
+2017-12-27,30,sa,upthrust,-1,12:00,2686.75,desequilibrio arriba,arriba,12,1,4,6,9,0.85,4.17,True,True,11,2.6399999999999997,A,24,opuesto
+2017-12-29,15,ov,ruptura,-1,09:45,2689.25,desequilibrio arriba,dentro,20,-22,-1,35,1,0.76,18.17,True,True,41,44.64,B,48,60
+2017-12-29,30,sa,upthrust,-1,12:30,2684.75,desequilibrio arriba,arriba,9,1,4,9,3,1.0,1.18,True,True,41,2.6399999999999997,A,24,opuesto
+2018-01-03,15,ov,ruptura,1,09:45,2701.0,desequilibrio arriba,dentro,17,-14,-13,7,13,0.76,26.67,True,True,28,45.64,B,48,60
+2018-01-10,15,ov,ruptura,1,11:15,2747.5,desequilibrio abajo,dentro,11,-21,-4,35,4,0.71,1.1,True,True,-42,2.6399999999999997,B,48,60
+2018-01-11,15,ov,ruptura,1,10:00,2757.5,desequilibrio arriba,dentro,15,-15,-8,12,8,0.93,6.04,True,True,36,37.64,B,48,60
+2018-01-15,15,ov,ruptura,1,10:15,2795.25,desequilibrio arriba,dentro,6,-3,-2,11,2,1.0,1.29,True,True,45,-4.36,B,48,60
+2018-01-16,15,ov,ruptura,1,09:45,2806.25,desequilibrio arriba,dentro,25,-19,-15,16,15,1.0,20.88,True,True,73,-49.36,B,48,60
+2018-01-19,30,sa,upthrust,-1,12:00,2802.25,balance,arriba,13,9,21,23,10,0.8,1.51,True,False,-1,-25.36,A,24,opuesto
+2018-01-23,15,ov,ruptura,1,11:00,2843.0,desequilibrio arriba,dentro,17,-14,-8,30,8,0.84,1.7,True,True,52,-6.36,B,48,60
+2018-01-24,15,ov,ruptura,1,10:00,2851.0,desequilibrio arriba,dentro,20,-28,-6,26,6,0.86,7.31,True,True,15,-49.36,B,48,60
+2018-01-24,30,sa,upthrust,-1,11:30,2841.25,desequilibrio arriba,arriba,42,4,15,20,36,0.87,,True,True,15,13.64,A,24,opuesto
+2018-01-25,30,sa,upthrust,-1,10:00,2836.5,balance,arriba,55,-16,26,68,12,0.83,,True,True,34,-25.36,A,24,opuesto
+2018-01-26,15,ov,ruptura,1,10:45,2855.25,desequilibrio arriba,dentro,23,-22,-13,24,13,0.81,3.33,True,True,38,58.64,B,48,60
+2018-01-30,15,ov,ruptura,-1,11:30,2829.5,desequilibrio abajo,abajo,23,-47,-14,46,14,0.81,0.89,True,True,-86,11.64,B,48,60
+2018-01-31,30,sa,upthrust,-1,11:00,2829.0,balance,arriba,25,5,26,34,16,0.71,,True,True,23,24.64,A,24,opuesto
+2018-02-02,15,ov,ruptura,-1,10:15,2796.25,desequilibrio abajo,dentro,14,-33,-5,54,5,0.32,7.24,True,True,-72,58.64,B,48,60
+2018-02-05,15,ov,ruptura,1,10:15,2754.5,desequilibrio abajo,abajo,57,-30,-14,44,14,0.98,4.49,True,True,-191,-49.36,B,48,60
+2018-02-06,15,ov,ruptura,1,09:45,2641.25,desequilibrio abajo,dentro,210,-159,-36,220,36,0.84,11.37,True,True,-551,58.64,B,48,60
+2018-02-07,15,ov,ruptura,1,09:45,2698.5,desequilibrio arriba,dentro,72,-56,-26,82,26,0.69,18.11,True,True,185,58.64,B,48,60
+2018-02-08,15,ov,ruptura,-1,11:00,2651.0,desequilibrio abajo,arriba,45,-42,-26,82,26,0.64,3.7,True,True,-144,58.64,B,48,60
+2018-02-09,15,ov,ruptura,-1,10:45,2584.0,desequilibrio abajo,dentro,81,-104,-40,75,40,0.92,2.35,True,True,-73,58.64,B,48,60
+2018-02-12,15,ov,ruptura,-1,10:30,2628.25,desequilibrio arriba,dentro,31,-81,-28,79,28,0.48,4.55,True,True,237,-49.36,B,48,60
+2018-02-15,15,ov,ruptura,-1,10:45,2698.75,desequilibrio arriba,arriba,53,-34,-30,38,30,0.98,2.98,True,True,39,-49.36,B,48,60
+2018-02-15,30,sa,upthrust,-1,11:00,2693.0,desequilibrio arriba,arriba,76,-18,90,125,40,0.96,,True,True,39,-25.36,A,24,opuesto
+2018-02-16,15,ov,ruptura,1,12:00,2747.25,desequilibrio arriba,abajo,16,-48,-4,55,4,0.75,1.0,True,True,102,-49.36,B,48,60
+2018-02-20,15,ov,ruptura,1,09:45,2725.25,desequilibrio abajo,dentro,20,-31,-3,50,3,0.54,11.19,False,True,-90,-49.36,B,48,60
+2018-02-26,15,ov,ruptura,1,09:45,2763.0,desequilibrio arriba,dentro,25,-16,-8,34,8,0.59,27.52,True,True,137,58.64,B,48,60
+2018-02-27,15,ov,ruptura,1,10:15,2786.5,desequilibrio arriba,arriba,40,-28,-21,18,21,0.91,4.17,True,True,67,-49.36,B,48,60
+2018-02-27,30,sa,upthrust,-1,11:00,2770.0,desequilibrio arriba,arriba,71,29,65,85,50,0.82,,True,True,67,-25.36,A,24,opuesto
+2018-03-01,15,ov,ruptura,1,10:30,2719.25,desequilibrio abajo,dentro,48,-48,-10,51,10,0.98,3.48,True,True,-160,-49.36,B,48,60
+2018-03-02,15,ov,ruptura,-1,09:45,2648.25,desequilibrio abajo,dentro,63,-32,-20,80,20,0.98,11.92,True,True,-218,-49.36,B,48,60
+2018-03-06,30,sa,upthrust,-1,10:00,2725.25,balance,arriba,31,26,102,112,20,0.58,,True,True,45,-1.36,A,24,opuesto
+2018-03-07,15,ov,ruptura,1,09:45,2712.5,desequilibrio abajo,dentro,50,-36,-29,51,29,0.74,15.25,True,True,-92,58.64,B,48,60
+2018-03-12,30,sa,upthrust,-1,11:00,2788.75,desequilibrio arriba,arriba,34,17,70,83,20,0.97,,True,True,41,-25.36,A,24,opuesto
+2018-03-12,15,ov,ruptura,-1,11:00,2788.75,desequilibrio arriba,dentro,30,-24,-23,21,23,0.97,3.3,True,True,41,-16.36,B,48,60
+2018-03-13,30,sa,upthrust,-1,11:00,2793.25,balance,arriba,32,17,29,35,25,0.97,,True,True,35,27.64,A,24,opuesto
+2018-03-19,15,ov,ruptura,-1,10:15,2734.0,desequilibrio abajo,dentro,23,-30,-4,51,4,0.81,4.35,True,True,-74,58.64,B,48,60
+2018-03-22,15,ov,ruptura,-1,10:00,2686.25,desequilibrio abajo,dentro,29,-51,-6,85,6,0.97,4.26,True,True,-77,-49.36,B,48,60
+2018-03-27,15,ov,ruptura,-1,09:45,2660.75,desequilibrio arriba,dentro,42,-40,-29,33,29,0.98,21.5,True,True,43,-49.36,B,48,60
+2018-03-27,30,sa,upthrust,-1,10:30,2658.25,desequilibrio arriba,arriba,42,-7,138,156,23,0.68,,True,True,43,-25.36,A,24,opuesto
+2018-03-28,15,ov,ruptura,-1,10:45,2604.0,desequilibrio abajo,dentro,52,-28,-21,50,21,0.72,3.47,True,True,-208,-49.36,B,48,60
+2018-04-03,30,sa,upthrust,-1,10:30,2583.75,balance,arriba,24,27,118,127,14,0.36,,True,True,32,-25.36,A,24,opuesto
+2018-04-05,15,ov,ruptura,-1,09:45,2655.0,desequilibrio arriba,dentro,32,-16,-2,34,2,0.82,14.76,True,True,63,-49.36,B,48,60
+2018-04-06,15,ov,ruptura,1,09:45,2648.0,desequilibrio abajo,dentro,47,-33,-12,57,12,0.71,12.13,True,True,-72,-49.36,B,48,60
+2018-04-11,15,ov,ruptura,1,09:45,2647.0,desequilibrio abajo,dentro,35,-57,-21,63,21,0.97,10.91,True,True,-95,-21.36,B,48,60
+2018-04-16,15,ov,ruptura,1,13:00,2682.5,desequilibrio arriba,dentro,25,-35,-19,38,19,0.75,1.93,True,True,49,-14.36,B,48,60
+2018-04-17,15,ov,ruptura,1,10:45,2702.0,desequilibrio arriba,dentro,15,-16,-10,34,10,0.88,2.53,True,True,71,19.64,B,48,60
+2018-04-18,15,ov,ruptura,-1,10:15,2704.25,desequilibrio arriba,dentro,33,-38,-22,25,22,0.94,6.26,True,True,28,-49.36,B,48,60
+2018-04-24,30,sa,upthrust,-1,10:00,2676.5,balance,arriba,30,16,36,52,13,0.67,,True,True,58,34.64,A,24,opuesto
+2018-04-26,15,ov,ruptura,1,10:15,2658.75,desequilibrio arriba,dentro,34,-33,-19,32,19,0.94,5.4,True,True,80,58.64,B,48,60
+2018-04-30,15,ov,ruptura,-1,10:30,2675.0,desequilibrio arriba,abajo,22,-14,-4,18,4,0.62,4.23,True,True,38,58.64,B,48,60
+2018-05-02,15,ov,ruptura,-1,09:45,2647.5,desequilibrio arriba,dentro,16,-6,-3,26,3,0.5,18.82,False,True,74,58.64,B,48,60
+2018-05-02,30,sa,upthrust,-1,10:00,2643.25,desequilibrio arriba,arriba,33,51,62,63,31,0.91,,True,True,74,-25.36,A,24,opuesto
+2018-05-03,15,ov,ruptura,-1,09:45,2614.0,desequilibrio abajo,dentro,43,-26,-12,50,12,0.86,17.44,True,True,-104,58.64,B,48,60
+2018-05-08,15,ov,ruptura,1,11:15,2669.25,desequilibrio abajo,dentro,32,-26,-5,30,5,0.91,3.21,True,True,-57,-49.36,B,48,60
+2018-05-09,15,ov,ruptura,1,12:30,2686.0,desequilibrio arriba,dentro,28,-25,-7,46,7,0.87,2.18,True,True,68,35.64,B,48,60
+2018-05-14,15,ov,ruptura,1,10:00,2738.0,desequilibrio arriba,dentro,8,-19,-4,16,4,0.5,9.63,True,True,24,-49.36,B,48,60
+2018-05-21,15,ov,ruptura,1,09:45,2736.0,desequilibrio arriba,dentro,31,-29,-23,13,23,1.0,35.95,True,True,61,-15.36,B,48,60
+2018-05-22,30,sa,upthrust,-1,10:30,2734.5,balance,arriba,27,7,20,24,22,0.81,,True,True,20,18.64,A,24,opuesto
+2018-05-23,15,ov,ruptura,1,10:00,2714.75,desequilibrio abajo,dentro,12,-21,-1,36,1,0.61,5.47,True,True,-105,58.64,B,48,60
+2018-05-24,15,ov,ruptura,-1,09:45,2724.75,desequilibrio arriba,dentro,24,-28,-5,25,5,0.74,25.3,True,True,68,58.64,B,48,60
+2018-05-24,30,sa,upthrust,-1,10:00,2717.0,desequilibrio arriba,arriba,55,9,28,55,27,0.81,,True,True,68,26.64,A,24,opuesto
+2018-05-29,15,ov,ruptura,1,10:00,2706.75,desequilibrio abajo,dentro,31,-7,-5,45,5,0.81,4.86,True,True,-58,-49.36,B,48,60
+2018-06-04,15,ov,ruptura,1,09:45,2748.5,desequilibrio arriba,dentro,36,-21,-9,32,9,0.92,19.54,True,True,42,-9.36,B,48,60
+2018-06-06,30,sa,upthrust,-1,10:00,2751.25,desequilibrio arriba,arriba,24,11,22,24,21,0.88,,True,True,32,-25.36,A,24,opuesto
+2018-06-06,15,ov,ruptura,-1,10:00,2751.25,desequilibrio arriba,dentro,21,-21,-13,11,13,0.87,8.85,True,True,32,-49.36,B,48,60
+2018-06-07,30,sa,upthrust,-1,10:30,2775.5,desequilibrio arriba,arriba,31,-1,52,56,26,0.91,,True,True,9,10.64,A,24,opuesto
+2018-06-07,15,ov,ruptura,-1,10:30,2775.5,desequilibrio arriba,dentro,15,-10,-7,17,7,0.82,3.71,True,True,9,10.64,B,48,60
+2018-06-11,15,ov,ruptura,1,09:45,2787.5,desequilibrio arriba,dentro,19,-15,-10,20,10,0.86,23.46,True,True,50,-0.3600000000000001,B,48,60
+2018-06-13,30,sa,upthrust,-1,13:00,2791.0,balance,arriba,10,9,15,16,8,1.0,0.85,True,True,13,13.64,A,24,opuesto
+2018-06-15,15,ov,ruptura,-1,10:45,2771.0,desequilibrio abajo,dentro,11,-13,-6,27,6,0.31,3.72,True,True,-58,-49.36,B,48,60
+2018-06-19,15,ov,ruptura,1,11:30,2759.25,desequilibrio abajo,dentro,15,-50,-7,64,7,0.67,1.76,True,True,-112,27.64,B,48,60
+2018-06-20,15,ov,ruptura,-1,10:15,2771.0,desequilibrio arriba,dentro,19,-8,-1,19,1,0.75,4.88,True,True,65,-2.3600000000000003,B,48,60
+2018-06-25,15,ov,ruptura,-1,09:45,2737.0,desequilibrio abajo,dentro,38,-35,-21,20,21,0.9,19.1,True,True,-70,58.64,B,48,60
+2018-06-27,30,sa,upthrust,-1,13:00,2727.0,balance,arriba,39,6,19,32,25,1.0,1.59,True,True,6,17.64,A,24,opuesto
+2018-06-29,15,ov,ruptura,1,09:45,2737.5,desequilibrio arriba,dentro,33,-34,-15,30,15,0.86,12.02,True,True,101,-49.36,B,48,60
+2018-07-02,15,ov,ruptura,1,10:30,2711.0,desequilibrio abajo,dentro,27,-26,-2,40,2,0.96,3.02,True,True,-135,58.64,B,48,60
+2018-07-03,30,sa,upthrust,-1,12:30,2725.5,balance,arriba,29,-7,66,78,16,0.9,2.67,True,True,46,47.64,A,24,opuesto
+2018-07-05,30,sa,upthrust,-1,10:00,2725.5,balance,arriba,30,-7,66,78,17,0.97,,True,True,-11,-25.36,A,24,opuesto
+2018-07-09,15,ov,ruptura,1,09:45,2777.5,desequilibrio arriba,dentro,19,-18,-14,9,14,0.75,25.73,True,True,43,32.64,B,48,60
+2018-07-10,15,ov,ruptura,1,10:45,2797.0,desequilibrio arriba,dentro,16,-22,-13,16,13,1.0,2.19,True,True,33,-3.3600000000000003,B,48,60
+2018-07-11,15,ov,ruptura,1,09:45,2781.75,desequilibrio abajo,dentro,20,-14,-7,28,7,0.68,14.19,True,True,-69,-21.36,B,48,60
+2018-07-17,15,ov,ruptura,1,10:15,2797.5,desequilibrio abajo,dentro,9,-24,-7,21,7,0.8,4.74,True,True,-30,58.64,B,48,60
+2018-07-20,15,ov,ruptura,1,09:45,2804.75,desequilibrio abajo,dentro,12,-15,-2,29,2,0.92,9.43,True,True,-15,-7.36,B,48,60
+2018-07-23,15,ov,ruptura,1,10:15,2801.25,desequilibrio abajo,dentro,5,-5,-1,19,1,0.31,5.65,True,True,-12,23.64,B,48,60
+2018-07-25,15,ov,ruptura,1,09:45,2823.0,desequilibrio abajo,dentro,20,-18,-15,13,15,0.95,16.18,True,True,-20,58.64,B,48,60
+2018-08-02,15,ov,ruptura,1,10:00,2803.25,desequilibrio abajo,dentro,24,-33,-3,45,3,0.88,4.03,True,True,-69,58.64,B,48,60
+2018-08-07,15,ov,ruptura,1,09:45,2858.25,desequilibrio arriba,dentro,11,-9,-3,12,3,0.59,23.6,True,True,22,-0.3600000000000001,B,48,60
+2018-08-10,15,ov,ruptura,-1,10:00,2835.0,desequilibrio abajo,abajo,27,-26,-12,23,12,0.87,6.02,True,True,-70,0.6399999999999999,B,48,60
+2018-08-15,15,ov,ruptura,-1,10:00,2815.0,desequilibrio abajo,dentro,35,-41,-24,61,24,1.0,8.21,True,True,-58,-16.36,B,48,60
+2018-08-16,15,ov,ruptura,1,10:00,2836.75,desequilibrio arriba,dentro,8,-6,-3,28,3,0.47,4.09,False,True,103,58.64,B,48,60
+2018-08-22,15,ov,ruptura,1,10:15,2860.5,desequilibrio abajo,arriba,18,-23,-5,26,5,0.89,3.9,True,True,-51,13.64,B,48,60
+2018-08-28,15,ov,ruptura,-1,11:45,2896.75,desequilibrio arriba,dentro,17,-19,-9,19,9,0.76,1.77,True,True,19,-3.3600000000000003,B,48,60
+2018-08-28,30,sa,upthrust,-1,12:00,2894.75,desequilibrio arriba,arriba,25,-8,3,18,9,0.96,3.26,True,True,19,-25.36,A,24,opuesto
+2018-08-31,15,ov,ruptura,1,10:00,2900.75,desequilibrio abajo,dentro,8,-14,-3,18,3,0.58,6.15,True,True,-45,4.64,B,48,60
+2018-09-10,15,ov,ruptura,-1,10:15,2879.5,desequilibrio arriba,dentro,25,-23,-1,28,1,0.86,4.4,True,True,50,-0.3600000000000001,B,48,60
+2018-09-10,30,sa,upthrust,-1,13:00,2877.25,desequilibrio arriba,arriba,9,18,31,32,7,0.73,1.19,True,True,50,-9.36,A,24,opuesto
+2018-09-14,15,ov,ruptura,-1,10:00,2911.5,desequilibrio arriba,dentro,11,-13,-3,16,3,0.71,6.24,True,True,21,0.6399999999999999,B,48,60
+2018-09-14,30,sa,upthrust,-1,10:30,2909.75,desequilibrio arriba,arriba,10,1,13,17,5,0.43,,True,True,21,11.64,A,24,opuesto
+2018-09-21,30,sa,upthrust,-1,11:00,2939.75,balance,arriba,9,12,36,37,7,0.62,,True,True,31,23.64,A,24,opuesto
+2018-09-24,15,ov,ruptura,-1,10:15,2926.5,desequilibrio abajo,dentro,5,-4,-1,10,1,0.4,3.57,False,True,-52,3.6399999999999997,B,48,60
+2018-09-25,30,sa,upthrust,-1,10:00,2925.75,desequilibrio arriba,arriba,19,2,19,22,15,0.95,,True,True,18,17.64,A,24,opuesto
+2018-09-25,15,ov,ruptura,-1,10:00,2925.75,desequilibrio arriba,dentro,11,-16,-5,26,5,0.91,4.49,True,True,18,25.64,B,48,60
+2018-10-01,15,ov,ruptura,1,10:00,2938.5,desequilibrio arriba,dentro,8,-7,-5,18,5,0.64,6.96,True,True,72,-49.36,B,48,60
+2018-10-02,15,ov,ruptura,1,10:30,2927.75,desequilibrio abajo,arriba,12,-6,-1,25,1,0.92,2.85,True,True,-52,-0.3600000000000001,B,48,60
+2018-10-03,15,ov,ruptura,1,10:15,2943.25,desequilibrio arriba,dentro,26,-19,-14,26,14,0.96,6.98,True,True,40,-49.36,B,48,60
+2018-10-04,15,ov,ruptura,-1,10:15,2912.75,desequilibrio abajo,arriba,25,-23,-11,25,11,0.75,7.15,True,True,-87,58.64,B,48,60
+2018-10-11,15,ov,ruptura,1,10:00,2797.5,desequilibrio abajo,dentro,101,-75,-50,98,50,0.95,7.04,True,True,-260,-49.36,B,48,60
+2018-10-23,15,ov,ruptura,-1,10:15,2696.75,desequilibrio abajo,dentro,75,-88,-55,71,55,0.94,5.74,True,True,-165,-49.36,B,48,60
+2018-10-24,30,sa,upthrust,-1,10:30,2728.0,balance,arriba,37,52,137,160,13,0.82,,True,True,100,135.64,A,24,opuesto
+2018-10-26,15,ov,ruptura,-1,10:15,2647.5,desequilibrio abajo,dentro,62,-67,-22,69,22,0.62,6.44,True,True,-159,-49.36,B,48,60
+2018-10-29,30,sa,upthrust,-1,13:00,2670.75,balance,arriba,40,28,107,109,37,0.71,2.17,True,True,126,-25.36,A,24,opuesto
+2018-10-31,15,ov,ruptura,1,09:45,2716.25,desequilibrio arriba,dentro,41,-21,-5,81,5,0.89,13.62,True,True,234,58.64,B,48,60
+2018-11-02,15,ov,ruptura,-1,10:00,2748.0,desequilibrio arriba,dentro,32,-35,-10,55,10,0.79,3.52,True,True,103,58.64,B,48,60
+2018-11-02,30,sa,upthrust,-1,10:30,2734.5,desequilibrio arriba,arriba,59,14,36,61,33,0.98,,True,True,103,34.64,A,24,opuesto
+2018-11-07,15,ov,ruptura,1,10:45,2791.0,desequilibrio arriba,dentro,33,-47,-20,90,20,0.86,2.88,True,True,128,58.64,B,48,60
+2018-11-09,15,ov,ruptura,-1,09:45,2787.0,desequilibrio abajo,dentro,34,-28,-10,46,10,0.79,20.93,True,True,-53,58.64,B,48,60
+2018-11-14,30,sa,upthrust,-1,10:30,2730.75,balance,arriba,51,33,49,84,15,0.79,,True,False,69,47.64,A,24,opuesto
+2018-11-20,15,ov,ruptura,-1,10:00,2646.75,desequilibrio abajo,dentro,59,-37,-16,119,16,0.72,7.52,True,True,-154,-49.36,B,48,60
+2018-11-22,15,ov,ruptura,-1,10:30,2636.0,desequilibrio abajo,dentro,29,-28,-2,52,2,0.88,2.97,True,True,-84,11.64,B,48,60
+2018-11-23,15,ov,ruptura,-1,10:30,2634.75,desequilibrio abajo,abajo,24,-10,-1,42,1,0.82,2.69,True,True,-107,-49.36,B,48,60
+2018-11-28,15,ov,ruptura,1,12:00,2695.25,desequilibrio arriba,arriba,18,-34,-6,42,6,0.74,1.72,True,True,58,58.64,B,48,60
+2018-11-29,15,ov,ruptura,1,09:45,2737.75,desequilibrio arriba,dentro,17,-10,-1,18,1,0.76,15.99,True,True,170,-49.36,B,48,60
+2018-11-29,30,sa,upthrust,-1,10:30,2729.25,desequilibrio arriba,arriba,33,146,180,185,27,1.0,,True,True,170,-25.36,A,24,opuesto
+2018-12-03,15,ov,ruptura,-1,10:00,2787.75,desequilibrio arriba,dentro,42,-49,-34,46,34,0.77,7.26,True,True,166,-9.36,B,48,60
+2018-12-06,15,ov,ruptura,-1,10:00,2648.25,desequilibrio abajo,dentro,78,-38,-18,78,18,0.8,6.89,True,True,-178,58.64,B,48,60
+2018-12-07,15,ov,ruptura,1,09:45,2704.75,desequilibrio arriba,dentro,62,-50,-33,68,33,0.75,15.21,True,True,151,-49.36,B,48,60
+2018-12-07,30,sa,upthrust,-1,11:30,2657.25,desequilibrio arriba,arriba,101,11,71,120,51,0.83,,True,True,151,-25.36,A,24,opuesto
+2018-12-11,30,sa,upthrust,-1,12:30,2637.25,balance,arriba,65,0,123,154,33,0.78,2.78,True,True,-5,-25.36,A,24,opuesto
+2018-12-14,15,ov,ruptura,1,10:00,2635.75,desequilibrio abajo,dentro,22,-27,-8,41,8,0.72,7.7,True,True,-92,-49.36,B,48,60
+2018-12-26,15,ov,ruptura,1,10:30,2359.75,desequilibrio abajo,arriba,46,-48,-6,112,6,0.62,3.54,False,False,-289,-49.36,B,48,60
+2018-12-27,30,sa,upthrust,-1,10:30,2417.5,balance,arriba,80,146,285,312,52,0.83,,True,True,210,-25.36,A,24,opuesto
+2018-12-28,15,ov,ruptura,-1,10:30,2484.5,desequilibrio arriba,dentro,54,-79,-23,91,23,0.88,4.13,True,True,326,-49.36,B,48,60
+2018-12-31,15,ov,ruptura,-1,10:15,2499.5,desequilibrio arriba,dentro,33,-21,-9,23,9,1.0,6.41,True,True,78,58.64,B,48,60
+2018-12-31,30,sa,upthrust,-1,10:30,2499.5,desequilibrio arriba,arriba,33,57,76,79,29,0.76,,True,True,78,-25.36,A,24,opuesto
+2019-01-02,15,ov,ruptura,1,10:15,2491.5,desequilibrio abajo,dentro,72,-95,-20,116,20,0.89,5.04,True,True,-126,58.64,B,48,60
+2019-01-03,15,ov,ruptura,-1,10:15,2458.5,desequilibrio abajo,arriba,85,-71,-39,55,39,0.97,7.35,True,True,-137,-49.36,B,48,60
+2019-01-08,30,sa,upthrust,-1,10:30,2561.75,balance,arriba,54,19,66,83,36,0.76,,True,True,70,-25.36,A,24,opuesto
+2019-01-09,30,sa,upthrust,-1,11:00,2576.75,balance,arriba,38,26,68,75,30,0.54,,True,True,50,-25.36,A,24,opuesto
+2019-01-10,15,ov,ruptura,-1,09:45,2566.25,desequilibrio abajo,dentro,23,-11,-2,27,2,0.79,18.67,True,True,-63,-49.36,B,48,60
+2019-01-17,15,ov,ruptura,1,09:45,2612.75,desequilibrio abajo,dentro,30,-31,-19,28,19,0.94,18.81,True,True,-52,58.64,B,48,60
+2019-01-22,15,ov,ruptura,-1,10:00,2650.0,desequilibrio abajo,dentro,14,-17,-9,19,9,0.48,8.59,True,True,-55,58.64,B,48,60
+2019-01-23,30,sa,upthrust,-1,10:30,2641.5,balance,arriba,50,27,94,103,40,0.92,,True,False,16,92.64,A,24,opuesto
+2019-01-29,30,sa,upthrust,-1,11:00,2631.75,balance,arriba,63,-17,14,39,37,0.86,,True,True,24,-25.36,A,24,opuesto
+2019-02-05,30,sa,upthrust,-1,13:00,2724.25,balance,arriba,22,28,80,83,18,0.81,1.65,True,True,39,-25.36,A,24,opuesto
+2019-02-07,15,ov,ruptura,-1,09:45,2707.75,desequilibrio abajo,dentro,24,-21,-4,54,4,0.88,15.55,True,True,-73,58.64,B,48,60
+2019-02-11,15,ov,ruptura,-1,10:30,2708.5,desequilibrio arriba,dentro,23,-31,-2,48,2,0.76,3.03,True,True,115,-2.3600000000000003,B,48,60
+2019-02-12,15,ov,ruptura,1,09:45,2731.75,desequilibrio arriba,dentro,24,-19,-13,27,13,1.0,20.55,True,True,70,58.64,B,48,60
+2019-02-13,15,ov,ruptura,1,09:45,2759.75,desequilibrio arriba,dentro,32,-32,-21,17,21,0.82,21.58,True,True,25,-31.36,B,48,60
+2019-02-18,15,ov,ruptura,1,10:30,2778.0,desequilibrio arriba,dentro,5,-3,-1,11,1,1.0,1.54,True,True,30,-0.3600000000000001,B,48,60
+2019-02-26,15,ov,ruptura,1,09:45,2793.25,desequilibrio abajo,dentro,14,-14,-4,24,4,0.65,23.76,True,True,-78,7.64,B,48,60
+2019-02-27,15,ov,ruptura,1,09:45,2791.5,desequilibrio abajo,dentro,25,-24,-16,21,16,0.86,19.29,True,True,-48,-49.36,B,48,60
+2019-03-01,15,ov,ruptura,1,09:45,2807.0,desequilibrio arriba,dentro,15,-24,-10,32,10,0.78,22.76,True,True,58,-49.36,B,48,60
+2019-03-04,15,ov,ruptura,1,09:45,2817.25,desequilibrio arriba,dentro,13,-11,-3,17,3,0.8,23.23,True,True,39,-49.36,B,48,60
+2019-03-04,30,sa,upthrust,-1,11:00,2806.0,desequilibrio arriba,arriba,39,5,38,46,30,0.97,,True,True,39,36.64,A,24,opuesto
+2019-03-11,15,ov,ruptura,1,09:45,2761.75,desequilibrio arriba,dentro,28,-30,-11,29,11,0.84,16.5,True,True,87,58.64,B,48,60
+2019-03-12,15,ov,ruptura,1,10:30,2799.0,desequilibrio arriba,dentro,24,-16,-5,27,5,1.0,2.25,True,True,46,-14.36,B,48,60
+2019-03-19,15,ov,ruptura,1,12:00,2856.5,desequilibrio arriba,dentro,26,-24,-14,39,14,0.93,2.21,True,True,48,-49.36,B,48,60
+2019-03-20,15,ov,ruptura,-1,09:45,2830.75,desequilibrio abajo,dentro,26,-16,-12,22,12,0.66,22.07,True,True,-60,-49.36,B,48,60
+2019-04-01,15,ov,ruptura,1,10:30,2859.75,desequilibrio arriba,dentro,9,-14,-2,16,2,0.5,2.71,True,True,95,48.64,B,48,60
+2019-04-02,30,sa,upthrust,-1,12:30,2867.25,balance,arriba,16,29,42,43,14,0.75,1.59,True,True,45,-25.36,A,24,opuesto
+2019-04-03,15,ov,ruptura,-1,10:15,2878.75,desequilibrio arriba,dentro,2,-9,-2,25,2,0.06,5.75,True,True,46,1.64,B,48,60
+2019-04-10,30,sa,upthrust,-1,10:30,2884.25,balance,arriba,19,6,12,21,9,0.82,,True,True,20,-25.36,A,24,opuesto
+2019-04-11,15,ov,ruptura,-1,11:45,2887.5,desequilibrio arriba,dentro,31,-39,-27,17,27,0.77,3.19,True,True,35,-24.36,B,48,60
+2019-04-11,30,sa,upthrust,-1,12:00,2889.25,desequilibrio arriba,arriba,24,3,18,22,19,0.59,4.06,True,True,35,-17.36,A,24,opuesto
+2019-04-12,15,ov,ruptura,1,09:45,2913.5,desequilibrio arriba,dentro,22,-15,-7,49,7,0.84,15.48,True,True,58,-11.36,B,48,60
+2019-04-16,15,ov,ruptura,-1,10:45,2912.5,desequilibrio arriba,dentro,13,-26,-7,27,7,1.0,3.36,True,True,44,9.64,B,48,60
+2019-04-17,30,sa,upthrust,-1,10:00,2910.25,balance,arriba,54,-10,1,27,27,0.98,,True,True,11,-0.3600000000000001,A,24,opuesto
+2019-04-18,30,sa,upthrust,-1,10:00,2902.75,balance,arriba,30,-13,7,32,4,0.97,,True,False,-29,5.64,A,24,opuesto
+2019-04-29,15,ov,ruptura,1,09:45,2946.25,desequilibrio arriba,dentro,19,-16,-14,12,14,0.86,21.82,True,True,36,-1.36,B,48,60
+2019-04-30,15,ov,ruptura,-1,09:45,2938.75,desequilibrio abajo,dentro,13,-9,-3,14,3,0.52,19.13,False,True,-16,-38.36,B,48,60
+2019-05-01,15,ov,ruptura,-1,09:45,2952.0,desequilibrio arriba,dentro,11,-22,-8,19,8,0.77,22.78,True,True,81,58.64,B,48,60
+2019-05-02,15,ov,ruptura,1,10:15,2932.25,desequilibrio abajo,dentro,21,-30,-15,26,15,0.91,3.93,True,True,-106,-49.36,B,48,60
+2019-05-03,15,ov,ruptura,1,10:30,2933.75,desequilibrio arriba,arriba,10,-25,-2,34,2,0.56,2.31,False,True,46,58.64,B,48,60
+2019-05-06,15,ov,ruptura,1,09:45,2910.5,desequilibrio abajo,dentro,67,-52,-34,42,34,0.94,18.9,True,True,-194,58.64,B,48,60
+2019-05-17,15,ov,ruptura,1,10:30,2870.5,desequilibrio abajo,dentro,52,-53,-5,65,5,0.82,3.24,True,True,-85,58.64,B,48,60
+2019-05-21,15,ov,ruptura,1,10:45,2866.25,desequilibrio arriba,dentro,30,-31,-20,36,20,1.0,2.6,True,True,60,0.6399999999999999,B,48,60
+2019-05-23,15,ov,ruptura,-1,09:45,2821.25,desequilibrio abajo,dentro,45,-46,-29,46,29,0.92,11.8,True,True,-102,58.64,B,48,60
+2019-05-24,15,ov,ruptura,1,09:45,2840.0,desequilibrio arriba,dentro,12,-11,-4,37,4,0.58,12.31,True,True,65,-49.36,B,48,60
+2019-05-24,30,sa,upthrust,-1,11:00,2823.5,desequilibrio arriba,arriba,40,10,41,48,32,0.93,,True,True,65,-25.36,A,24,opuesto
+2019-05-29,15,ov,ruptura,-1,11:00,2782.25,desequilibrio abajo,dentro,17,-25,-1,44,1,0.89,2.01,True,True,-160,58.64,B,48,60
+2019-05-30,30,sa,upthrust,-1,12:00,2785.5,balance,arriba,15,11,39,49,4,0.52,2.26,True,True,31,-25.36,A,24,opuesto
+2019-05-31,15,ov,ruptura,-1,09:45,2754.25,desequilibrio abajo,dentro,32,-27,-8,49,8,0.78,13.2,True,True,-113,-49.36,B,48,60
+2019-06-03,15,ov,ruptura,1,10:15,2748.0,desequilibrio abajo,arriba,41,-41,-13,38,13,0.91,6.38,False,True,-62,58.64,B,48,60
+2019-06-04,15,ov,ruptura,1,10:30,2778.5,desequilibrio arriba,dentro,37,-73,-25,72,25,0.82,4.75,True,True,71,58.64,B,48,60
+2019-06-05,15,ov,ruptura,-1,11:00,2806.25,desequilibrio arriba,arriba,11,-23,-3,47,3,0.32,2.21,True,True,75,-49.36,B,48,60
+2019-06-06,15,ov,ruptura,-1,10:00,2826.0,desequilibrio arriba,dentro,24,-37,-6,39,6,0.96,4.88,True,True,51,-49.36,B,48,60
+2019-06-07,15,ov,ruptura,1,09:45,2864.0,desequilibrio arriba,dentro,38,-42,-27,32,27,0.74,9.98,True,True,97,58.64,B,48,60
+2019-06-10,15,ov,ruptura,1,09:45,2894.5,desequilibrio arriba,dentro,23,-26,-15,29,15,0.85,16.62,True,True,33,-26.36,B,48,60
+2019-06-11,30,sa,upthrust,-1,11:00,2894.75,balance,arriba,35,3,21,40,15,0.69,,True,True,10,19.64,A,24,opuesto
+2019-06-17,15,ov,ruptura,1,10:45,2900.25,desequilibrio arriba,abajo,3,-11,-1,18,1,0.17,3.35,True,True,38,-28.36,B,48,60
+2019-06-20,15,ov,ruptura,-1,12:15,2940.25,desequilibrio arriba,dentro,40,-81,-20,77,20,1.0,1.74,True,True,154,-49.36,B,48,60
+2019-06-25,15,ov,ruptura,-1,10:15,2942.0,desequilibrio abajo,arriba,15,-18,-5,25,5,0.7,4.52,True,True,-45,58.64,B,48,60
+2019-06-28,15,ov,ruptura,-1,10:00,2934.75,desequilibrio arriba,dentro,17,-13,-1,17,1,0.67,8.59,True,True,34,-49.36,B,48,60
+2019-07-01,15,ov,ruptura,-1,10:30,2970.0,desequilibrio arriba,dentro,24,-31,-10,30,10,0.92,3.38,True,True,158,12.64,B,48,60
+2019-07-03,15,ov,ruptura,1,10:45,2991.0,desequilibrio arriba,dentro,16,-21,-12,41,12,0.88,3.75,True,True,76,38.64,B,48,60
+2019-07-09,15,ov,ruptura,1,09:45,2970.75,desequilibrio abajo,dentro,21,-13,-8,18,8,0.69,15.22,True,True,-40,58.64,B,48,60
+2019-07-11,15,ov,ruptura,-1,10:15,3000.75,desequilibrio arriba,dentro,18,-13,-5,15,5,0.68,4.37,True,True,28,-7.36,B,48,60
+2019-07-11,30,sa,upthrust,-1,10:30,2999.0,desequilibrio arriba,arriba,25,8,21,29,16,0.89,,True,True,28,-25.36,A,24,opuesto
+2019-07-12,15,ov,ruptura,-1,09:45,3008.25,desequilibrio arriba,dentro,10,-11,-3,10,3,0.56,15.57,True,True,30,-36.36,B,48,60
+2019-07-15,15,ov,ruptura,-1,09:45,3017.25,desequilibrio arriba,dentro,18,-18,-3,19,3,0.68,17.62,True,True,47,3.6399999999999997,B,48,60
+2019-07-18,15,ov,ruptura,1,09:45,2983.5,desequilibrio abajo,dentro,18,-23,-4,26,4,0.63,14.8,True,True,-83,58.64,B,48,60
+2019-07-19,15,ov,ruptura,-1,11:00,3000.25,desequilibrio arriba,arriba,8,-26,-5,27,5,0.41,2.47,True,True,92,58.64,B,48,60
+2019-07-22,15,ov,ruptura,1,10:00,2989.0,desequilibrio abajo,dentro,21,-16,-8,31,8,0.91,4.88,True,True,-62,-7.36,B,48,60
+2019-07-23,15,ov,ruptura,-1,10:15,2992.0,desequilibrio arriba,dentro,14,-32,-2,33,2,0.87,4.09,True,True,50,-49.36,B,48,60
+2019-07-26,15,ov,ruptura,1,09:45,3018.75,desequilibrio arriba,dentro,23,-24,-13,15,13,0.88,18.53,True,True,27,34.64,B,48,60
+2019-07-29,30,sa,upthrust,-1,10:00,3018.25,balance,arriba,33,-3,16,44,4,0.94,,True,True,26,-17.36,A,24,opuesto
+2019-07-31,15,ov,ruptura,-1,09:45,3016.0,desequilibrio arriba,dentro,5,-9,-1,11,1,0.36,13.02,False,True,20,58.64,B,48,60
+2019-07-31,30,sa,upthrust,-1,10:30,3012.0,desequilibrio arriba,arriba,17,-5,9,20,5,0.94,,True,True,20,7.64,A,24,opuesto
+2019-08-13,15,ov,ruptura,1,09:45,2897.25,desequilibrio abajo,dentro,87,-93,-69,42,69,0.99,16.91,True,True,-89,58.64,B,48,60
+2019-08-16,15,ov,ruptura,1,10:45,2883.5,desequilibrio arriba,dentro,33,-37,-21,51,21,0.94,2.41,True,True,99,29.64,B,48,60
+2019-08-19,15,ov,ruptura,1,11:45,2927.5,desequilibrio arriba,dentro,13,-17,-6,54,6,0.75,1.23,True,True,138,-9.36,B,48,60
+2019-08-27,30,sa,upthrust,-1,11:30,2875.0,balance,arriba,45,16,43,50,37,0.83,,True,True,48,41.64,A,24,opuesto
+2019-08-29,15,ov,ruptura,1,10:00,2922.5,desequilibrio arriba,dentro,16,-27,-11,75,11,0.56,4.24,True,True,122,-49.36,B,48,60
+2019-08-30,15,ov,ruptura,-1,11:00,2929.5,desequilibrio arriba,dentro,22,-53,-2,66,2,1.0,2.19,True,True,71,58.64,B,48,60
+2019-09-03,15,ov,ruptura,1,09:45,2909.5,desequilibrio abajo,dentro,34,-13,-4,34,4,0.94,10.95,True,True,-68,-49.36,B,48,60
+2019-09-04,15,ov,ruptura,-1,10:15,2922.5,desequilibrio arriba,dentro,31,-36,-2,52,2,0.88,4.91,True,True,106,-49.36,B,48,60
+2019-09-05,15,ov,ruptura,1,10:00,2973.5,desequilibrio arriba,dentro,21,-29,-18,49,18,0.69,9.49,True,True,114,7.64,B,48,60
+2019-09-09,15,ov,ruptura,-1,09:45,2984.75,desequilibrio arriba,dentro,23,-9,-3,20,3,0.71,22.53,True,True,21,58.64,B,48,60
+2019-09-09,30,sa,upthrust,-1,10:00,2981.0,desequilibrio arriba,arriba,38,-3,11,20,28,1.0,,True,True,21,-25.36,A,24,opuesto
+2019-09-10,15,ov,ruptura,-1,09:45,2961.25,desequilibrio abajo,dentro,43,-43,-29,31,29,0.82,21.09,True,True,-51,-49.36,B,48,60
+2019-09-11,15,ov,ruptura,1,10:15,2987.0,desequilibrio arriba,dentro,19,-20,-13,22,13,0.9,3.83,True,True,83,42.64,B,48,60
+2019-09-12,15,ov,ruptura,1,10:15,3014.25,desequilibrio arriba,dentro,36,-10,-1,27,1,0.51,7.14,True,True,90,-6.36,B,48,60
+2019-09-16,15,ov,ruptura,1,09:45,3001.0,desequilibrio abajo,dentro,22,-17,-5,29,5,0.78,16.87,True,True,-78,-1.36,B,48,60
+2019-09-18,15,ov,ruptura,-1,09:45,3000.0,desequilibrio arriba,dentro,19,-16,-12,11,12,0.64,20.21,True,True,11,58.64,B,48,60
+2019-09-18,30,sa,upthrust,-1,11:00,3001.5,desequilibrio arriba,arriba,13,1,13,18,7,0.75,,False,True,11,11.64,A,24,opuesto
+2019-09-24,15,ov,ruptura,-1,10:30,2999.5,desequilibrio arriba,dentro,26,-21,-15,18,15,0.69,8.21,True,True,30,58.64,B,48,60
+2019-09-24,30,sa,upthrust,-1,11:30,2995.0,desequilibrio arriba,arriba,21,-9,20,33,7,0.87,,True,True,30,18.64,A,24,opuesto
+2019-09-27,30,sa,upthrust,-1,10:00,2978.75,balance,arriba,44,-3,26,43,26,0.83,,True,True,36,-25.36,A,24,opuesto
+2019-10-02,15,ov,ruptura,-1,09:45,2908.75,desequilibrio abajo,dentro,61,-47,-34,54,34,0.88,17.46,True,True,-83,58.64,B,48,60
+2019-10-09,30,sa,upthrust,-1,10:00,2910.5,balance,arriba,33,42,50,60,22,0.71,,True,False,58,-25.36,A,24,opuesto
+2019-10-11,15,ov,ruptura,1,09:45,2976.5,desequilibrio arriba,dentro,32,-28,-10,86,10,0.97,11.12,True,True,133,58.64,B,48,60
+2019-10-15,15,ov,ruptura,1,09:45,2980.0,desequilibrio arriba,dentro,19,-15,-5,30,5,1.0,11.07,True,True,37,58.64,B,48,60
+2019-10-16,15,ov,ruptura,-1,10:00,2987.5,desequilibrio abajo,dentro,16,-15,-1,20,1,0.79,4.3,True,True,-22,-10.36,B,48,60
+2019-10-23,15,ov,ruptura,1,09:45,2996.5,desequilibrio abajo,dentro,28,-19,-13,26,13,0.93,13.85,True,True,-78,23.64,B,48,60
+2019-10-24,15,ov,ruptura,-1,10:00,3003.25,desequilibrio arriba,arriba,30,-23,-8,23,8,0.91,9.51,True,True,51,-26.36,B,48,60
+2019-10-31,30,sa,upthrust,-1,10:00,3035.75,balance,arriba,36,13,40,58,17,1.0,,True,True,66,38.64,A,24,opuesto
+2019-11-07,15,ov,ruptura,1,09:45,3092.75,desequilibrio arriba,dentro,23,-22,-3,29,3,0.76,24.04,True,True,56,-49.36,B,48,60
+2019-11-08,15,ov,ruptura,1,12:15,3086.25,desequilibrio abajo,dentro,9,-15,-5,22,5,1.0,0.69,True,True,-41,15.64,B,48,60
+2019-11-12,15,ov,ruptura,1,09:45,3092.25,desequilibrio arriba,dentro,21,-11,-1,22,1,0.95,21.67,True,True,29,-8.36,B,48,60
+2019-11-13,15,ov,ruptura,1,10:15,3087.25,desequilibrio abajo,dentro,15,-18,-1,28,1,0.93,3.96,True,True,-31,23.64,B,48,60
+2019-11-15,15,ov,ruptura,1,10:30,3108.75,desequilibrio arriba,arriba,11,-6,-2,18,2,0.77,3.28,True,True,63,35.64,B,48,60
+2019-11-19,15,ov,ruptura,-1,09:45,3122.25,desequilibrio arriba,dentro,24,-26,-11,28,11,1.0,13.56,True,True,36,7.64,B,48,60
+2019-11-19,30,sa,upthrust,-1,10:00,3121.25,desequilibrio arriba,arriba,28,6,23,28,22,0.9,,True,True,36,21.64,A,24,opuesto
+2019-11-20,15,ov,ruptura,1,09:45,3114.0,desequilibrio abajo,dentro,7,-18,-1,23,1,0.35,12.69,False,True,-41,-49.36,B,48,60
+2019-11-22,30,sa,upthrust,-1,10:30,3104.75,desequilibrio arriba,arriba,29,10,23,26,25,0.97,,True,True,29,21.64,A,24,opuesto
+2019-11-22,15,ov,ruptura,-1,10:30,3104.75,desequilibrio arriba,dentro,20,-19,-7,16,7,0.95,3.29,True,True,29,-19.36,B,48,60
+2019-11-25,15,ov,ruptura,1,09:45,3124.5,desequilibrio arriba,dentro,22,-20,-17,7,17,0.95,23.84,True,True,43,29.64,B,48,60
+2019-11-27,15,ov,ruptura,-1,09:45,3144.5,desequilibrio arriba,dentro,6,-7,-1,17,1,0.36,19.88,False,True,41,-36.36,B,48,60
+2019-12-04,15,ov,ruptura,1,09:45,3109.25,desequilibrio arriba,dentro,33,-17,-6,62,6,0.74,13.46,True,True,98,15.64,B,48,60
+2019-12-27,15,ov,ruptura,-1,09:45,3246.5,desequilibrio arriba,dentro,19,-12,-6,18,6,0.95,23.22,True,True,52,18.64,B,48,60
+2019-12-27,30,sa,upthrust,-1,10:00,3238.5,desequilibrio arriba,arriba,51,8,24,27,47,0.96,,True,True,52,-25.36,A,24,opuesto
+2020-01-02,15,ov,ruptura,-1,10:15,3241.75,desequilibrio arriba,dentro,33,-29,-4,36,4,0.97,4.74,True,True,125,-49.36,B,48,60
+2020-01-06,15,ov,ruptura,1,10:00,3225.5,desequilibrio abajo,abajo,15,-36,-3,39,3,0.67,7.99,True,True,-83,58.64,B,48,60
+2020-01-07,15,ov,ruptura,-1,11:45,3240.0,desequilibrio arriba,abajo,18,-35,-15,30,15,0.94,0.95,False,True,65,9.64,B,48,60
+2020-01-10,15,ov,ruptura,-1,09:45,3276.5,desequilibrio arriba,dentro,29,-22,-17,13,17,0.85,16.09,True,True,36,58.64,B,48,60
+2020-01-10,30,sa,upthrust,-1,12:00,3275.0,desequilibrio arriba,arriba,13,8,23,24,11,0.63,2.98,True,True,36,21.64,A,24,opuesto
+2020-01-16,15,ov,ruptura,1,10:45,3307.25,desequilibrio arriba,dentro,7,-11,-1,30,1,0.5,2.36,True,True,56,36.64,B,48,60
+2020-01-17,15,ov,ruptura,-1,11:15,3319.25,desequilibrio arriba,dentro,23,-23,-11,25,11,1.0,1.74,True,True,71,-33.36,B,48,60
+2020-01-22,15,ov,ruptura,1,10:45,3336.75,desequilibrio arriba,dentro,10,-19,-5,20,5,0.75,1.78,True,True,43,-49.36,B,48,60
+2020-01-24,15,ov,ruptura,-1,09:45,3329.25,desequilibrio arriba,dentro,14,-15,-4,25,4,0.59,20.02,True,True,84,58.64,B,48,60
+2020-01-24,30,sa,upthrust,-1,10:30,3317.0,desequilibrio arriba,arriba,51,20,62,66,46,0.98,,True,True,84,60.64,A,24,opuesto
+2020-01-27,15,ov,ruptura,-1,10:45,3245.5,desequilibrio abajo,abajo,30,-59,-1,90,1,0.97,1.95,True,True,-137,-49.36,B,48,60
+2020-01-29,30,sa,upthrust,-1,10:00,3279.0,balance,arriba,50,6,33,54,28,0.91,,True,True,39,31.64,A,24,opuesto
+2020-01-30,15,ov,ruptura,1,09:45,3261.5,desequilibrio abajo,dentro,53,-36,-26,46,26,0.83,13.83,True,True,-131,-49.36,B,48,60
+2020-01-31,15,ov,ruptura,-1,10:15,3255.75,desequilibrio arriba,dentro,42,-85,-40,81,40,0.95,4.69,True,True,78,58.64,B,48,60
+2020-01-31,30,sa,upthrust,-1,10:30,3252.25,desequilibrio arriba,arriba,56,-21,31,79,7,0.98,,True,True,78,29.64,A,24,opuesto
+2020-02-04,15,ov,ruptura,1,10:00,3292.75,desequilibrio arriba,dentro,24,-25,-12,98,12,0.74,6.1,True,True,156,7.64,B,48,60
+2020-02-06,15,ov,ruptura,-1,09:45,3335.5,desequilibrio arriba,dentro,41,-35,-26,36,26,0.78,16.11,True,True,75,-38.36,B,48,60
+2020-02-11,15,ov,ruptura,1,10:15,3372.25,desequilibrio arriba,arriba,34,-43,-31,22,31,0.97,4.35,True,True,98,-49.36,B,48,60
+2020-02-18,15,ov,ruptura,1,09:45,3372.0,desequilibrio abajo,dentro,21,-17,-1,29,1,0.71,20.58,True,True,-44,-49.36,B,48,60
+2020-02-24,15,ov,ruptura,-1,10:30,3245.25,desequilibrio abajo,abajo,59,-212,-30,200,30,0.95,1.99,True,True,-165,58.64,B,48,60
+2020-02-27,15,ov,ruptura,-1,11:30,3051.0,desequilibrio abajo,abajo,75,-72,-16,137,16,0.97,1.41,False,True,-213,58.64,B,48,60
+2020-02-28,15,ov,ruptura,-1,10:00,2874.0,desequilibrio abajo,abajo,148,-236,-113,179,113,0.81,4.73,True,True,-439,58.64,B,48,60
+2020-03-03,15,ov,ruptura,-1,10:00,3057.75,desequilibrio arriba,dentro,66,-78,-36,106,36,0.6,3.27,True,True,235,-49.36,B,48,60
+2020-03-03,30,sa,upthrust,-1,11:30,3031.25,desequilibrio arriba,arriba,296,51,290,315,270,0.9,,True,True,235,-25.36,A,24,opuesto
+2020-03-09,15,ov,ruptura,-1,12:30,2804.75,desequilibrio abajo,abajo,103,-57,-57,50,57,0.97,1.2,False,True,-458,58.64,B,48,60
+2020-03-10,30,sa,upthrust,-1,11:00,2780.0,desequilibrio arriba,arriba,153,82,209,280,81,0.99,,True,True,234,-25.36,A,24,opuesto
+2020-03-10,15,ov,ruptura,-1,11:00,2780.0,desequilibrio arriba,dentro,106,-152,-80,264,80,0.98,2.49,True,True,234,-49.36,B,48,60
+2020-03-13,30,sa,upthrust,-1,10:00,2547.25,balance,arriba,308,192,242,285,264,0.86,,True,True,331,-25.36,A,24,opuesto
+2020-03-18,15,ov,ruptura,-1,11:00,2385.0,desequilibrio abajo,abajo,171,-34,-34,158,34,0.97,2.01,True,True,-326,58.64,B,48,60
+2020-03-25,30,sa,upthrust,-1,10:00,2420.75,balance,arriba,262,189,249,252,258,0.96,,True,True,177,-25.36,A,24,opuesto
+2020-04-01,15,ov,ruptura,1,11:15,2505.0,desequilibrio abajo,dentro,39,-90,-4,130,4,0.67,1.6,True,True,-448,-49.36,B,48,60
+2020-04-06,15,ov,ruptura,1,10:00,2596.25,desequilibrio arriba,dentro,87,-83,-38,124,38,0.9,9.13,True,True,388,58.64,B,48,60
+2020-04-08,15,ov,ruptura,1,10:30,2676.5,desequilibrio abajo,arriba,60,-151,-37,149,37,0.94,2.41,True,True,-353,58.64,B,48,60
+2020-04-13,15,ov,ruptura,-1,10:30,2732.25,desequilibrio abajo,arriba,53,-55,-1,141,1,0.64,4.41,True,True,-136,58.64,B,48,60
+2020-04-14,15,ov,ruptura,1,11:45,2813.75,desequilibrio arriba,arriba,34,-82,-30,84,30,0.85,1.37,False,True,255,58.64,B,48,60
+2020-04-16,30,sa,upthrust,-1,10:00,2765.5,balance,arriba,119,-29,27,81,64,0.95,,True,True,81,25.64,A,24,opuesto
+2020-04-21,15,ov,ruptura,-1,11:00,2738.75,desequilibrio abajo,dentro,73,-70,-39,182,39,0.96,2.91,True,True,-241,58.64,B,48,60
+2020-04-27,15,ov,ruptura,1,11:30,2864.25,desequilibrio arriba,dentro,34,-31,-14,68,14,0.94,1.65,True,True,260,58.64,B,48,60
+2020-04-29,15,ov,ruptura,1,10:00,2918.0,desequilibrio arriba,dentro,41,-89,-15,123,15,0.98,3.33,True,True,93,58.64,B,48,60
+2020-05-01,15,ov,ruptura,-1,11:45,2832.5,desequilibrio abajo,dentro,16,-43,-6,107,6,0.88,1.39,True,True,-256,58.64,B,48,60
+2020-05-04,15,ov,ruptura,1,10:15,2809.5,desequilibrio abajo,dentro,34,-43,-10,67,10,0.7,3.49,True,True,-96,58.64,B,48,60
+2020-05-05,15,ov,ruptura,1,09:45,2868.5,desequilibrio arriba,dentro,39,-26,-18,69,18,0.76,8.52,True,True,211,58.64,B,48,60
+2020-05-07,30,sa,upthrust,-1,11:00,2872.75,balance,arriba,42,49,80,85,36,0.82,,True,False,61,-25.36,A,24,opuesto
+2020-05-08,15,ov,ruptura,-1,09:45,2902.0,desequilibrio arriba,dentro,37,-35,-10,40,10,0.59,11.12,True,True,123,-49.36,B,48,60
+2020-05-13,15,ov,ruptura,-1,11:45,2822.25,desequilibrio abajo,dentro,70,-132,-46,123,46,0.93,2.06,True,True,-261,58.64,B,48,60
+2020-05-18,15,ov,ruptura,1,10:45,2938.5,desequilibrio arriba,dentro,36,-38,-19,198,19,0.9,1.99,True,True,376,58.64,B,48,60
+2020-05-25,15,ov,ruptura,1,10:30,2987.0,desequilibrio arriba,dentro,9,-25,-3,92,3,0.89,1.07,True,True,180,8.64,B,48,60
+2020-05-26,15,ov,ruptura,-1,11:45,2998.75,desequilibrio arriba,dentro,30,-35,-15,56,15,0.97,1.61,True,True,287,-49.36,B,48,60
+2020-05-27,15,ov,ruptura,-1,09:45,3010.75,desequilibrio arriba,dentro,34,-67,-10,76,10,0.62,9.78,True,True,76,58.64,B,48,60
+2020-05-28,15,ov,ruptura,1,10:45,3047.25,desequilibrio arriba,dentro,37,-31,-1,45,1,0.92,2.11,True,True,170,58.64,B,48,60
+2020-06-02,30,sa,upthrust,-1,11:30,3054.25,balance,arriba,28,3,43,55,15,0.51,,True,True,56,-25.36,A,24,opuesto
+2020-06-11,15,ov,ruptura,-1,09:45,3093.75,desequilibrio abajo,dentro,41,-107,-5,210,5,0.56,4.24,True,True,-275,-49.36,B,48,60
+2020-06-12,30,sa,upthrust,-1,10:30,3046.75,balance,arriba,95,214,237,257,74,0.99,,True,True,235,235.64,A,24,opuesto
+2020-06-15,15,ov,ruptura,1,10:15,2994.0,desequilibrio abajo,dentro,61,-111,-10,149,10,0.77,3.68,True,True,-240,-49.36,B,48,60
+2020-06-19,15,ov,ruptura,-1,12:15,3098.75,desequilibrio arriba,arriba,74,-143,-42,115,42,0.99,1.8,True,True,133,58.64,B,48,60
+2020-06-24,15,ov,ruptura,-1,10:00,3076.5,desequilibrio abajo,dentro,95,-76,-32,118,32,0.96,7.59,True,True,-149,58.64,B,48,60
+2020-06-26,15,ov,ruptura,-1,09:45,3046.75,desequilibrio arriba,dentro,67,-100,-57,58,57,0.97,12.89,True,True,117,58.64,B,48,60
+2020-06-26,30,sa,upthrust,-1,10:00,3051.25,desequilibrio arriba,arriba,49,35,127,128,47,0.63,,True,True,117,125.64,A,24,opuesto
+2020-07-06,15,ov,ruptura,-1,10:30,3159.25,desequilibrio arriba,dentro,19,-22,-1,47,1,0.51,4.69,True,True,117,-49.36,B,48,60
+2020-07-08,15,ov,ruptura,1,09:45,3153.75,desequilibrio abajo,dentro,55,-54,-33,44,33,0.98,10.71,True,True,-110,-49.36,B,48,60
+2020-07-09,30,sa,upthrust,-1,10:30,3150.25,desequilibrio arriba,arriba,52,38,63,83,31,0.69,,True,True,79,61.64,A,24,opuesto
+2020-07-09,15,ov,ruptura,-1,10:30,3150.25,desequilibrio arriba,arriba,24,-41,-23,43,23,0.5,5.41,True,True,79,58.64,B,48,60
+2020-07-13,15,ov,ruptura,1,10:15,3204.0,desequilibrio arriba,dentro,53,-15,-7,46,7,0.91,5.44,True,True,99,58.64,B,48,60
+2020-07-14,15,ov,ruptura,-1,10:00,3137.75,desequilibrio abajo,abajo,49,-84,-38,63,38,0.39,7.87,False,True,-235,58.64,B,48,60
+2020-07-15,15,ov,ruptura,1,10:30,3224.0,desequilibrio arriba,dentro,46,-57,-1,97,1,0.96,2.21,True,True,186,-49.36,B,48,60
+2020-07-16,15,ov,ruptura,-1,11:45,3193.5,desequilibrio abajo,dentro,26,-19,-3,45,3,0.96,1.18,True,True,-77,-49.36,B,48,60
+2020-07-17,30,sa,upthrust,-1,10:30,3200.25,balance,arriba,58,15,25,37,45,0.83,,True,True,25,-25.36,A,24,opuesto
+2020-07-21,15,ov,ruptura,-1,10:30,3257.25,desequilibrio arriba,dentro,38,-42,-10,47,10,0.76,3.61,True,True,156,58.64,B,48,60
+2020-07-22,15,ov,ruptura,1,09:45,3253.75,desequilibrio abajo,dentro,36,-33,-6,87,6,0.88,10.76,True,True,-73,58.64,B,48,60
+2020-07-23,15,ov,ruptura,-1,10:15,3260.25,desequilibrio arriba,abajo,42,-63,-28,69,28,0.84,4.63,True,True,75,58.64,B,48,60
+2020-07-23,30,sa,upthrust,-1,12:30,3257.25,desequilibrio arriba,arriba,37,0,33,47,22,0.72,2.39,True,True,75,31.64,A,24,opuesto
+2020-07-30,15,ov,ruptura,-1,10:00,3200.25,desequilibrio abajo,dentro,75,-105,-45,71,45,0.92,4.81,True,True,-85,-49.36,B,48,60
+2020-07-31,15,ov,ruptura,-1,09:45,3245.75,desequilibrio arriba,dentro,60,-47,-28,34,28,0.82,18.23,True,True,90,58.64,B,48,60
+2020-07-31,30,sa,upthrust,-1,10:30,3226.25,desequilibrio arriba,arriba,85,-35,33,107,10,0.88,,True,True,90,-25.36,A,24,opuesto
+2020-08-05,15,ov,ruptura,1,11:15,3322.0,desequilibrio arriba,dentro,18,-18,-2,56,2,0.77,2.72,True,True,101,-0.3600000000000001,B,48,60
+2020-08-10,15,ov,ruptura,1,09:45,3354.5,desequilibrio arriba,dentro,22,-19,-9,29,9,0.91,16.81,True,True,27,-49.36,B,48,60
+2020-08-11,15,ov,ruptura,-1,10:15,3357.5,desequilibrio arriba,dentro,28,-42,-17,66,17,0.69,6.51,True,True,66,-49.36,B,48,60
+2020-08-20,15,ov,ruptura,1,10:00,3366.5,desequilibrio abajo,dentro,24,-32,-18,42,18,0.92,4.95,True,True,-129,58.64,B,48,60
+2020-08-26,15,ov,ruptura,1,10:00,3446.0,desequilibrio arriba,arriba,21,-12,-2,18,2,0.87,6.29,True,True,52,58.64,B,48,60
+2020-08-27,30,sa,upthrust,-1,13:00,3469.5,balance,arriba,64,9,46,81,28,0.77,3.24,True,True,22,-25.36,A,24,opuesto
+2020-08-31,15,ov,ruptura,-1,11:15,3503.75,desequilibrio arriba,abajo,16,-48,-4,66,4,0.83,1.58,False,True,95,-11.36,B,48,60
+2020-08-31,30,sa,upthrust,-1,11:30,3494.0,desequilibrio arriba,arriba,55,8,45,52,47,0.78,,True,True,95,-25.36,A,24,opuesto
+2020-09-02,15,ov,ruptura,-1,10:00,3536.75,desequilibrio arriba,dentro,35,-42,-10,57,10,0.83,8.42,True,True,153,-49.36,B,48,60
+2020-09-14,15,ov,ruptura,1,09:45,3371.25,desequilibrio arriba,dentro,53,-35,-9,58,9,0.93,17.03,True,True,126,58.64,B,48,60
+2020-09-17,15,ov,ruptura,1,10:15,3350.75,desequilibrio abajo,dentro,58,-38,-16,101,16,0.71,5.16,True,True,-247,-49.36,B,48,60
+2020-09-18,30,sa,upthrust,-1,10:00,3340.75,balance,arriba,67,59,77,100,43,0.66,,True,True,103,-25.36,A,24,opuesto
+2020-09-22,15,ov,ruptura,1,10:30,3288.25,desequilibrio arriba,arriba,29,-38,-11,64,11,0.97,3.08,True,True,155,-49.36,B,48,60
+2020-09-23,30,sa,upthrust,-1,11:00,3291.0,balance,arriba,32,30,85,106,10,0.57,,True,True,100,83.64,A,24,opuesto
+2020-09-24,15,ov,ruptura,1,10:15,3239.25,desequilibrio abajo,abajo,72,-55,-19,81,19,0.84,5.49,True,True,-282,-49.36,B,48,60
+2020-09-28,15,ov,ruptura,1,10:30,3340.5,desequilibrio arriba,dentro,30,-35,-14,132,14,0.55,4.47,True,True,175,-49.36,B,48,60
+2020-10-01,30,sa,upthrust,-1,10:00,3368.0,balance,arriba,79,29,99,116,61,0.94,,True,True,80,-25.36,A,24,opuesto
+2020-10-02,15,ov,ruptura,1,09:45,3338.0,desequilibrio abajo,dentro,107,-92,-36,90,36,0.81,10.69,True,True,-223,58.64,B,48,60
+2020-10-05,15,ov,ruptura,1,09:45,3369.0,desequilibrio arriba,dentro,35,-34,-19,35,19,0.79,16.36,True,True,40,58.64,B,48,60
+2020-10-06,30,sa,upthrust,-1,10:00,3394.0,balance,arriba,36,40,74,86,23,0.73,,True,False,39,-25.36,A,24,opuesto
+2020-10-08,15,ov,ruptura,1,10:00,3431.5,desequilibrio arriba,dentro,35,-15,-7,46,7,0.94,5.04,True,True,132,-49.36,B,48,60
+2020-10-09,15,ov,ruptura,1,11:00,3456.25,desequilibrio arriba,arriba,10,-21,-3,25,3,0.69,1.52,True,True,69,58.64,B,48,60
+2020-10-16,15,ov,ruptura,1,10:00,3491.75,desequilibrio arriba,dentro,34,-27,-4,55,4,0.89,4.58,True,True,123,58.64,B,48,60
+2020-10-22,15,ov,ruptura,1,09:45,3449.25,desequilibrio arriba,dentro,24,-91,-19,108,19,0.92,0.23,True,True,68,-49.36,B,48,60
+2020-10-26,15,ov,ruptura,-1,10:45,3410.0,desequilibrio abajo,dentro,25,-27,-9,71,9,0.55,4.93,True,True,-148,58.64,B,48,60
+2020-11-03,15,ov,ruptura,1,10:00,3353.75,desequilibrio arriba,dentro,63,-61,-16,110,16,0.9,7.06,True,True,145,58.64,B,48,60
+2020-11-10,15,ov,ruptura,-1,09:45,3525.5,desequilibrio abajo,dentro,77,-36,-20,90,20,0.82,11.34,True,True,-258,-49.36,B,48,60
+2020-11-16,15,ov,ruptura,-1,10:00,3605.25,desequilibrio arriba,dentro,28,-28,-6,55,6,0.44,5.2,True,True,220,-49.36,B,48,60
+2020-11-20,30,sa,upthrust,-1,10:30,3568.25,balance,arriba,18,35,92,101,8,0.4,,True,True,68,-25.36,A,24,opuesto
+2020-11-24,15,ov,ruptura,-1,09:45,3597.0,desequilibrio arriba,dentro,30,-25,-7,30,7,0.74,15.88,True,True,113,-49.36,B,48,60
+2020-11-26,30,sa,upthrust,-1,11:00,3626.75,balance,arriba,12,2,22,28,5,0.39,,True,True,19,20.64,A,24,opuesto
+2020-11-27,30,sa,upthrust,-1,12:30,3627.75,balance,arriba,32,6,26,28,29,0.97,2.43,True,True,43,-25.36,A,24,opuesto
+2020-12-01,15,ov,ruptura,1,10:00,3662.5,desequilibrio arriba,dentro,19,-14,-2,45,2,0.67,6.5,True,True,169,58.64,B,48,60
+2020-12-02,15,ov,ruptura,-1,09:45,3644.5,desequilibrio abajo,dentro,35,-22,-14,31,14,0.92,21.4,True,True,-72,-49.36,B,48,60
+2020-12-08,15,ov,ruptura,1,09:45,3684.5,desequilibrio abajo,dentro,33,-33,-6,35,6,1.0,14.57,True,True,-70,58.64,B,48,60
+2020-12-09,30,sa,upthrust,-1,10:30,3703.25,balance,arriba,21,6,72,86,6,0.34,,True,True,29,70.64,A,24,opuesto
+2020-12-14,15,ov,ruptura,1,09:45,3687.25,desequilibrio arriba,dentro,45,-56,-30,39,30,0.96,19.73,True,True,96,-49.36,B,48,60
+2020-12-16,15,ov,ruptura,-1,09:45,3684.5,desequilibrio arriba,dentro,29,-46,-23,41,23,0.68,14.95,True,True,44,-49.36,B,48,60
+2020-12-16,30,sa,upthrust,-1,10:00,3688.0,desequilibrio arriba,arriba,15,12,101,103,12,0.34,,False,True,44,-25.36,A,24,opuesto
+2020-12-17,15,ov,ruptura,-1,10:15,3707.0,desequilibrio arriba,dentro,17,-18,-1,38,1,0.8,4.51,True,True,81,-18.36,B,48,60
+2020-12-28,15,ov,ruptura,1,10:30,3726.5,desequilibrio arriba,dentro,25,-36,-1,65,1,0.89,4.35,True,True,92,7.64,B,48,60
+2020-12-29,15,ov,ruptura,-1,10:00,3731.75,desequilibrio arriba,dentro,51,-53,-32,25,32,0.77,11.61,True,True,71,58.64,B,48,60
+2020-12-29,30,sa,upthrust,-1,12:30,3727.0,desequilibrio arriba,arriba,22,-1,10,26,5,0.6,2.04,True,True,71,8.64,A,24,opuesto
+2021-01-04,30,sa,upthrust,-1,10:00,3740.5,balance,arriba,79,-27,66,116,28,0.83,,True,True,63,64.64,A,24,opuesto
+2021-01-08,15,ov,ruptura,1,09:45,3814.5,desequilibrio arriba,dentro,34,-19,-6,34,6,0.8,18.2,True,True,62,-49.36,B,48,60
+2021-01-08,30,sa,upthrust,-1,10:30,3793.75,desequilibrio arriba,arriba,85,-2,17,41,60,0.97,,True,True,62,-25.36,A,24,opuesto
+2021-01-15,15,ov,ruptura,-1,10:15,3757.5,desequilibrio abajo,dentro,83,-79,-46,46,46,0.79,8.19,True,True,-127,58.64,B,48,60
+2021-01-19,15,ov,ruptura,-1,12:30,3783.75,desequilibrio arriba,dentro,10,-21,-2,31,2,0.75,0.54,False,False,76,-49.36,B,48,60
+2021-01-22,15,ov,ruptura,1,10:00,3833.25,desequilibrio abajo,dentro,25,-45,-11,60,11,0.8,6.46,True,True,-117,20.64,B,48,60
+2021-01-26,30,sa,upthrust,-1,11:00,3848.5,balance,arriba,25,2,112,121,15,0.73,,True,False,14,27.64,A,24,opuesto
+2021-01-27,15,ov,ruptura,-1,09:45,3768.5,desequilibrio abajo,dentro,154,-135,-90,170,90,0.96,13.42,True,True,-191,-49.36,B,48,60
+2021-01-29,15,ov,ruptura,-1,11:15,3738.75,desequilibrio abajo,dentro,95,-103,-1,134,1,0.97,1.71,True,True,-187,58.64,B,48,60
+2021-02-01,30,sa,upthrust,-1,10:00,3729.0,balance,arriba,74,81,153,178,48,0.61,,True,True,124,-25.36,A,24,opuesto
+2021-02-02,15,ov,ruptura,1,09:45,3807.75,desequilibrio arriba,dentro,36,-40,-22,68,22,0.73,18.16,True,True,105,58.64,B,48,60
+2021-02-05,15,ov,ruptura,-1,10:15,3872.25,desequilibrio arriba,dentro,24,-43,-2,51,2,0.77,4.06,True,True,109,-49.36,B,48,60
+2021-02-08,15,ov,ruptura,1,09:45,3898.0,desequilibrio arriba,dentro,15,-7,-1,30,1,0.74,21.69,True,True,63,23.64,B,48,60
+2021-02-09,15,ov,ruptura,-1,11:15,3900.25,desequilibrio arriba,abajo,15,-30,-5,35,5,0.61,1.97,True,True,38,-49.36,B,48,60
+2021-02-10,15,ov,ruptura,-1,10:30,3897.25,desequilibrio arriba,arriba,73,-87,-69,36,69,0.72,13.02,True,True,52,58.64,B,48,60
+2021-02-11,30,sa,upthrust,-1,10:00,3907.5,balance,arriba,53,27,62,74,40,0.96,,True,True,57,-25.36,A,24,opuesto
+2021-02-15,15,ov,ruptura,1,09:45,3950.25,desequilibrio arriba,dentro,14,-13,-8,18,8,1.0,2.57,True,True,121,-0.3600000000000001,B,48,60
+2021-02-16,15,ov,ruptura,-1,10:00,3940.25,desequilibrio arriba,abajo,20,-43,-13,47,13,0.9,4.81,True,True,137,58.64,B,48,60
+2021-02-19,30,sa,upthrust,-1,12:30,3913.0,balance,arriba,35,9,80,97,17,0.81,2.51,True,True,59,42.64,A,24,opuesto
+2021-02-23,15,ov,ruptura,-1,09:45,3824.5,desequilibrio abajo,dentro,104,-123,-64,128,64,0.98,14.52,True,True,-84,58.64,B,48,60
+2021-03-04,15,ov,ruptura,1,09:45,3830.25,desequilibrio abajo,dentro,67,-92,-53,76,53,0.75,11.02,True,True,-165,-49.36,B,48,60
+2021-03-11,15,ov,ruptura,1,10:00,3921.75,desequilibrio arriba,dentro,49,-30,-15,40,15,0.94,4.22,True,True,102,58.64,B,48,60
+2021-03-12,15,ov,ruptura,1,10:00,3921.25,desequilibrio abajo,dentro,33,-38,-4,75,4,0.94,5.0,True,True,-123,-49.36,B,48,60
+2021-03-15,15,ov,ruptura,-1,10:00,3932.5,desequilibrio arriba,dentro,16,-35,-1,51,1,0.54,5.57,True,True,76,58.64,B,48,60
+2021-03-15,30,sa,upthrust,-1,11:30,3922.5,desequilibrio arriba,arriba,49,1,52,55,45,0.91,,True,True,76,-25.36,A,24,opuesto
+2021-03-16,15,ov,ruptura,1,09:45,3964.75,desequilibrio arriba,dentro,22,-27,-5,25,5,0.88,16.19,True,True,112,-49.36,B,48,60
+2021-03-17,15,ov,ruptura,-1,10:45,3928.0,desequilibrio abajo,dentro,47,-47,-28,62,28,0.98,3.38,True,True,-96,-49.36,B,48,60
+2021-03-25,15,ov,ruptura,-1,10:30,3864.75,desequilibrio abajo,abajo,44,-83,-7,111,7,0.98,2.92,True,True,-127,58.64,B,48,60
+2021-03-26,15,ov,ruptura,1,10:00,3916.75,desequilibrio arriba,dentro,17,-26,-8,33,8,0.73,5.33,True,True,181,58.64,B,48,60
+2021-03-29,15,ov,ruptura,1,09:45,3955.0,desequilibrio arriba,dentro,32,-47,-18,42,18,0.57,24.12,False,True,87,-49.36,B,48,60
+2021-04-08,15,ov,ruptura,-1,09:45,4077.25,desequilibrio arriba,dentro,28,-23,-9,29,9,0.79,20.17,True,True,50,-49.36,B,48,60
+2021-04-22,30,sa,upthrust,-1,10:00,4156.75,balance,arriba,28,16,104,120,11,0.54,,False,True,32,-25.36,A,24,opuesto
+2021-04-28,30,sa,upthrust,-1,12:00,4176.5,balance,arriba,27,2,12,33,5,0.93,2.92,True,True,21,-25.36,A,24,opuesto
+2021-04-29,15,ov,ruptura,-1,10:00,4199.25,desequilibrio arriba,dentro,31,-21,-5,29,5,0.91,9.12,True,True,92,58.64,B,48,60
+2021-04-29,30,sa,upthrust,-1,12:00,4179.0,desequilibrio arriba,arriba,40,-10,8,33,14,0.87,2.63,True,True,92,6.64,A,24,opuesto
+2021-05-03,15,ov,ruptura,1,10:00,4199.0,desequilibrio arriba,arriba,28,-15,-4,35,4,0.66,8.34,True,True,77,-49.36,B,48,60
+2021-05-04,15,ov,ruptura,-1,09:45,4153.0,desequilibrio abajo,dentro,70,-36,-29,70,29,1.0,15.46,True,True,-110,58.64,B,48,60
+2021-05-05,15,ov,ruptura,-1,10:15,4161.25,desequilibrio arriba,dentro,38,-50,-29,40,29,0.65,7.81,True,True,129,-49.36,B,48,60
+2021-05-07,15,ov,ruptura,1,10:00,4213.25,desequilibrio arriba,dentro,19,-21,-10,43,10,0.46,6.05,True,True,148,58.64,B,48,60
+2021-05-11,15,ov,ruptura,-1,10:30,4122.25,desequilibrio abajo,dentro,90,-136,-45,144,45,0.97,5.04,True,True,-262,58.64,B,48,60
+2021-05-14,15,ov,ruptura,1,09:45,4143.0,desequilibrio arriba,dentro,34,-42,-31,40,31,1.0,14.36,True,True,91,58.64,B,48,60
+2021-05-18,30,sa,upthrust,-1,10:00,4154.0,desequilibrio arriba,arriba,39,-14,31,51,18,0.78,,True,True,48,-25.36,A,24,opuesto
+2021-05-19,15,ov,ruptura,-1,10:15,4061.75,desequilibrio abajo,dentro,55,-28,-22,146,22,0.72,4.79,True,True,-344,-49.36,B,48,60
+2021-05-21,30,sa,upthrust,-1,12:00,4162.25,balance,arriba,34,27,77,89,21,0.89,2.61,True,True,32,46.64,A,24,opuesto
+2021-05-25,30,sa,upthrust,-1,10:00,4196.25,balance,arriba,56,3,16,48,23,0.95,,True,True,47,14.64,A,24,opuesto
+2021-05-28,15,ov,ruptura,-1,09:45,4209.0,desequilibrio arriba,dentro,21,-20,-2,20,2,0.91,14.8,True,True,42,23.64,B,48,60
+2021-05-28,30,sa,upthrust,-1,10:30,4203.75,desequilibrio arriba,arriba,40,1,23,36,26,0.89,,True,True,42,-25.36,A,24,opuesto
+2021-06-03,15,ov,ruptura,-1,09:45,4169.0,desequilibrio abajo,dentro,63,-43,-2,117,2,0.97,10.79,True,True,-85,-49.36,B,48,60
+2021-06-08,30,sa,upthrust,-1,10:00,4220.0,balance,arriba,61,6,18,33,45,0.95,,True,True,33,16.64,A,24,opuesto
+2021-06-09,30,sa,upthrust,-1,10:00,4231.0,balance,arriba,17,16,38,40,14,0.5,,True,False,-1,36.64,A,24,opuesto
+2021-06-10,30,sa,upthrust,-1,11:00,4217.75,balance,arriba,59,27,41,53,46,0.62,,True,False,0,-25.36,A,24,opuesto
+2021-06-14,15,ov,ruptura,-1,09:45,4232.75,desequilibrio arriba,dentro,22,-32,-19,16,19,0.7,18.88,False,True,47,-40.36,B,48,60
+2021-06-14,30,sa,upthrust,-1,10:00,4232.75,desequilibrio arriba,arriba,22,15,28,37,12,0.7,,True,True,47,26.64,A,24,opuesto
+2021-06-15,15,ov,ruptura,-1,09:45,4241.75,desequilibrio arriba,dentro,27,-32,-21,25,21,0.74,18.55,True,True,85,24.64,B,48,60
+2021-06-15,30,sa,upthrust,-1,12:00,4232.25,desequilibrio arriba,arriba,10,15,28,31,6,0.36,2.53,True,True,85,-25.36,A,24,opuesto
+2021-06-17,15,ov,ruptura,1,13:00,4203.5,desequilibrio abajo,arriba,32,-23,-5,38,5,1.0,1.02,False,False,-151,58.64,B,48,60
+2021-06-28,15,ov,ruptura,-1,10:15,4271.0,desequilibrio arriba,arriba,12,-7,-5,17,5,0.58,4.3,True,True,19,-38.36,B,48,60
+2021-06-28,30,sa,upthrust,-1,11:00,4270.5,desequilibrio arriba,arriba,17,10,28,33,11,0.8,,True,True,19,-25.36,A,24,opuesto
+2021-07-02,15,ov,ruptura,1,11:30,4326.75,desequilibrio arriba,dentro,9,-15,-5,52,5,0.8,1.08,True,True,88,58.64,B,48,60
+2021-07-06,30,sa,upthrust,-1,10:00,4335.25,balance,arriba,43,44,64,85,21,0.91,,True,True,65,62.64,A,24,opuesto
+2021-07-07,15,ov,ruptura,1,09:45,4345.25,desequilibrio arriba,dentro,25,-14,-2,37,2,0.75,15.65,True,True,91,-49.36,B,48,60
+2021-07-07,30,sa,upthrust,-1,10:30,4331.5,desequilibrio arriba,arriba,50,50,78,87,40,0.94,,True,True,91,-25.36,A,24,opuesto
+2021-07-08,15,ov,ruptura,1,12:00,4314.25,desequilibrio abajo,dentro,20,-96,-8,128,8,0.7,0.87,True,True,-225,-49.36,B,48,60
+2021-07-14,30,sa,upthrust,-1,10:30,4373.5,balance,arriba,26,24,55,60,20,0.83,,True,False,-53,53.64,A,24,opuesto
+2021-07-15,15,ov,ruptura,-1,09:45,4348.75,desequilibrio abajo,dentro,37,-17,-8,50,8,0.71,13.76,True,True,-68,-49.36,B,48,60
+2021-07-16,30,sa,upthrust,-1,10:00,4357.25,balance,arriba,35,33,44,50,28,0.74,,True,False,39,42.64,A,24,opuesto
+2021-07-19,15,ov,ruptura,-1,10:00,4247.5,desequilibrio abajo,dentro,94,-74,-60,147,60,0.88,6.19,True,True,-301,58.64,B,48,60
+2021-07-20,15,ov,ruptura,1,10:00,4287.0,desequilibrio arriba,abajo,88,-57,-40,49,40,0.94,6.23,True,True,74,58.64,B,48,60
+2021-07-22,15,ov,ruptura,-1,10:00,4348.5,desequilibrio arriba,dentro,27,-32,-14,30,14,0.59,7.05,True,True,67,-49.36,B,48,60
+2021-07-22,30,sa,upthrust,-1,12:30,4347.0,desequilibrio arriba,arriba,17,29,46,51,11,0.42,2.65,True,True,67,-25.36,A,24,opuesto
+2021-07-23,15,ov,ruptura,1,10:45,4384.25,desequilibrio arriba,dentro,23,-18,-5,40,5,0.79,3.51,True,True,83,58.64,B,48,60
+2021-07-28,30,sa,upthrust,-1,10:00,4390.5,balance,arriba,51,-12,55,81,24,0.71,,True,True,11,-25.36,A,24,opuesto
+2021-07-30,15,ov,ruptura,1,09:45,4395.75,desequilibrio abajo,dentro,49,-46,-40,43,40,0.89,16.95,True,True,-111,-49.36,B,48,60
+2021-08-02,15,ov,ruptura,-1,11:45,4403.0,desequilibrio arriba,dentro,21,-14,-6,40,6,0.87,1.36,True,True,61,58.64,B,48,60
+2021-08-02,30,sa,upthrust,-1,12:00,4393.0,desequilibrio arriba,arriba,61,7,29,33,56,0.95,2.73,True,True,61,27.64,A,24,opuesto
+2021-08-06,15,ov,ruptura,1,09:45,4430.75,desequilibrio arriba,dentro,28,-29,-20,29,20,0.73,14.0,True,True,45,-7.36,B,48,60
+2021-08-10,30,sa,upthrust,-1,11:00,4427.0,balance,arriba,33,4,25,28,29,0.63,,True,False,-3,-25.36,A,24,opuesto
+2021-08-11,30,sa,upthrust,-1,11:30,4432.75,balance,arriba,20,11,24,28,15,0.7,,True,False,-15,-25.36,A,24,opuesto
+2021-08-16,15,ov,ruptura,-1,09:45,4443.5,desequilibrio abajo,dentro,32,-24,-13,31,13,0.82,17.29,True,True,-39,-49.36,B,48,60
+2021-08-19,15,ov,ruptura,1,09:45,4381.5,desequilibrio abajo,dentro,69,-77,-42,75,42,0.85,14.26,True,True,-302,58.64,B,48,60
+2021-09-01,30,sa,upthrust,-1,10:00,4523.5,desequilibrio arriba,arriba,29,14,23,24,27,0.8,,True,True,70,-25.36,A,24,opuesto
+2021-09-14,30,sa,upthrust,-1,10:00,4454.5,balance,arriba,92,10,47,84,54,0.96,,True,True,93,45.64,A,24,opuesto
+2021-09-20,15,ov,ruptura,-1,12:00,4334.5,desequilibrio abajo,dentro,45,-117,-24,149,24,0.98,1.42,True,True,-236,58.64,B,48,60
+2021-09-21,30,sa,upthrust,-1,10:30,4359.5,balance,arriba,57,46,138,174,20,0.6,,True,True,135,-25.36,A,24,opuesto
+2021-09-24,15,ov,ruptura,1,09:45,4435.5,desequilibrio abajo,dentro,72,-53,-25,70,25,0.9,16.09,True,True,-70,58.64,B,48,60
+2021-09-28,15,ov,ruptura,-1,10:00,4386.0,desequilibrio abajo,dentro,27,-73,-13,88,13,0.44,7.44,True,True,-114,58.64,B,48,60
+2021-10-06,15,ov,ruptura,1,09:45,4316.25,desequilibrio abajo,dentro,90,-85,-48,114,48,0.95,9.99,True,True,-238,-49.36,B,48,60
+2021-10-07,15,ov,ruptura,1,09:45,4400.25,desequilibrio arriba,dentro,55,-22,-10,86,10,0.68,17.68,True,True,338,58.64,B,48,60
+2021-10-14,15,ov,ruptura,1,10:00,4400.0,desequilibrio arriba,dentro,19,-20,-4,86,4,0.62,4.79,True,True,167,58.64,B,48,60
+2021-10-15,15,ov,ruptura,1,10:00,4457.0,desequilibrio arriba,arriba,37,-54,-24,44,24,1.0,5.46,True,True,59,27.64,B,48,60
+2021-10-19,15,ov,ruptura,1,10:30,4501.75,desequilibrio arriba,dentro,17,-9,-1,75,1,0.89,2.34,True,True,106,28.64,B,48,60
+2021-10-21,15,ov,ruptura,1,10:00,4524.75,desequilibrio abajo,arriba,18,-36,-16,26,16,0.68,5.6,True,True,-39,58.64,B,48,60
+2021-10-22,15,ov,ruptura,1,09:45,4545.25,desequilibrio arriba,dentro,47,-35,-9,37,9,0.87,17.56,True,True,43,-49.36,B,48,60
+2021-10-22,30,sa,upthrust,-1,11:30,4529.0,desequilibrio arriba,arriba,62,13,40,51,50,0.76,,True,True,43,38.64,A,24,opuesto
+2021-10-26,15,ov,ruptura,1,09:45,4581.25,desequilibrio arriba,dentro,35,-22,-12,31,12,0.83,29.98,True,True,69,-49.36,B,48,60
+2021-10-29,15,ov,ruptura,1,09:45,4575.75,desequilibrio abajo,dentro,63,-56,-28,34,28,0.95,11.77,True,True,-78,58.64,B,48,60
+2021-11-01,15,ov,ruptura,-1,09:45,4603.75,desequilibrio arriba,dentro,34,-17,-4,38,4,0.85,19.54,True,True,40,58.64,B,48,60
+2021-11-01,30,sa,upthrust,-1,10:00,4597.5,desequilibrio arriba,arriba,59,-2,70,84,44,0.92,,True,True,40,-25.36,A,24,opuesto
+2021-11-04,15,ov,ruptura,1,11:45,4662.25,desequilibrio arriba,dentro,24,-12,-6,21,6,1.0,1.72,False,False,169,25.64,B,48,60
+2021-11-05,15,ov,ruptura,1,09:45,4708.5,desequilibrio arriba,dentro,56,-100,-37,94,37,1.0,15.4,True,True,77,-49.36,B,48,60
+2021-11-12,30,sa,upthrust,-1,10:00,4647.75,balance,arriba,36,-5,10,29,16,0.81,,True,True,21,-25.36,A,24,opuesto
+2021-11-15,30,sa,upthrust,-1,10:30,4682.25,balance,arriba,34,34,77,89,21,0.79,,True,True,61,26.64,A,24,opuesto
+2021-11-18,15,ov,ruptura,-1,09:45,4691.25,desequilibrio arriba,dentro,29,-25,-13,36,13,0.82,20.53,True,True,46,58.64,B,48,60
+2021-11-18,30,sa,upthrust,-1,10:00,4689.5,desequilibrio arriba,arriba,36,14,18,23,30,0.81,,True,True,46,16.64,A,24,opuesto
+2021-11-22,15,ov,ruptura,1,09:45,4722.75,desequilibrio arriba,dentro,44,-57,-38,28,38,1.0,15.01,True,True,40,58.64,B,48,60
+2021-11-23,15,ov,ruptura,1,10:00,4690.25,desequilibrio abajo,dentro,37,-44,-34,54,34,0.63,5.45,True,True,-143,-49.36,B,48,60
+2021-11-25,15,ov,ruptura,-1,10:15,4706.25,desequilibrio arriba,abajo,11,-24,-2,39,2,1.0,1.34,True,True,55,1.64,B,48,60
+2021-11-26,15,ov,ruptura,-1,11:15,4595.25,desequilibrio abajo,dentro,45,-99,-32,110,32,0.94,1.79,True,True,-314,-49.36,B,48,60
+2021-11-29,15,ov,ruptura,1,11:45,4646.75,desequilibrio abajo,arriba,51,-59,-28,69,28,0.98,1.36,True,True,-266,58.64,B,48,60
+2021-11-30,15,ov,ruptura,-1,11:30,4590.0,desequilibrio abajo,arriba,51,-81,-14,108,14,0.75,1.7,True,True,-113,58.64,B,48,60
+2021-12-01,15,ov,ruptura,1,10:15,4630.0,desequilibrio arriba,dentro,48,-33,-5,116,5,0.76,5.94,True,True,198,-49.36,B,48,60
+2021-12-02,15,ov,ruptura,1,11:00,4552.5,desequilibrio abajo,abajo,119,-64,-41,96,41,0.98,2.33,True,True,-383,58.64,B,48,60
+2021-12-03,30,sa,upthrust,-1,10:00,4557.5,balance,arriba,197,-87,22,144,74,0.94,,True,True,62,-25.36,A,24,opuesto
+2021-12-06,15,ov,ruptura,1,10:00,4566.0,desequilibrio arriba,arriba,55,-44,-8,65,8,0.92,7.52,True,True,120,-49.36,B,48,60
+2021-12-07,15,ov,ruptura,1,09:45,4663.0,desequilibrio arriba,dentro,64,-52,-26,116,26,1.0,16.81,True,True,235,58.64,B,48,60
+2021-12-10,30,sa,upthrust,-1,10:00,4680.5,balance,arriba,70,15,43,63,49,0.87,,True,False,71,-25.36,A,24,opuesto
+2021-12-13,30,sa,upthrust,-1,10:00,4683.0,desequilibrio arriba,arriba,75,0,35,73,36,0.85,,True,True,147,-25.36,A,24,opuesto
+2021-12-16,15,ov,ruptura,-1,09:45,4707.0,desequilibrio arriba,dentro,66,-62,-42,74,42,0.89,13.12,True,True,437,58.64,B,48,60
+2021-12-20,15,ov,ruptura,-1,11:15,4524.25,desequilibrio abajo,dentro,25,-101,-12,152,12,0.83,1.55,True,True,-243,-49.36,B,48,60
+2021-12-21,15,ov,ruptura,-1,10:00,4583.0,desequilibrio arriba,dentro,38,-58,-8,81,8,0.76,7.76,True,True,193,-49.36,B,48,60
+2021-12-23,15,ov,ruptura,1,09:45,4711.25,desequilibrio arriba,dentro,64,-52,-37,45,37,0.76,28.66,True,True,49,58.64,B,48,60
+2021-12-28,30,sa,upthrust,-1,12:30,4778.75,balance,arriba,50,-9,87,109,27,0.94,1.88,True,True,57,-25.36,A,24,opuesto
+2021-12-31,15,ov,ruptura,1,09:45,4770.0,desequilibrio abajo,dentro,21,-13,-2,37,2,0.37,32.47,False,True,-100,-49.36,B,48,60
+2022-01-03,15,ov,ruptura,-1,10:45,4768.25,desequilibrio arriba,dentro,37,-36,-16,39,16,0.75,2.07,False,True,66,-49.36,B,48,60
+2022-01-04,15,ov,ruptura,1,09:45,4805.5,desequilibrio arriba,dentro,27,-10,-1,42,1,0.7,18.54,True,True,83,-49.36,B,48,60
+2022-01-04,30,sa,upthrust,-1,11:00,4785.0,desequilibrio arriba,arriba,86,11,81,89,77,0.94,,True,True,83,79.64,A,24,opuesto
+2022-01-06,15,ov,ruptura,1,11:15,4700.0,desequilibrio abajo,dentro,47,-33,-5,50,5,0.81,1.28,True,True,-352,-49.36,B,48,60
+2022-01-10,15,ov,ruptura,-1,09:45,4616.25,desequilibrio abajo,dentro,85,-91,-60,138,60,0.91,19.21,True,True,-154,58.64,B,48,60
+2022-01-11,15,ov,ruptura,-1,09:45,4636.0,desequilibrio arriba,dentro,105,-94,-84,70,84,0.8,22.23,True,True,263,-49.36,B,48,60
+2022-01-13,30,sa,upthrust,-1,10:30,4718.75,balance,arriba,56,5,39,62,32,0.68,,True,False,2,37.64,A,24,opuesto
+2022-01-21,15,ov,ruptura,-1,10:00,4442.75,desequilibrio abajo,arriba,84,-45,-1,75,1,0.81,6.27,True,True,-443,58.64,B,48,60
+2022-01-26,15,ov,ruptura,1,10:00,4425.5,desequilibrio arriba,dentro,109,-72,-9,255,9,0.87,5.8,True,True,365,-49.36,B,48,60
+2022-01-31,15,ov,ruptura,1,10:00,4438.25,desequilibrio arriba,dentro,76,-93,-47,85,47,0.99,5.66,True,True,220,58.64,B,48,60
+2022-02-01,30,sa,upthrust,-1,10:00,4502.25,balance,arriba,50,6,192,214,27,0.52,,True,False,-32,-25.36,A,24,opuesto
+2022-02-02,15,ov,ruptura,-1,09:45,4554.5,desequilibrio arriba,dentro,59,-20,-15,65,15,0.78,15.78,True,True,207,58.64,B,48,60
+2022-02-03,15,ov,ruptura,-1,11:30,4520.25,desequilibrio abajo,abajo,53,-39,-2,88,2,0.74,1.19,False,True,-195,58.64,B,48,60
+2022-02-09,15,ov,ruptura,1,09:45,4565.5,desequilibrio arriba,dentro,45,-41,-31,113,31,0.83,20.9,True,True,173,58.64,B,48,60
+2022-02-11,15,ov,ruptura,1,10:30,4501.5,desequilibrio abajo,arriba,60,-108,-20,111,20,0.75,3.38,False,True,-356,-49.36,B,48,60
+2022-02-23,30,sa,upthrust,-1,10:00,4314.5,balance,arriba,86,-6,127,189,23,0.94,,True,True,73,125.64,A,24,opuesto
+2022-02-24,15,ov,ruptura,1,10:00,4159.25,desequilibrio abajo,dentro,141,-85,-36,160,36,0.93,5.84,True,True,-348,-49.36,B,48,60
+2022-02-28,15,ov,ruptura,1,09:45,4335.0,desequilibrio abajo,dentro,56,-49,-20,188,20,0.59,12.15,True,True,-225,-49.36,B,48,60
+2022-03-03,30,sa,upthrust,-1,10:30,4380.25,balance,arriba,105,-3,118,188,34,0.8,,True,True,-22,116.64,A,24,opuesto
+2022-03-04,15,ov,ruptura,-1,10:15,4293.25,desequilibrio abajo,dentro,136,-125,-79,114,79,0.98,4.72,True,True,-146,-49.36,B,48,60
+2022-03-07,15,ov,ruptura,-1,12:00,4244.75,desequilibrio abajo,arriba,80,-69,-7,182,7,0.94,1.23,True,True,-250,58.64,B,48,60
+2022-03-11,30,sa,upthrust,-1,12:00,4237.5,balance,arriba,38,74,138,156,19,0.59,2.55,True,True,138,-25.36,A,24,opuesto
+2022-03-16,15,ov,ruptura,1,09:45,4316.75,desequilibrio arriba,dentro,97,-76,-16,132,16,0.97,13.1,True,True,318,-49.36,B,48,60
+2022-03-25,30,sa,upthrust,-1,11:30,4499.5,balance,arriba,141,-55,95,156,79,0.85,,True,True,58,-25.36,A,24,opuesto
+2022-04-06,15,ov,ruptura,-1,09:45,4467.75,desequilibrio abajo,dentro,71,-38,-23,157,23,0.99,16.02,True,True,-306,-49.36,B,48,60
+2022-04-11,15,ov,ruptura,-1,10:30,4437.0,desequilibrio abajo,dentro,70,-63,-46,77,46,0.82,3.49,True,True,-186,58.64,B,48,60
+2022-04-14,30,sa,upthrust,-1,10:00,4429.25,desequilibrio arriba,arriba,107,103,163,181,88,0.86,,True,True,149,-25.36,A,24,opuesto
+2022-04-14,15,ov,ruptura,-1,10:00,4429.25,desequilibrio arriba,dentro,41,-46,-25,41,25,0.7,4.97,True,True,149,58.64,B,48,60
+2022-04-20,30,sa,upthrust,-1,10:00,4459.25,balance,arriba,101,56,113,119,94,0.79,,True,False,125,-25.36,A,24,opuesto
+2022-04-21,15,ov,ruptura,1,09:45,4501.75,desequilibrio arriba,dentro,31,-28,-14,85,14,0.53,19.9,True,True,133,-49.36,B,48,60
+2022-04-21,30,sa,upthrust,-1,12:00,4455.75,desequilibrio arriba,arriba,84,-23,5,71,17,0.99,3.18,True,True,133,3.6399999999999997,A,24,opuesto
+2022-04-25,15,ov,ruptura,-1,09:45,4225.5,desequilibrio abajo,dentro,85,-36,-11,84,11,0.97,12.6,True,True,-414,-49.36,B,48,60
+2022-04-26,15,ov,ruptura,-1,09:45,4249.0,desequilibrio arriba,dentro,75,-97,-55,105,55,0.99,17.5,True,True,157,58.64,B,48,60
+2022-04-26,30,sa,upthrust,-1,10:00,4245.75,desequilibrio arriba,arriba,88,47,153,201,39,0.83,,True,True,157,-25.36,A,24,opuesto
+2022-04-28,30,sa,upthrust,-1,10:00,4211.25,balance,arriba,108,-11,100,167,40,0.75,,True,True,56,98.64,A,24,opuesto
+2022-05-02,15,ov,ruptura,-1,10:15,4115.75,desequilibrio abajo,dentro,89,-67,-34,107,34,0.79,5.21,True,True,-314,-49.36,B,48,60
+2022-05-05,15,ov,ruptura,-1,09:45,4232.5,desequilibrio arriba,dentro,79,-145,-71,119,71,0.99,16.6,True,True,446,58.64,B,48,60
+2022-05-05,30,sa,upthrust,-1,10:00,4221.0,desequilibrio arriba,arriba,125,255,312,400,36,0.87,,True,True,446,310.64,A,24,opuesto
+2022-05-09,15,ov,ruptura,-1,10:30,4029.25,desequilibrio abajo,dentro,99,-108,-57,144,57,0.92,3.01,True,True,-258,58.64,B,48,60
+2022-05-10,30,sa,upthrust,-1,10:30,4029.75,balance,arriba,102,51,141,202,40,0.8,,True,False,24,139.64,A,24,opuesto
+2022-05-12,15,ov,ruptura,-1,10:00,3889.75,desequilibrio abajo,dentro,107,-45,-12,114,12,0.79,5.7,True,True,-206,-49.36,B,48,60
+2022-05-13,15,ov,ruptura,1,10:00,3990.0,desequilibrio arriba,dentro,78,-75,-39,110,39,0.81,7.19,True,True,300,58.64,B,48,60
+2022-05-17,15,ov,ruptura,-1,10:45,4036.0,desequilibrio arriba,dentro,61,-124,-8,183,8,0.94,2.87,True,True,239,-49.36,B,48,60
+2022-05-20,15,ov,ruptura,-1,10:15,3909.5,desequilibrio arriba,dentro,105,-120,-67,72,67,0.85,4.93,True,True,151,58.64,B,48,60
+2022-05-20,30,sa,upthrust,-1,10:30,3913.25,desequilibrio arriba,arriba,90,46,97,109,77,0.64,,True,True,151,95.64,A,24,opuesto
+2022-05-23,15,ov,ruptura,1,11:15,3961.5,desequilibrio arriba,dentro,96,-118,-61,80,61,0.96,1.91,True,True,409,58.64,B,48,60
+2022-05-24,15,ov,ruptura,-1,10:00,3910.25,desequilibrio abajo,dentro,67,-81,-35,82,35,0.92,8.44,True,True,-157,58.64,B,48,60
+2022-05-26,15,ov,ruptura,1,09:45,4015.75,desequilibrio arriba,dentro,114,-102,-39,114,39,0.82,13.15,True,True,172,58.64,B,48,60
+2022-06-06,15,ov,ruptura,1,10:15,4165.25,desequilibrio arriba,dentro,53,-50,-25,125,25,0.81,5.65,True,True,182,-49.36,B,48,60
+2022-06-06,30,sa,upthrust,-1,12:30,4115.0,desequilibrio arriba,arriba,101,31,60,89,71,0.94,2.64,True,True,182,-25.36,A,24,opuesto
+2022-06-13,15,ov,ruptura,-1,10:15,3785.75,desequilibrio abajo,abajo,91,-82,-54,144,54,0.97,5.08,True,True,-414,58.64,B,48,60
+2022-06-16,15,ov,ruptura,-1,09:45,3685.75,desequilibrio abajo,dentro,105,-89,-46,236,46,0.9,12.34,True,True,-342,-49.36,B,48,60
+2022-06-17,15,ov,ruptura,-1,10:30,3663.5,desequilibrio arriba,abajo,106,-167,-86,100,86,0.85,3.7,True,True,142,58.64,B,48,60
+2022-06-21,15,ov,ruptura,1,09:45,3757.0,desequilibrio arriba,dentro,87,-92,-52,76,52,0.91,20.71,True,True,231,58.64,B,48,60
+2022-06-22,15,ov,ruptura,1,09:45,3740.0,desequilibrio abajo,dentro,84,-90,-61,108,61,0.83,16.41,True,True,-197,58.64,B,48,60
+2022-06-24,15,ov,ruptura,1,09:45,3851.5,desequilibrio arriba,dentro,83,-98,-72,54,72,0.93,22.65,True,True,195,58.64,B,48,60
+2022-06-27,15,ov,ruptura,-1,09:45,3903.75,desequilibrio arriba,dentro,113,-88,-35,108,35,0.93,20.06,True,True,143,-49.36,B,48,60
+2022-06-27,30,sa,upthrust,-1,10:00,3899.5,desequilibrio arriba,arriba,130,38,98,140,87,0.84,,True,True,143,-25.36,A,24,opuesto
+2022-06-28,30,sa,upthrust,-1,10:30,3913.75,balance,arriba,112,29,63,67,107,0.95,,True,True,59,61.64,A,24,opuesto
+2022-06-30,15,ov,ruptura,1,11:30,3788.5,desequilibrio abajo,dentro,60,-44,-24,71,24,0.71,1.91,True,True,-168,58.64,B,48,60
+2022-07-04,30,sa,upthrust,-1,10:30,3807.75,balance,arriba,19,101,199,205,12,0.78,,True,True,80,-25.36,A,24,opuesto
+2022-07-06,15,ov,ruptura,-1,11:45,3814.5,desequilibrio arriba,dentro,32,-73,-26,70,26,0.74,1.39,True,True,306,-49.36,B,48,60
+2022-07-07,15,ov,ruptura,1,09:45,3886.25,desequilibrio arriba,dentro,80,-107,-77,49,77,0.9,16.66,True,True,114,58.64,B,48,60
+2022-07-14,15,ov,ruptura,-1,09:45,3732.25,desequilibrio abajo,dentro,103,-79,-39,165,39,0.94,12.59,True,True,-226,-49.36,B,48,60
+2022-07-18,15,ov,ruptura,-1,13:00,3885.75,desequilibrio arriba,dentro,35,-73,-11,77,11,0.87,0.92,True,True,189,58.64,B,48,60
+2022-07-22,30,sa,upthrust,-1,11:30,3981.5,balance,arriba,86,-22,118,168,35,0.98,,True,True,12,116.64,A,24,opuesto
+2022-07-27,15,ov,ruptura,1,09:45,3966.75,desequilibrio arriba,dentro,50,-38,-16,37,16,0.86,24.29,True,True,147,58.64,B,48,60
+2022-07-28,30,sa,upthrust,-1,10:00,4006.75,balance,arriba,138,103,209,249,97,0.77,,True,True,136,-25.36,A,24,opuesto
+2022-07-29,15,ov,ruptura,1,10:00,4105.5,desequilibrio arriba,abajo,33,-11,-1,49,1,0.74,5.74,True,True,122,58.64,B,48,60
+2022-08-02,15,ov,ruptura,1,10:30,4104.0,desequilibrio abajo,arriba,53,-38,-3,51,3,1.0,3.31,True,True,-104,58.64,B,48,60
+2022-08-08,15,ov,ruptura,1,09:45,4180.5,desequilibrio arriba,dentro,81,-68,-18,88,18,0.86,19.78,True,True,77,-49.36,B,48,60
+2022-08-08,30,sa,upthrust,-1,12:30,4139.0,desequilibrio arriba,arriba,92,-21,55,85,61,0.88,2.75,True,True,77,-25.36,A,24,opuesto
+2022-08-10,15,ov,ruptura,1,11:15,4204.25,desequilibrio arriba,dentro,21,-37,-11,258,11,0.39,2.5,True,True,292,19.64,B,48,60
+2022-08-19,15,ov,ruptura,-1,10:00,4240.25,desequilibrio abajo,dentro,39,-40,-5,86,5,0.72,7.63,True,True,-111,58.64,B,48,60
+2022-08-22,15,ov,ruptura,-1,10:00,4170.0,desequilibrio abajo,dentro,25,-44,-22,123,22,0.5,7.03,True,True,-199,58.64,B,48,60
+2022-08-25,15,ov,ruptura,-1,09:45,4152.0,desequilibrio arriba,dentro,31,-27,-1,104,1,0.62,18.72,True,True,77,-49.36,B,48,60
+2022-08-26,15,ov,ruptura,-1,10:30,4155.0,desequilibrio arriba,arriba,164,-167,-120,60,120,0.9,5.34,True,True,93,58.64,B,48,60
+2022-08-29,15,ov,ruptura,1,09:45,4037.0,desequilibrio abajo,dentro,66,-44,-26,48,26,0.71,17.76,True,True,-148,-49.36,B,48,60
+2022-08-31,30,sa,upthrust,-1,10:30,3985.75,balance,arriba,66,-1,45,86,24,0.84,,True,True,59,-25.36,A,24,opuesto
+2022-09-01,15,ov,ruptura,-1,10:15,3913.25,desequilibrio abajo,dentro,92,-77,-49,41,49,0.93,6.48,True,True,-163,-49.36,B,48,60
+2022-09-02,15,ov,ruptura,1,10:15,3995.75,desequilibrio arriba,arriba,91,-106,-11,147,11,0.89,4.23,True,True,202,58.64,B,48,60
+2022-09-09,15,ov,ruptura,1,10:00,4044.25,desequilibrio arriba,dentro,73,-31,-3,71,3,0.97,6.66,True,True,173,58.64,B,48,60
+2022-09-12,15,ov,ruptura,1,09:45,4113.25,desequilibrio arriba,dentro,39,-33,-1,74,1,0.81,16.35,True,True,147,58.64,B,48,60
+2022-09-14,15,ov,ruptura,-1,10:30,3939.0,desequilibrio abajo,dentro,119,-90,-42,64,42,0.98,3.92,True,True,-168,-49.36,B,48,60
+2022-09-16,15,ov,ruptura,-1,10:00,3858.5,desequilibrio abajo,dentro,45,-31,-18,100,18,0.69,5.11,True,True,-277,-49.36,B,48,60
+2022-09-22,15,ov,ruptura,-1,09:45,3782.0,desequilibrio abajo,dentro,100,-107,-28,134,28,0.91,12.17,True,True,-333,-49.36,B,48,60
+2022-09-23,15,ov,ruptura,-1,10:00,3706.5,desequilibrio abajo,dentro,79,-55,-34,148,34,0.95,6.31,True,True,-239,58.64,B,48,60
+2022-09-27,15,ov,ruptura,-1,10:15,3698.25,desequilibrio arriba,dentro,63,-48,-11,96,11,0.56,6.06,True,True,166,-49.36,B,48,60
+2022-09-27,30,sa,upthrust,-1,10:30,3695.75,desequilibrio arriba,arriba,73,108,133,150,55,0.65,,True,True,166,-25.36,A,24,opuesto
+2022-10-04,15,ov,ruptura,1,09:45,3771.25,desequilibrio arriba,dentro,92,-89,-46,121,46,0.96,14.15,True,True,320,58.64,B,48,60
+2022-10-11,15,ov,ruptura,-1,10:00,3588.25,desequilibrio abajo,dentro,64,-71,-26,98,26,0.94,5.52,True,True,-81,-49.36,B,48,60
+2022-10-13,15,ov,ruptura,1,11:30,3624.25,desequilibrio abajo,dentro,155,-428,-116,366,116,0.61,3.39,True,True,-366,58.64,B,48,60
+2022-10-14,30,sa,upthrust,-1,10:00,3688.0,balance,arriba,150,17,498,537,110,0.86,,True,True,77,379.64,A,24,opuesto
+2022-10-18,15,ov,ruptura,-1,11:15,3716.5,desequilibrio arriba,arriba,104,-132,-78,143,78,0.96,2.48,True,True,238,58.64,B,48,60
+2022-10-24,30,sa,upthrust,-1,10:30,3766.75,balance,arriba,128,5,281,292,116,0.68,,True,True,61,-25.36,A,24,opuesto
+2022-11-01,15,ov,ruptura,-1,10:00,3901.0,desequilibrio arriba,dentro,68,-86,-16,86,16,0.83,6.64,True,True,152,58.64,B,48,60
+2022-11-03,15,ov,ruptura,-1,10:45,3738.75,desequilibrio abajo,abajo,20,-101,-14,156,14,0.31,2.2,False,True,-333,-49.36,B,48,60
+2022-11-08,30,sa,upthrust,-1,10:00,3819.75,balance,arriba,35,17,136,144,26,0.49,,False,False,20,-25.36,A,24,opuesto
+2022-11-11,15,ov,ruptura,-1,09:45,3957.5,desequilibrio arriba,dentro,67,-97,-54,75,54,0.72,13.06,True,True,265,-49.36,B,48,60
+2022-11-18,30,sa,upthrust,-1,11:00,3958.0,balance,arriba,48,51,125,138,34,0.8,,True,True,168,-25.36,A,24,opuesto
+2022-11-28,15,ov,ruptura,1,09:45,4012.25,desequilibrio abajo,dentro,52,-38,-10,51,10,0.7,15.18,True,True,-115,-49.36,B,48,60
+2022-12-01,30,sa,upthrust,-1,10:30,4060.0,balance,arriba,201,-64,383,498,85,0.96,,True,True,38,-25.36,A,24,opuesto
+2022-12-12,15,ov,ruptura,1,11:15,3988.25,desequilibrio abajo,dentro,40,-37,-19,75,19,0.76,2.67,True,True,-59,58.64,B,48,60
+2022-12-13,15,ov,ruptura,-1,12:30,4038.25,desequilibrio arriba,dentro,56,-402,-28,539,28,0.8,1.07,True,True,598,-49.36,B,48,60
+2022-12-15,15,ov,ruptura,-1,10:00,3946.75,desequilibrio abajo,dentro,102,-169,-93,116,93,0.86,7.03,True,True,-349,58.64,B,48,60
+2022-12-16,15,ov,ruptura,-1,10:30,3872.5,desequilibrio abajo,arriba,49,-53,-7,91,7,0.98,3.5,True,True,-166,58.64,B,48,60
+2022-12-30,15,ov,ruptura,-1,10:00,3842.25,desequilibrio abajo,dentro,20,-16,-5,63,5,0.25,9.56,False,True,-108,58.64,B,48,60
+2023-01-03,15,ov,ruptura,-1,10:00,3854.0,desequilibrio arriba,dentro,149,-112,-23,121,23,0.98,6.51,True,True,149,58.64,B,48,60
+2023-01-03,30,sa,upthrust,-1,10:30,3846.5,desequilibrio arriba,arriba,65,7,82,98,48,0.65,,True,True,149,-25.36,A,24,opuesto
+2023-01-04,15,ov,ruptura,1,10:00,3869.75,desequilibrio arriba,dentro,46,-28,-3,56,3,0.94,4.58,True,True,69,-49.36,B,48,60
+2023-01-10,15,ov,ruptura,1,09:45,3919.25,desequilibrio abajo,dentro,53,-46,-27,46,27,0.62,16.44,True,True,-235,-49.36,B,48,60
+2023-01-11,15,ov,ruptura,1,11:15,3958.75,desequilibrio arriba,arriba,37,-39,-17,57,17,0.95,1.73,True,True,119,58.64,B,48,60
+2023-01-12,15,ov,ruptura,-1,09:45,3966.75,desequilibrio arriba,dentro,146,-86,-73,82,73,0.99,6.16,True,True,112,-49.36,B,48,60
+2023-01-12,30,sa,upthrust,-1,10:00,3970.25,desequilibrio arriba,arriba,132,40,69,97,103,0.72,,True,True,112,-25.36,A,24,opuesto
+2023-01-19,15,ov,ruptura,-1,11:45,3902.5,desequilibrio abajo,dentro,29,-39,-19,114,19,0.93,1.3,True,True,-134,-49.36,B,48,60
+2023-01-25,15,ov,ruptura,-1,10:00,3971.75,desequilibrio abajo,dentro,75,-112,-55,122,55,0.95,7.27,True,True,-126,-49.36,B,48,60
+2023-01-26,30,sa,upthrust,-1,11:00,4030.5,balance,arriba,113,4,191,212,91,0.9,,True,True,58,-25.36,A,24,opuesto
+2023-01-30,15,ov,ruptura,1,09:45,4062.5,desequilibrio abajo,dentro,39,-56,-5,83,5,0.78,13.37,True,True,-144,58.64,B,48,60
+2023-02-02,15,ov,ruptura,1,10:30,4171.75,desequilibrio arriba,arriba,61,-97,-40,75,40,0.9,2.96,True,True,275,58.64,B,48,60
+2023-02-06,15,ov,ruptura,1,11:30,4133.5,desequilibrio abajo,dentro,36,-70,-9,93,9,0.83,1.53,True,True,-124,-49.36,B,48,60
+2023-02-09,15,ov,ruptura,-1,10:00,4154.25,desequilibrio arriba,dentro,44,-41,-1,62,1,0.73,7.99,True,True,140,58.64,B,48,60
+2023-02-09,30,sa,upthrust,-1,10:30,4143.5,desequilibrio arriba,arriba,72,56,74,86,59,0.91,,True,True,140,-25.36,A,24,opuesto
+2023-02-17,15,ov,ruptura,-1,10:00,4062.5,desequilibrio abajo,dentro,30,-42,-26,51,26,0.57,8.39,True,True,-223,-49.36,B,48,60
+2023-02-20,30,sa,upthrust,-1,10:00,4079.25,balance,arriba,11,49,83,86,7,0.71,,True,True,62,12.64,A,24,opuesto
+2023-02-23,30,sa,upthrust,-1,11:00,4003.75,desequilibrio arriba,arriba,86,-9,62,91,56,0.87,,True,True,34,60.64,A,24,opuesto
+2023-02-23,15,ov,ruptura,-1,11:00,4003.75,desequilibrio arriba,arriba,52,-43,-36,33,36,0.8,2.86,True,True,34,58.64,B,48,60
+2023-02-27,15,ov,ruptura,1,10:00,4014.25,desequilibrio arriba,arriba,50,-81,-29,119,29,0.94,5.43,True,True,108,-49.36,B,48,60
+2023-03-02,15,ov,ruptura,1,10:15,3945.75,desequilibrio abajo,dentro,24,-48,-11,50,11,0.66,5.45,True,True,-86,58.64,B,48,60
+2023-03-03,15,ov,ruptura,1,10:00,4013.25,desequilibrio arriba,dentro,44,-63,-10,115,10,0.73,6.96,True,True,206,-49.36,B,48,60
+2023-03-09,30,sa,upthrust,-1,11:30,3997.25,balance,arriba,33,11,62,65,29,0.94,,True,False,-23,60.64,A,24,opuesto
+2023-03-10,15,ov,ruptura,1,11:30,3927.0,desequilibrio abajo,dentro,90,-64,-24,136,24,0.93,1.36,True,True,-407,-49.36,B,48,60
+2023-03-16,15,ov,ruptura,-1,10:15,3904.5,desequilibrio arriba,abajo,72,-140,-44,114,44,0.8,4.76,True,True,184,-49.36,B,48,60
+2023-03-21,15,ov,ruptura,1,09:45,4022.75,desequilibrio arriba,dentro,14,-22,-7,109,7,0.39,12.12,False,True,139,-49.36,B,48,60
+2023-03-22,15,ov,ruptura,-1,09:45,4030.25,desequilibrio arriba,dentro,28,-27,-6,28,6,0.87,14.3,True,True,102,-49.36,B,48,60
+2023-03-23,15,ov,ruptura,1,09:45,4004.0,desequilibrio abajo,dentro,37,-61,-18,55,18,0.73,13.79,True,True,-170,58.64,B,48,60
+2023-03-27,15,ov,ruptura,-1,10:45,4009.5,desequilibrio arriba,dentro,29,-50,-22,59,22,0.85,3.04,True,True,260,-49.36,B,48,60
+2023-03-29,15,ov,ruptura,1,12:00,4044.0,desequilibrio arriba,arriba,19,-30,-7,71,7,0.95,0.83,True,True,148,58.64,B,48,60
+2023-03-31,15,ov,ruptura,1,09:45,4098.25,desequilibrio arriba,dentro,40,-46,-14,38,14,0.75,15.1,True,True,21,58.64,B,48,60
+2023-04-04,30,sa,upthrust,-1,10:00,4154.25,balance,arriba,28,0,65,75,17,0.54,,True,True,-14,-25.36,A,24,opuesto
+2023-04-11,30,sa,upthrust,-1,10:00,4135.0,balance,arriba,32,28,107,132,6,0.84,,True,True,51,-25.36,A,24,opuesto
+2023-04-18,15,ov,ruptura,-1,10:15,4179.25,desequilibrio arriba,dentro,22,-59,-2,74,2,0.58,8.15,True,True,126,-11.36,B,48,60
+2023-04-18,30,sa,upthrust,-1,11:00,4170.0,desequilibrio arriba,arriba,22,30,66,71,16,0.57,,True,True,126,-25.36,A,24,opuesto
+2023-04-19,15,ov,ruptura,1,10:30,4166.0,desequilibrio abajo,dentro,19,-34,-1,58,1,0.95,2.62,True,True,-87,58.64,B,48,60
+2023-04-20,15,ov,ruptura,1,10:15,4158.0,desequilibrio abajo,dentro,43,-43,-10,50,10,0.95,4.95,True,True,-131,-49.36,B,48,60
+2023-04-25,15,ov,ruptura,-1,10:00,4135.25,desequilibrio abajo,dentro,34,-20,-3,41,3,0.77,10.31,True,True,-73,58.64,B,48,60
+2023-05-02,15,ov,ruptura,-1,09:45,4168.75,desequilibrio abajo,dentro,35,-45,-29,28,29,0.81,27.14,True,True,-34,58.64,B,48,60
+2023-05-04,15,ov,ruptura,-1,09:45,4077.0,desequilibrio abajo,dentro,86,-76,-52,77,52,0.96,13.51,True,True,-190,-49.36,B,48,60
+2023-05-08,30,sa,upthrust,-1,10:00,4146.75,balance,arriba,39,50,97,114,21,0.76,,True,True,71,-25.36,A,24,opuesto
+2023-05-09,15,ov,ruptura,-1,12:15,4133.75,desequilibrio abajo,dentro,11,-13,-1,46,1,0.77,0.98,True,True,-61,-2.3600000000000003,B,48,60
+2023-05-12,15,ov,ruptura,-1,10:15,4144.0,desequilibrio arriba,dentro,30,-50,-19,37,19,0.62,9.83,True,True,63,58.64,B,48,60
+2023-05-12,30,sa,upthrust,-1,10:30,4141.0,desequilibrio arriba,arriba,42,1,37,55,23,0.87,,True,True,63,35.64,A,24,opuesto
+2023-05-19,30,sa,upthrust,-1,11:30,4203.5,balance,arriba,83,-32,86,134,34,0.99,,True,True,29,-25.36,A,24,opuesto
+2023-05-24,15,ov,ruptura,-1,09:45,4133.5,desequilibrio abajo,dentro,29,-41,-15,60,15,0.88,14.86,True,True,-203,58.64,B,48,60
+2023-05-25,15,ov,ruptura,-1,10:00,4144.75,desequilibrio arriba,dentro,28,-71,-3,80,3,0.55,6.28,True,True,147,-49.36,B,48,60
+2023-05-30,15,ov,ruptura,-1,10:00,4226.25,desequilibrio arriba,dentro,29,-45,-5,53,5,0.7,6.9,True,True,124,58.64,B,48,60
+2023-05-30,30,sa,upthrust,-1,10:30,4219.5,desequilibrio arriba,arriba,54,52,71,72,52,0.72,,True,True,124,-25.36,A,24,opuesto
+2023-05-31,15,ov,ruptura,-1,10:00,4193.5,desequilibrio abajo,abajo,45,-48,-9,52,9,0.96,8.23,True,True,-39,58.64,B,48,60
+2023-06-02,15,ov,ruptura,1,09:45,4270.25,desequilibrio arriba,dentro,63,-84,-60,53,60,0.82,17.35,True,True,90,-49.36,B,48,60
+2023-06-07,30,sa,upthrust,-1,10:30,4292.0,balance,arriba,43,9,48,49,41,0.72,,True,False,15,46.64,A,24,opuesto
+2023-06-09,30,sa,upthrust,-1,12:30,4297.75,balance,arriba,30,7,72,80,21,0.66,2.13,True,True,-12,-25.36,A,24,opuesto
+2023-06-13,15,ov,ruptura,1,09:45,4416.0,desequilibrio arriba,dentro,65,-76,-45,58,45,0.74,15.0,True,True,166,-49.36,B,48,60
+2023-06-16,30,sa,upthrust,-1,10:00,4474.25,balance,arriba,78,-13,137,181,33,0.79,,True,True,-9,-25.36,A,24,opuesto
+2023-06-20,15,ov,ruptura,-1,10:00,4433.25,desequilibrio abajo,abajo,34,-40,-13,33,13,0.87,6.61,True,True,-124,58.64,B,48,60
+2023-06-22,15,ov,ruptura,1,10:00,4406.25,desequilibrio abajo,dentro,32,-32,-20,24,20,0.7,4.9,True,True,-62,58.64,B,48,60
+2023-06-29,15,ov,ruptura,-1,11:00,4418.0,desequilibrio arriba,abajo,12,-49,-4,62,4,0.35,2.05,True,True,78,-49.36,B,48,60
+2023-07-11,15,ov,ruptura,-1,10:15,4443.0,desequilibrio arriba,dentro,37,-42,-14,38,14,0.9,5.54,True,True,62,-49.36,B,48,60
+2023-07-12,15,ov,ruptura,1,10:00,4518.0,desequilibrio arriba,dentro,31,-52,-11,132,11,0.86,4.68,True,True,196,-49.36,B,48,60
+2023-07-20,15,ov,ruptura,-1,10:15,4583.25,desequilibrio abajo,abajo,38,-29,-5,28,5,0.88,6.27,True,True,-54,58.64,B,48,60
+2023-07-27,15,ov,ruptura,-1,11:00,4613.5,desequilibrio arriba,dentro,41,-31,-5,79,5,0.83,2.13,True,True,137,58.64,B,48,60
+2023-08-02,15,ov,ruptura,-1,10:00,4564.75,desequilibrio abajo,dentro,12,-61,-2,71,2,0.46,3.67,False,True,-84,58.64,B,48,60
+2023-08-03,15,ov,ruptura,-1,10:30,4506.5,desequilibrio abajo,abajo,48,-72,-28,58,28,0.98,3.68,True,True,-66,-49.36,B,48,60
+2023-08-09,30,sa,upthrust,-1,11:00,4503.0,desequilibrio arriba,arriba,52,62,78,92,37,0.89,,True,True,170,76.64,A,24,opuesto
+2023-08-18,15,ov,ruptura,1,12:00,4384.5,desequilibrio abajo,dentro,43,-116,-18,108,18,0.89,1.16,True,True,-281,-49.36,B,48,60
+2023-08-21,30,sa,upthrust,-1,10:30,4385.5,balance,arriba,93,20,75,84,83,0.96,,True,True,16,-25.36,A,24,opuesto
+2023-08-22,15,ov,ruptura,-1,10:00,4415.25,desequilibrio arriba,dentro,41,-58,-1,98,1,0.93,5.75,True,True,169,58.64,B,48,60
+2023-08-22,30,sa,upthrust,-1,12:30,4404.25,desequilibrio arriba,arriba,13,67,120,125,7,0.27,2.38,True,True,169,-25.36,A,24,opuesto
+2023-08-24,15,ov,ruptura,-1,10:15,4449.25,desequilibrio arriba,abajo,79,-65,-58,48,58,0.89,5.83,True,True,69,58.64,B,48,60
+2023-08-24,30,sa,upthrust,-1,10:30,4437.75,desequilibrio arriba,arriba,125,-42,38,108,54,1.0,,True,True,69,36.64,A,24,opuesto
+2023-08-28,30,sa,upthrust,-1,12:30,4426.75,balance,arriba,21,47,136,137,19,0.67,1.41,True,True,24,-25.36,A,24,opuesto
+2023-08-30,30,sa,upthrust,-1,10:30,4506.5,balance,arriba,95,-4,125,135,84,0.81,,True,True,0,-25.36,A,24,opuesto
+2023-09-01,30,sa,upthrust,-1,11:00,4520.25,balance,arriba,72,8,21,64,28,0.85,,True,True,98,19.64,A,24,opuesto
+2023-09-06,15,ov,ruptura,-1,10:00,4488.25,desequilibrio abajo,dentro,25,-19,-1,27,1,0.73,5.99,False,True,-60,58.64,B,48,60
+2023-09-20,30,sa,upthrust,-1,11:30,4495.75,balance,arriba,28,17,87,88,26,0.93,,True,True,34,-25.36,A,24,opuesto
+2023-09-21,15,ov,ruptura,-1,10:00,4400.25,desequilibrio abajo,dentro,44,-42,-12,122,12,0.98,4.99,True,True,-355,-49.36,B,48,60
+2023-09-22,15,ov,ruptura,1,10:45,4390.75,desequilibrio abajo,dentro,23,-43,-22,49,22,0.65,2.81,True,True,-100,-49.36,B,48,60
+2023-09-29,30,sa,upthrust,-1,11:30,4352.25,balance,arriba,57,66,111,113,54,0.95,,True,True,88,109.64,A,24,opuesto
+2023-10-05,30,sa,upthrust,-1,10:30,4280.75,balance,arriba,30,23,95,114,10,0.48,,True,True,65,-25.36,A,24,opuesto
+2023-10-12,15,ov,ruptura,-1,09:45,4402.75,desequilibrio arriba,dentro,47,-67,-29,53,29,0.94,8.97,True,True,94,-49.36,B,48,60
+2023-10-12,30,sa,upthrust,-1,10:00,4398.0,desequilibrio arriba,arriba,66,8,66,90,41,0.81,,True,True,94,-25.36,A,24,opuesto
+2023-10-19,15,ov,ruptura,-1,10:30,4328.0,desequilibrio abajo,dentro,86,-30,-24,63,24,0.94,3.93,True,True,-121,-49.36,B,48,60
+2023-10-20,15,ov,ruptura,-1,10:00,4287.5,desequilibrio abajo,dentro,53,-26,-3,33,3,0.98,6.61,True,True,-145,58.64,B,48,60
+2023-10-26,15,ov,ruptura,1,11:00,4195.25,desequilibrio abajo,arriba,39,-52,-10,83,10,0.64,2.29,True,True,-108,-49.36,B,48,60
+2023-11-02,15,ov,ruptura,1,09:45,4299.5,desequilibrio arriba,dentro,24,-85,-12,102,12,0.38,12.79,False,True,84,58.64,B,48,60
+2023-11-08,30,sa,upthrust,-1,10:30,4396.25,balance,arriba,36,-1,23,46,12,0.76,,True,False,-9,21.64,A,24,opuesto
+2023-11-15,15,ov,ruptura,1,10:30,4529.75,desequilibrio arriba,dentro,16,-34,-4,38,4,0.41,2.96,True,True,27,-49.36,B,48,60
+2023-11-17,30,sa,upthrust,-1,10:00,4521.25,desequilibrio arriba,arriba,20,24,49,51,17,0.4,,False,True,74,-25.36,A,24,opuesto
+2023-11-29,15,ov,ruptura,1,10:00,4595.25,desequilibrio arriba,dentro,22,-41,-20,77,20,0.75,5.4,True,True,84,-49.36,B,48,60
+2023-11-29,30,sa,upthrust,-1,11:30,4565.0,desequilibrio arriba,arriba,66,4,45,50,60,0.97,,True,True,84,-25.36,A,24,opuesto
+2023-12-01,15,ov,ruptura,1,11:15,4584.5,desequilibrio arriba,dentro,80,-45,-24,48,24,0.96,5.29,True,True,72,58.64,B,48,60
+2023-12-05,15,ov,ruptura,1,10:15,4570.25,desequilibrio abajo,dentro,30,-43,-19,36,19,0.43,9.21,True,True,-45,58.64,B,48,60
+2023-12-06,15,ov,ruptura,-1,10:30,4580.25,desequilibrio arriba,arriba,52,-15,-5,41,5,0.77,4.91,True,True,40,58.64,B,48,60
+2023-12-06,30,sa,upthrust,-1,12:00,4576.5,desequilibrio arriba,arriba,5,10,32,34,2,0.11,3.05,True,True,40,30.64,A,24,opuesto
+2023-12-13,15,ov,ruptura,1,10:45,4706.5,desequilibrio arriba,abajo,17,-12,-7,12,7,1.0,1.66,True,True,29,58.64,B,48,60
+2023-12-14,15,ov,ruptura,1,09:45,4788.0,desequilibrio arriba,dentro,47,-46,-29,42,29,0.94,11.05,True,True,305,-49.36,B,48,60
+2024-01-11,30,sa,upthrust,-1,10:00,4813.75,balance,arriba,75,35,72,88,58,0.76,,True,True,88,70.64,A,24,opuesto
+2024-01-12,30,sa,upthrust,-1,10:30,4815.5,balance,arriba,40,10,111,129,21,0.6,,True,False,5,-25.36,A,24,opuesto
+2024-01-16,15,ov,ruptura,1,10:30,4808.25,desequilibrio abajo,dentro,42,-51,-16,49,16,0.73,4.45,True,True,-81,-49.36,B,48,60
+2024-01-17,15,ov,ruptura,-1,10:30,4766.25,desequilibrio abajo,abajo,19,-40,-9,65,9,0.45,3.09,False,True,-60,58.64,B,48,60
+2024-01-19,15,ov,ruptura,-1,09:45,4816.0,desequilibrio arriba,dentro,39,-62,-10,74,10,0.9,15.13,True,True,188,-49.36,B,48,60
+2024-01-22,15,ov,ruptura,1,09:45,4890.75,desequilibrio arriba,dentro,24,-35,-14,27,14,0.56,17.13,False,True,58,-49.36,B,48,60
+2024-01-24,15,ov,ruptura,1,10:45,4931.0,desequilibrio arriba,arriba,49,-60,-32,43,32,0.98,3.6,True,True,130,-49.36,B,48,60
+2024-01-31,15,ov,ruptura,-1,09:45,4920.0,desequilibrio abajo,dentro,43,-20,-14,32,14,0.93,11.05,True,True,-101,58.64,B,48,60
+2024-02-02,15,ov,ruptura,1,11:30,4966.0,desequilibrio arriba,abajo,39,-46,-8,104,8,0.78,1.29,True,True,258,58.64,B,48,60
+2024-02-09,15,ov,ruptura,1,13:00,5036.5,desequilibrio arriba,dentro,14,-44,-7,65,7,0.93,0.82,True,True,54,25.64,B,48,60
+2024-02-13,15,ov,ruptura,-1,12:30,4975.0,desequilibrio abajo,abajo,25,-198,-1,215,1,0.83,0.61,True,True,-68,58.64,B,48,60
+2024-02-14,30,sa,upthrust,-1,12:00,4982.25,balance,arriba,41,47,78,100,18,1.0,2.08,True,True,91,-25.36,A,24,opuesto
+2024-02-15,15,ov,ruptura,-1,11:15,5019.25,desequilibrio arriba,abajo,27,-26,-5,34,5,0.54,2.4,True,True,115,-49.36,B,48,60
+2024-02-16,30,sa,upthrust,-1,10:00,5022.25,balance,arriba,93,-9,34,109,17,0.86,,True,True,69,32.64,A,24,opuesto
+2024-02-22,15,ov,ruptura,1,10:00,5072.5,desequilibrio arriba,dentro,55,-49,-23,82,23,0.76,8.86,True,True,335,58.64,B,48,60
+2024-02-23,30,sa,upthrust,-1,11:30,5103.25,balance,arriba,27,19,122,140,8,0.38,,True,True,9,-25.36,A,24,opuesto
+2024-03-05,15,ov,ruptura,-1,09:45,5113.75,desequilibrio abajo,dentro,16,-7,-2,49,2,0.43,19.64,False,True,-92,58.64,B,48,60
+2024-03-08,30,sa,upthrust,-1,11:30,5158.25,balance,arriba,117,2,36,63,89,0.96,,True,True,39,34.64,A,24,opuesto
+2024-03-11,15,ov,ruptura,-1,10:00,5166.75,desequilibrio abajo,dentro,60,-70,-40,55,40,0.98,5.94,True,True,-59,-49.36,B,48,60
+2024-03-12,15,ov,ruptura,1,10:30,5222.5,desequilibrio arriba,dentro,67,-100,-57,55,57,0.94,2.67,True,True,77,58.64,B,48,60
+2024-03-18,15,ov,ruptura,1,09:45,5229.0,desequilibrio arriba,dentro,18,-28,-9,119,9,0.47,17.61,False,True,156,-49.36,B,48,60
+2024-03-19,15,ov,ruptura,1,11:45,5214.25,desequilibrio abajo,dentro,15,-22,-7,70,7,0.45,1.64,True,True,-66,58.64,B,48,60
+2024-03-21,15,ov,ruptura,1,10:30,5319.0,desequilibrio arriba,dentro,16,-28,-7,50,7,0.62,2.26,True,True,288,-49.36,B,48,60
+2024-04-05,15,ov,ruptura,1,09:45,5220.75,desequilibrio abajo,dentro,57,-38,-18,49,18,0.9,8.57,True,True,-348,58.64,B,48,60
+2024-04-09,30,sa,upthrust,-1,10:00,5255.25,balance,arriba,77,2,17,35,58,0.94,,True,True,9,15.64,A,24,opuesto
+2024-04-11,30,sa,upthrust,-1,10:00,5207.5,balance,arriba,53,36,54,64,42,0.71,,True,False,24,52.64,A,24,opuesto
+2024-04-15,30,sa,upthrust,-1,10:30,5185.5,balance,arriba,102,65,138,160,79,0.8,,True,True,104,136.64,A,24,opuesto
+2024-04-17,30,sa,upthrust,-1,10:30,5100.25,balance,arriba,41,3,44,63,21,0.51,,True,True,32,42.64,A,24,opuesto
+2024-04-24,30,sa,upthrust,-1,11:00,5103.25,balance,arriba,50,-14,35,70,14,0.83,,True,True,47,33.64,A,24,opuesto
+2024-04-26,15,ov,ruptura,1,10:00,5126.0,desequilibrio arriba,abajo,40,-22,-5,43,5,0.7,4.37,True,True,330,58.64,B,48,60
+2024-05-03,15,ov,ruptura,1,10:00,5157.25,desequilibrio arriba,dentro,31,-38,-1,189,1,0.64,5.27,True,True,345,-49.36,B,48,60
+2024-05-10,15,ov,ruptura,1,10:00,5262.0,desequilibrio arriba,dentro,13,-29,-8,47,8,0.6,5.25,True,True,101,-49.36,B,48,60
+2024-05-13,30,sa,upthrust,-1,11:00,5249.0,balance,arriba,16,35,45,48,12,0.71,,True,True,46,43.64,A,24,opuesto
+2024-05-15,15,ov,ruptura,1,09:45,5297.0,desequilibrio arriba,dentro,20,-102,-9,114,9,0.43,9.67,False,True,93,58.64,B,48,60
+2024-05-17,15,ov,ruptura,-1,10:15,5318.0,desequilibrio abajo,dentro,17,-10,-1,20,1,0.67,3.93,True,True,-53,-23.36,B,48,60
+2024-05-20,15,ov,ruptura,1,10:00,5344.0,desequilibrio arriba,abajo,44,-46,-31,20,31,0.91,10.52,True,True,50,-49.36,B,48,60
+2024-05-23,15,ov,ruptura,-1,09:45,5345.25,desequilibrio arriba,dentro,53,-38,-33,50,33,0.74,22.76,True,True,52,58.64,B,48,60
+2024-05-23,30,sa,upthrust,-1,10:00,5326.5,desequilibrio arriba,arriba,128,-61,22,93,56,0.88,,True,True,52,-25.36,A,24,opuesto
+2024-05-28,30,sa,upthrust,-1,10:00,5319.75,balance,arriba,47,-6,35,65,16,0.82,,True,True,30,-25.36,A,24,opuesto
+2024-05-29,15,ov,ruptura,-1,12:15,5285.5,desequilibrio abajo,abajo,24,-35,-1,98,1,0.96,0.96,True,True,-120,-49.36,B,48,60
+2024-05-30,15,ov,ruptura,-1,10:45,5258.0,desequilibrio abajo,dentro,29,-26,-8,48,8,0.68,2.77,True,True,-94,-49.36,B,48,60
+2024-06-03,15,ov,ruptura,-1,10:00,5300.5,desequilibrio arriba,arriba,46,-30,-6,32,6,0.67,8.43,True,True,311,-49.36,B,48,60
+2024-06-03,30,sa,upthrust,-1,12:30,5260.25,desequilibrio arriba,arriba,102,120,193,233,61,0.89,3.12,True,True,311,-25.36,A,24,opuesto
+2024-06-05,15,ov,ruptura,1,10:30,5322.25,desequilibrio arriba,arriba,44,-34,-9,53,9,0.88,3.86,True,True,115,58.64,B,48,60
+2024-06-06,30,sa,upthrust,-1,10:00,5362.5,balance,arriba,44,12,138,158,23,0.98,,True,True,24,-25.36,A,24,opuesto
+2024-06-12,15,ov,ruptura,1,09:45,5440.5,desequilibrio arriba,dentro,59,-38,-28,172,28,0.98,10.12,True,True,306,-49.36,B,48,60
+2024-06-19,15,ov,ruptura,-1,10:30,5561.75,desequilibrio arriba,arriba,8,-9,-3,11,3,0.88,1.57,True,True,39,-1.36,B,48,60
+2024-06-20,15,ov,ruptura,-1,10:00,5571.0,desequilibrio arriba,abajo,24,-44,-4,48,4,0.79,5.76,False,True,111,58.64,B,48,60
+2024-06-27,30,sa,upthrust,-1,11:30,5537.5,balance,arriba,34,25,51,53,31,0.67,,True,True,15,-25.36,A,24,opuesto
+2024-06-28,15,ov,ruptura,1,10:15,5584.25,desequilibrio arriba,abajo,90,-76,-67,42,67,0.97,7.25,True,True,97,-49.36,B,48,60
+2024-06-28,30,sa,upthrust,-1,12:30,5550.5,desequilibrio arriba,arriba,37,38,48,53,31,0.55,2.23,True,True,97,46.64,A,24,opuesto
+2024-07-02,15,ov,ruptura,1,09:45,5530.75,desequilibrio abajo,dentro,64,-77,-55,42,55,0.76,19.32,True,True,-76,58.64,B,48,60
+2024-07-03,15,ov,ruptura,1,09:45,5570.25,desequilibrio arriba,dentro,27,-34,-14,25,14,0.79,12.29,True,True,113,58.64,B,48,60
+2024-07-04,15,ov,ruptura,-1,10:00,5588.5,desequilibrio arriba,dentro,16,-26,-7,22,7,1.0,3.31,True,True,246,-1.36,B,48,60
+2024-07-05,15,ov,ruptura,1,09:45,5596.75,desequilibrio arriba,dentro,28,-22,-7,22,7,0.82,10.5,True,True,231,58.64,B,48,60
+2024-07-08,30,sa,upthrust,-1,12:00,5625.25,balance,arriba,16,26,104,107,12,0.5,2.34,True,False,1,5.64,A,24,opuesto
+2024-07-09,15,ov,ruptura,1,10:00,5640.0,desequilibrio arriba,dentro,14,-8,-4,16,4,0.62,6.02,True,True,44,-33.36,B,48,60
+2024-07-11,30,sa,upthrust,-1,10:30,5670.0,desequilibrio arriba,arriba,104,101,119,138,84,0.84,,True,True,159,-25.36,A,24,opuesto
+2024-07-11,15,ov,ruptura,-1,10:30,5670.0,desequilibrio arriba,dentro,55,-58,-37,64,37,0.73,6.18,True,True,159,58.64,B,48,60
+2024-07-24,15,ov,ruptura,-1,09:45,5539.0,desequilibrio abajo,dentro,52,-86,-32,95,32,0.88,16.15,True,True,-204,58.64,B,48,60
+2024-07-25,15,ov,ruptura,-1,10:00,5456.75,desequilibrio abajo,dentro,57,-62,-6,69,6,0.84,5.52,True,True,-138,58.64,B,48,60
+2024-07-29,15,ov,ruptura,-1,10:15,5506.0,desequilibrio arriba,dentro,77,-65,-27,55,27,0.93,6.2,True,True,89,58.64,B,48,60
+2024-07-29,30,sa,upthrust,-1,11:00,5497.5,desequilibrio arriba,arriba,56,-10,74,103,26,0.96,,True,True,89,-25.36,A,24,opuesto
+2024-07-31,15,ov,ruptura,1,10:15,5551.75,desequilibrio arriba,dentro,56,-104,-25,156,25,0.87,4.75,True,True,224,58.64,B,48,60
+2024-08-01,15,ov,ruptura,1,09:45,5598.25,desequilibrio arriba,dentro,89,-64,-32,57,32,0.94,14.32,True,True,87,-49.36,B,48,60
+2024-08-01,30,sa,upthrust,-1,10:30,5550.0,desequilibrio arriba,arriba,184,-42,16,97,102,0.99,,True,True,87,14.64,A,24,opuesto
+2024-08-02,15,ov,ruptura,-1,10:00,5388.5,desequilibrio abajo,dentro,104,-126,-12,192,12,0.91,5.84,True,True,-209,58.64,B,48,60
+2024-08-05,15,ov,ruptura,1,12:30,5279.0,desequilibrio abajo,dentro,86,-206,-56,529,56,0.98,0.86,True,True,-521,-49.36,B,48,60
+2024-08-07,30,sa,upthrust,-1,12:00,5323.0,balance,arriba,81,74,219,230,69,0.67,2.55,True,True,88,217.64,A,24,opuesto
+2024-08-12,30,sa,upthrust,-1,10:00,5352.5,balance,arriba,126,-64,34,120,39,0.87,,True,True,52,-25.36,A,24,opuesto
+2024-08-13,15,ov,ruptura,1,09:45,5414.0,desequilibrio arriba,dentro,51,-44,-34,98,34,0.91,10.29,True,True,141,-49.36,B,48,60
+2024-08-14,30,sa,upthrust,-1,10:00,5452.5,balance,arriba,72,24,127,162,36,0.9,,True,True,50,-25.36,A,24,opuesto
+2024-08-15,15,ov,ruptura,1,10:00,5539.75,desequilibrio arriba,dentro,50,-51,-20,194,20,0.92,4.19,True,True,235,-49.36,B,48,60
+2024-08-20,15,ov,ruptura,1,10:00,5642.5,desequilibrio arriba,abajo,35,-45,-26,31,26,0.87,6.28,True,True,120,-49.36,B,48,60
+2024-08-20,30,sa,upthrust,-1,11:30,5614.25,desequilibrio arriba,arriba,30,52,136,146,19,0.91,,True,True,120,-25.36,A,24,opuesto
+2024-08-21,30,sa,upthrust,-1,11:00,5626.25,balance,arriba,117,25,43,47,112,0.81,,True,True,42,-25.36,A,24,opuesto
+2024-08-22,30,sa,upthrust,-1,11:00,5638.0,balance,arriba,25,12,37,58,3,0.62,,True,True,39,-25.36,A,24,opuesto
+2024-08-26,30,sa,upthrust,-1,10:30,5648.75,balance,arriba,53,-5,81,120,13,0.76,,True,True,45,79.64,A,24,opuesto
+2024-09-02,15,ov,ruptura,1,09:45,5660.25,desequilibrio arriba,dentro,21,-27,-8,35,8,0.83,4.3,True,True,160,17.64,B,48,60
+2024-09-04,15,ov,ruptura,1,09:45,5536.0,desequilibrio abajo,dentro,62,-59,-36,48,36,0.64,19.79,True,True,-249,-49.36,B,48,60
+2024-09-09,30,sa,upthrust,-1,11:00,5449.0,balance,arriba,60,129,150,185,24,1.0,,True,True,157,-25.36,A,24,opuesto
+2024-09-10,30,sa,upthrust,-1,11:00,5479.75,balance,arriba,31,52,76,89,17,0.47,,True,True,37,-25.36,A,24,opuesto
+2024-09-17,15,ov,ruptura,1,10:15,5729.0,desequilibrio arriba,dentro,64,-35,-11,66,11,0.78,6.08,True,True,95,-49.36,B,48,60
+2024-09-19,15,ov,ruptura,1,10:30,5781.75,desequilibrio arriba,dentro,56,-36,-11,171,11,0.98,3.15,True,True,295,-49.36,B,48,60
+2024-09-23,30,sa,upthrust,-1,13:00,5766.25,balance,arriba,25,12,62,64,22,0.65,1.67,True,True,33,-25.36,A,24,opuesto
+2024-09-24,30,sa,upthrust,-1,10:00,5772.5,balance,arriba,52,0,16,39,28,0.91,,True,True,56,14.64,A,24,opuesto
+2024-09-26,15,ov,ruptura,-1,09:45,5815.75,desequilibrio arriba,dentro,47,-41,-10,45,10,0.79,16.73,True,True,195,58.64,B,48,60
+2024-09-26,30,sa,upthrust,-1,13:00,5790.25,desequilibrio arriba,arriba,15,52,65,69,10,0.58,1.27,True,True,195,-25.36,A,24,opuesto
+2024-09-27,30,sa,upthrust,-1,12:00,5802.5,balance,arriba,38,1,52,75,14,0.95,2.47,True,True,-15,50.64,A,24,opuesto
+2024-10-01,15,ov,ruptura,-1,09:45,5775.25,desequilibrio arriba,dentro,138,-132,-125,31,125,0.88,48.63,True,True,92,58.64,B,48,60
+2024-10-04,15,ov,ruptura,-1,10:30,5757.75,desequilibrio arriba,dentro,91,-159,-5,177,5,0.82,3.44,True,True,224,-49.36,B,48,60
+2024-10-24,30,sa,upthrust,-1,10:00,5851.0,balance,arriba,28,53,163,183,7,0.45,,False,True,109,1.64,A,24,opuesto
+2024-10-28,30,sa,upthrust,-1,10:00,5869.5,balance,arriba,46,112,138,178,5,0.87,,True,True,145,-25.36,A,24,opuesto
+2024-10-29,15,ov,ruptura,-1,09:45,5846.5,desequilibrio abajo,dentro,26,-19,-10,47,10,0.41,14.9,False,True,-74,-49.36,B,48,60
+2024-10-31,15,ov,ruptura,-1,09:45,5801.25,desequilibrio abajo,dentro,25,-22,-2,79,2,0.44,15.19,False,True,-287,58.64,B,48,60
+2024-11-11,15,ov,ruptura,-1,10:15,6033.5,desequilibrio arriba,dentro,13,-35,-8,36,8,0.48,4.58,True,True,67,58.64,B,48,60
+2024-11-11,30,sa,upthrust,-1,12:30,6031.75,desequilibrio arriba,arriba,32,25,67,69,29,0.89,1.56,True,True,67,65.64,A,24,opuesto
+2024-11-15,15,ov,ruptura,-1,09:45,5932.75,desequilibrio abajo,dentro,37,-29,-14,51,14,0.72,14.13,True,True,-259,58.64,B,48,60
+2024-11-21,30,sa,upthrust,-1,10:30,5910.0,balance,arriba,142,42,79,125,95,0.95,,True,True,78,-25.36,A,24,opuesto
+2024-11-25,15,ov,ruptura,1,10:30,6021.75,desequilibrio arriba,arriba,48,-32,-4,61,4,0.96,3.15,False,True,105,-49.36,B,48,60
+2024-11-29,15,ov,ruptura,1,10:15,6042.0,desequilibrio arriba,abajo,38,-37,-30,33,30,0.92,7.61,True,True,69,58.64,B,48,60
+2024-12-04,15,ov,ruptura,1,11:00,6085.5,desequilibrio arriba,dentro,23,-16,-2,51,2,1.0,2.64,True,True,71,58.64,B,48,60
+2024-12-05,30,sa,upthrust,-1,10:30,6093.5,desequilibrio arriba,arriba,46,27,73,74,44,0.98,,True,True,34,-25.36,A,24,opuesto
+2024-12-05,15,ov,ruptura,-1,11:00,6092.0,desequilibrio arriba,arriba,13,-13,-10,10,10,0.8,2.01,True,True,34,-49.36,B,48,60
+2024-12-12,15,ov,ruptura,-1,10:15,6070.5,desequilibrio abajo,dentro,34,-50,-29,29,29,0.73,6.24,True,True,-57,-49.36,B,48,60
+2024-12-17,15,ov,ruptura,-1,10:15,6119.75,desequilibrio abajo,dentro,41,-58,-30,46,30,0.93,4.98,True,True,-80,-49.36,B,48,60
+2024-12-19,15,ov,ruptura,1,11:30,5981.75,desequilibrio abajo,arriba,111,-66,-5,168,5,0.95,1.76,True,True,-686,-49.36,B,48,60
+2024-12-20,15,ov,ruptura,1,10:15,5933.5,desequilibrio abajo,dentro,95,-117,-39,149,39,0.96,4.13,True,True,-224,58.64,B,48,60
+2024-12-26,15,ov,ruptura,1,11:00,6090.5,desequilibrio arriba,dentro,41,-48,-6,82,6,0.98,1.77,True,True,170,58.64,B,48,60
+2025-01-02,30,sa,upthrust,-1,11:00,5948.0,balance,arriba,52,44,105,110,46,0.5,,True,True,131,-25.36,A,24,opuesto
+2025-01-06,15,ov,ruptura,1,09:45,6042.5,desequilibrio arriba,dentro,56,-36,-6,112,6,0.71,10.96,True,True,185,58.64,B,48,60
+2025-01-10,15,ov,ruptura,-1,10:15,5856.25,desequilibrio abajo,dentro,137,-237,-127,205,127,0.89,5.89,True,True,-141,-49.36,B,48,60
+2025-01-13,15,ov,ruptura,1,10:45,5846.5,desequilibrio abajo,dentro,110,-104,-31,117,31,0.92,3.21,True,True,-178,-49.36,B,48,60
+2025-01-14,15,ov,ruptura,1,09:45,5907.5,desequilibrio arriba,dentro,62,-73,-6,72,6,0.87,8.78,True,True,232,-49.36,B,48,60
+2025-01-14,30,sa,upthrust,-1,12:00,5846.75,desequilibrio arriba,arriba,109,62,128,172,64,1.0,2.8,True,True,232,-25.36,A,24,opuesto
+2025-01-15,15,ov,ruptura,1,10:00,5981.0,desequilibrio arriba,dentro,40,-68,-5,309,5,0.83,4.81,True,True,290,-49.36,B,48,60
+2025-01-16,30,sa,upthrust,-1,10:00,5982.0,balance,arriba,85,-23,63,100,47,0.93,,True,True,35,-25.36,A,24,opuesto
+2025-01-17,15,ov,ruptura,1,11:00,6039.0,desequilibrio arriba,dentro,36,-58,-14,162,14,0.95,1.64,True,True,154,-32.36,B,48,60
+2025-01-22,15,ov,ruptura,1,10:00,6122.25,desequilibrio arriba,dentro,37,-31,-12,66,12,0.95,6.53,True,True,131,-0.3600000000000001,B,48,60
+2025-01-23,15,ov,ruptura,1,09:45,6118.0,desequilibrio abajo,dentro,28,-19,-3,28,3,0.9,15.29,True,True,-42,58.64,B,48,60
+2025-01-24,30,sa,upthrust,-1,13:00,6141.0,balance,arriba,38,26,100,107,30,0.84,2.04,True,True,48,27.64,A,24,opuesto
+2025-01-27,15,ov,ruptura,1,10:00,6037.0,desequilibrio abajo,dentro,47,-103,-17,339,17,0.94,3.19,True,True,-549,-49.36,B,48,60
+2025-01-28,15,ov,ruptura,-1,09:45,6035.25,desequilibrio arriba,dentro,98,-71,-23,79,23,0.94,14.93,True,True,107,-49.36,B,48,60
+2025-01-30,30,sa,upthrust,-1,10:30,6075.75,balance,arriba,98,-25,47,82,62,0.92,,True,True,34,-25.36,A,24,opuesto
+2025-01-31,15,ov,ruptura,1,10:15,6135.75,desequilibrio arriba,dentro,33,-36,-25,50,25,0.82,6.82,True,True,114,-49.36,B,48,60
+2025-02-03,15,ov,ruptura,1,09:45,5979.5,desequilibrio abajo,dentro,60,-40,-4,92,4,0.6,12.92,False,True,-387,-49.36,B,48,60
+2025-02-05,15,ov,ruptura,1,10:30,6050.25,desequilibrio abajo,arriba,57,-59,-22,61,22,0.97,3.44,True,True,-114,58.64,B,48,60
+2025-02-06,15,ov,ruptura,-1,10:45,6091.25,desequilibrio arriba,dentro,43,-43,-6,47,6,0.74,4.32,True,True,123,-49.36,B,48,60
+2025-02-06,30,sa,upthrust,-1,11:00,6090.25,desequilibrio arriba,arriba,47,76,156,161,41,0.7,,True,True,123,-25.36,A,24,opuesto
+2025-02-10,30,sa,upthrust,-1,10:00,6075.75,balance,arriba,26,104,124,130,19,0.44,,False,False,64,-25.36,A,24,opuesto
+2025-02-11,15,ov,ruptura,1,10:30,6081.0,desequilibrio abajo,dentro,41,-43,-14,50,14,0.87,3.27,True,True,-73,58.64,B,48,60
+2025-02-14,15,ov,ruptura,-1,12:30,6128.25,desequilibrio arriba,dentro,19,-22,-5,57,5,0.9,0.93,True,True,120,-49.36,B,48,60
+2025-02-17,30,sa,upthrust,-1,10:00,6138.5,balance,arriba,23,14,29,33,18,0.71,,True,True,40,-25.36,A,24,opuesto
+2025-02-18,30,sa,upthrust,-1,10:00,6135.75,desequilibrio arriba,arriba,36,3,18,33,20,0.81,,True,True,66,16.64,A,24,opuesto
+2025-02-26,30,sa,upthrust,-1,13:00,5983.75,desequilibrio arriba,arriba,138,38,146,157,126,0.87,3.28,True,True,75,144.64,A,24,opuesto
+2025-02-26,15,ov,ruptura,-1,13:00,5983.75,desequilibrio arriba,abajo,78,-37,-26,47,26,0.79,1.54,True,True,75,58.64,B,48,60
+2025-02-28,15,ov,ruptura,1,10:15,5898.75,desequilibrio abajo,abajo,92,-41,-8,66,8,0.99,5.22,True,True,-315,-49.36,B,48,60
+2025-03-03,15,ov,ruptura,-1,10:00,5951.5,desequilibrio arriba,dentro,117,-135,-58,110,58,0.89,9.12,True,True,422,58.64,B,48,60
+2025-03-04,15,ov,ruptura,-1,09:45,5806.5,desequilibrio abajo,dentro,72,-69,-22,220,22,0.68,15.77,True,True,-522,-49.36,B,48,60
+2025-03-12,30,sa,upthrust,-1,10:00,5608.5,balance,arriba,147,121,175,203,118,0.76,,True,True,248,-25.36,A,24,opuesto
+2025-03-24,15,ov,ruptura,1,09:45,5793.75,desequilibrio arriba,dentro,72,-33,-15,136,15,0.83,12.68,True,True,453,58.64,B,48,60
+2025-03-25,30,sa,upthrust,-1,12:30,5817.75,balance,arriba,20,12,67,68,18,0.79,1.96,True,True,-19,-25.36,A,24,opuesto
+2025-03-28,15,ov,ruptura,-1,10:00,5707.25,desequilibrio abajo,dentro,67,-91,-31,80,31,0.9,5.03,True,True,-100,58.64,B,48,60
+2025-03-31,15,ov,ruptura,-1,10:30,5560.25,desequilibrio abajo,abajo,65,-104,-34,88,34,0.94,2.62,False,True,-154,-49.36,B,48,60
+2025-04-03,15,ov,ruptura,-1,10:15,5486.5,desequilibrio abajo,dentro,105,-125,-42,177,42,0.79,4.19,True,True,-800,-49.36,B,48,60
+2025-04-04,15,ov,ruptura,-1,09:45,5257.25,desequilibrio abajo,dentro,230,-603,-115,596,115,0.84,4.54,True,True,-294,-49.36,B,48,60
+2025-04-07,15,ov,ruptura,-1,09:45,4887.75,desequilibrio abajo,dentro,224,-356,-103,437,103,0.73,6.7,True,True,-529,-49.36,B,48,60
+2025-04-08,30,sa,upthrust,-1,13:00,5123.75,balance,arriba,302,131,469,521,249,0.97,2.94,True,True,333,-25.36,A,24,opuesto
+2025-04-14,30,sa,upthrust,-1,12:00,5409.75,desequilibrio arriba,arriba,172,59,398,417,152,0.9,3.7,True,True,238,-25.36,A,24,opuesto
+2025-04-14,15,ov,ruptura,-1,12:00,5409.75,desequilibrio arriba,arriba,104,-179,-101,186,101,0.84,2.05,True,True,238,58.64,B,48,60
+2025-04-16,15,ov,ruptura,-1,10:00,5348.75,desequilibrio abajo,dentro,116,-155,-67,126,67,0.99,5.65,True,True,-169,-49.36,B,48,60
+2025-04-21,15,ov,ruptura,-1,09:45,5240.25,desequilibrio abajo,dentro,90,-44,-32,145,32,0.81,15.8,True,True,-300,58.64,B,48,60
+2025-04-23,15,ov,ruptura,1,09:45,5472.75,desequilibrio arriba,dentro,129,-96,-69,211,69,0.58,20.09,True,True,518,58.64,B,48,60
+2025-04-28,30,sa,upthrust,-1,10:00,5545.5,balance,arriba,134,-17,135,169,99,0.96,,True,False,-51,-25.36,A,24,opuesto
+2025-05-01,15,ov,ruptura,1,10:30,5661.5,desequilibrio arriba,dentro,69,-61,-29,69,29,0.89,3.24,True,True,447,58.64,B,48,60
+2025-05-05,15,ov,ruptura,1,10:30,5675.75,desequilibrio abajo,dentro,27,-42,-11,54,11,0.58,3.9,True,True,-177,58.64,B,48,60
+2025-05-06,15,ov,ruptura,-1,10:00,5611.25,desequilibrio abajo,dentro,86,-62,-16,112,16,0.83,7.2,True,True,-183,-49.36,B,48,60
+2025-05-08,15,ov,ruptura,-1,10:00,5677.75,desequilibrio arriba,dentro,28,-58,-19,112,19,0.52,4.5,True,True,167,58.64,B,48,60
+2025-05-12,15,ov,ruptura,-1,10:30,5818.25,desequilibrio arriba,dentro,91,-130,-8,166,8,0.86,3.19,True,True,691,-49.36,B,48,60
+2025-05-15,15,ov,ruptura,1,09:45,5896.25,desequilibrio abajo,dentro,32,-70,-8,70,8,0.78,11.13,True,True,-119,58.64,B,48,60
+2025-05-16,30,sa,upthrust,-1,10:30,5940.75,balance,arriba,31,30,106,118,18,0.5,,False,True,61,-25.36,A,24,opuesto
+2025-05-19,15,ov,ruptura,1,09:45,5936.25,desequilibrio abajo,dentro,97,-106,-68,88,68,0.99,13.4,True,True,-252,58.64,B,48,60
+2025-05-21,15,ov,ruptura,1,11:00,5936.5,desequilibrio abajo,dentro,73,-34,-12,92,12,0.97,2.33,True,True,-129,58.64,B,48,60
+2025-05-22,15,ov,ruptura,-1,09:45,5853.25,desequilibrio abajo,dentro,44,-62,-4,72,4,0.51,10.31,True,True,-316,-49.36,B,48,60
+2025-05-27,15,ov,ruptura,-1,09:45,5880.75,desequilibrio arriba,dentro,34,-64,-14,98,14,0.4,18.13,False,True,329,-49.36,B,48,60
+2025-05-29,30,sa,upthrust,-1,11:00,5932.75,desequilibrio arriba,arriba,9,44,85,88,5,0.11,,False,True,281,83.64,A,24,opuesto
+2025-06-12,15,ov,ruptura,1,09:45,6020.75,desequilibrio abajo,dentro,50,-29,-7,82,7,0.91,12.44,True,True,-128,58.64,B,48,60
+2025-06-13,15,ov,ruptura,1,09:45,6007.75,desequilibrio abajo,dentro,62,-59,-36,172,36,0.69,10.78,True,True,-203,-49.36,B,48,60
+2025-06-17,15,ov,ruptura,1,10:00,6071.5,desequilibrio abajo,dentro,42,-50,-9,58,9,0.91,5.58,True,True,-138,-49.36,B,48,60
+2025-06-19,15,ov,ruptura,-1,09:45,5985.75,desequilibrio abajo,dentro,55,-93,-49,94,49,0.92,4.4,True,True,-191,58.64,B,48,60
+2025-06-24,15,ov,ruptura,1,11:30,6134.0,desequilibrio arriba,dentro,21,-47,-15,95,15,0.91,1.3,True,True,243,58.64,B,48,60
+2025-06-26,15,ov,ruptura,1,10:30,6175.5,desequilibrio arriba,dentro,29,-39,-22,40,22,0.93,2.97,True,True,81,58.64,B,48,60
+2025-06-27,15,ov,ruptura,1,10:00,6218.25,desequilibrio arriba,dentro,31,-35,-7,50,7,0.7,6.19,True,True,69,58.64,B,48,60
+2025-06-30,15,ov,ruptura,-1,09:45,6238.25,desequilibrio arriba,dentro,43,-36,-21,37,21,0.82,19.13,True,True,82,-49.36,B,48,60
+2025-07-07,15,ov,ruptura,-1,11:00,6290.0,desequilibrio arriba,dentro,32,-43,-12,52,12,0.78,2.81,True,True,134,58.64,B,48,60
+2025-07-07,30,sa,upthrust,-1,12:30,6274.0,desequilibrio arriba,arriba,70,27,66,69,66,0.56,5.8,True,True,134,-25.36,A,24,opuesto
+2025-07-11,15,ov,ruptura,-1,09:45,6281.5,desequilibrio abajo,dentro,70,-27,-11,72,11,0.92,13.73,True,True,-139,-49.36,B,48,60
+2025-07-14,15,ov,ruptura,1,10:00,6289.0,desequilibrio abajo,arriba,35,-66,-21,58,21,0.51,8.01,False,True,-115,58.64,B,48,60
+2025-07-15,30,sa,upthrust,-1,11:00,6301.0,desequilibrio arriba,arriba,71,-36,25,78,17,0.95,,True,True,109,-25.36,A,24,opuesto
+2025-07-18,30,sa,upthrust,-1,10:00,6345.0,balance,arriba,30,15,92,94,27,0.74,,True,True,29,-25.36,A,24,opuesto
+2025-07-21,15,ov,ruptura,1,10:00,6364.5,desequilibrio arriba,dentro,48,-62,-42,47,42,0.92,9.16,True,True,61,-49.36,B,48,60
+2025-07-22,15,ov,ruptura,-1,10:00,6326.0,desequilibrio abajo,dentro,86,-88,-56,38,56,0.75,18.03,True,True,-82,-49.36,B,48,60
+2025-07-23,15,ov,ruptura,-1,10:00,6356.25,desequilibrio arriba,dentro,33,-55,-19,53,19,0.78,7.76,True,True,135,-49.36,B,48,60
+2025-07-29,30,sa,upthrust,-1,10:30,6431.0,balance,arriba,15,15,46,52,8,0.45,,True,True,45,44.64,A,24,opuesto
+2025-07-31,30,sa,upthrust,-1,11:00,6418.0,desequilibrio arriba,arriba,103,1,109,154,57,0.96,,True,True,148,-25.36,A,24,opuesto
+2025-08-01,15,ov,ruptura,-1,09:45,6270.5,desequilibrio abajo,dentro,165,-161,-121,103,121,0.99,13.18,True,True,-451,58.64,B,48,60
+2025-08-04,15,ov,ruptura,1,09:45,6324.25,desequilibrio arriba,dentro,90,-94,-58,95,58,0.94,24.06,True,True,146,58.64,B,48,60
+2025-08-05,15,ov,ruptura,-1,10:15,6349.25,desequilibrio arriba,dentro,62,-60,-45,37,45,0.94,7.65,True,True,74,58.64,B,48,60
+2025-08-05,30,sa,upthrust,-1,10:30,6344.25,desequilibrio arriba,arriba,82,-6,57,95,43,0.75,,True,True,74,55.64,A,24,opuesto
+2025-08-07,15,ov,ruptura,-1,10:30,6382.25,desequilibrio arriba,dentro,39,-111,-26,152,26,0.58,5.16,True,True,154,58.64,B,48,60
+2025-08-07,30,sa,upthrust,-1,11:00,6371.25,desequilibrio arriba,arriba,61,-1,108,137,31,0.8,,True,True,154,106.64,A,24,opuesto
+2025-08-12,30,sa,upthrust,-1,10:00,6414.0,balance,arriba,104,0,49,76,76,0.87,,True,False,-57,-25.36,A,24,opuesto
+2025-08-26,15,ov,ruptura,1,09:45,6456.25,desequilibrio abajo,dentro,34,-21,-11,42,11,0.87,22.54,True,True,-78,58.64,B,48,60
+2025-08-27,15,ov,ruptura,1,10:30,6489.75,desequilibrio arriba,abajo,13,-10,-6,33,6,0.57,4.31,True,True,123,38.64,B,48,60
+2025-09-02,15,ov,ruptura,-1,11:30,6388.5,desequilibrio abajo,dentro,22,-47,-10,198,10,0.55,1.55,True,True,-276,58.64,B,48,60
+2025-09-03,15,ov,ruptura,1,11:00,6461.75,desequilibrio arriba,dentro,17,-43,-8,96,8,0.67,2.26,True,True,159,-49.36,B,48,60
+2025-09-04,15,ov,ruptura,1,09:45,6471.75,desequilibrio arriba,dentro,35,-35,-12,26,12,0.74,24.52,True,True,59,-49.36,B,48,60
+2025-09-05,15,ov,ruptura,-1,10:15,6508.75,desequilibrio arriba,arriba,87,-64,-25,61,25,1.0,5.73,True,True,159,58.64,B,48,60
+2025-09-05,30,sa,upthrust,-1,10:30,6484.75,desequilibrio arriba,arriba,183,-1,112,162,132,0.89,,True,True,159,110.64,A,24,opuesto
+2025-09-08,15,ov,ruptura,1,10:45,6510.5,desequilibrio arriba,dentro,25,-22,-14,31,14,0.8,3.03,True,True,97,-49.36,B,48,60
+2025-09-16,15,ov,ruptura,-1,09:45,6677.75,desequilibrio arriba,dentro,43,-29,-21,35,21,0.86,20.07,True,True,34,58.64,B,48,60
+2025-09-16,30,sa,upthrust,-1,10:00,6672.75,desequilibrio arriba,arriba,63,-15,10,33,39,0.86,,True,True,34,8.64,A,24,opuesto
+2025-09-18,15,ov,ruptura,-1,09:45,6675.5,desequilibrio arriba,dentro,68,-46,-5,126,5,0.99,13.86,True,True,104,-49.36,B,48,60
+2025-09-26,30,sa,upthrust,-1,10:30,6666.25,balance,arriba,151,28,66,91,125,0.81,,True,True,3,-25.36,A,24,opuesto
+2025-09-29,15,ov,ruptura,-1,11:15,6716.25,desequilibrio arriba,dentro,37,-54,-11,63,11,0.92,2.03,True,True,138,58.64,B,48,60
+2025-10-02,30,sa,upthrust,-1,10:00,6768.5,balance,arriba,48,17,149,152,44,0.64,,True,True,34,11.64,A,24,opuesto
+2025-10-03,15,ov,ruptura,1,10:45,6793.5,desequilibrio arriba,abajo,32,-39,-27,58,27,0.79,3.79,True,True,62,-49.36,B,48,60
+2025-10-06,30,sa,upthrust,-1,10:00,6772.5,balance,arriba,66,2,48,106,7,0.92,,True,True,43,-25.36,A,24,opuesto
+2025-10-07,30,sa,upthrust,-1,10:00,6793.75,balance,arriba,33,17,52,64,20,0.86,,True,False,-44,50.64,A,24,opuesto
+2025-10-14,15,ov,ruptura,-1,09:45,6599.75,desequilibrio abajo,dentro,148,-147,-64,156,64,0.88,14.96,True,True,-230,-49.36,B,48,60
+2025-10-15,30,sa,upthrust,-1,12:00,6715.5,balance,arriba,108,2,216,234,89,0.66,6.29,True,True,83,-25.36,A,24,opuesto
+2025-10-27,15,ov,ruptura,1,10:45,6889.5,desequilibrio arriba,dentro,25,-33,-5,45,5,1.0,2.37,True,True,172,58.64,B,48,60
+2025-10-28,30,sa,upthrust,-1,10:00,6911.5,balance,arriba,64,8,97,116,44,0.77,,True,False,-7,-25.36,A,24,opuesto
+2025-10-29,15,ov,ruptura,1,09:45,6947.0,desequilibrio arriba,dentro,44,-17,-3,45,3,0.91,14.06,True,True,62,-49.36,B,48,60
+2025-11-03,30,sa,upthrust,-1,10:00,6875.75,balance,arriba,136,16,29,108,56,0.91,,True,True,96,27.64,A,24,opuesto
+2025-11-04,15,ov,ruptura,1,10:00,6836.5,desequilibrio abajo,dentro,91,-92,-44,123,44,0.95,6.17,True,True,-286,-49.36,B,48,60
+2025-11-10,15,ov,ruptura,1,09:45,6831.0,desequilibrio arriba,dentro,71,-58,-37,91,37,0.83,22.76,True,True,477,-49.36,B,48,60
+2025-11-12,15,ov,ruptura,-1,10:00,6880.0,desequilibrio arriba,dentro,30,-54,-17,58,17,0.54,9.6,True,True,80,58.64,B,48,60
+2025-11-12,30,sa,upthrust,-1,10:30,6875.0,desequilibrio arriba,arriba,42,6,131,150,22,0.72,,True,True,80,-25.36,A,24,opuesto
+2025-11-14,15,ov,ruptura,1,10:45,6749.0,desequilibrio abajo,dentro,78,-216,-17,268,17,0.92,2.64,True,True,-253,58.64,B,48,60
+2025-11-18,15,ov,ruptura,-1,10:00,6622.0,desequilibrio abajo,dentro,196,-147,-116,128,116,0.99,10.65,True,True,-396,58.64,B,48,60
+2025-11-20,15,ov,ruptura,-1,11:30,6713.5,desequilibrio arriba,arriba,85,-128,-54,123,54,0.8,4.07,True,True,384,58.64,B,48,60
+2025-11-26,15,ov,ruptura,1,09:45,6817.0,desequilibrio arriba,dentro,56,-57,-45,44,45,0.98,19.82,True,True,139,-49.36,B,48,60
+2025-12-02,30,sa,upthrust,-1,10:30,6840.75,balance,arriba,69,50,85,89,64,0.89,,True,False,67,-25.36,A,24,opuesto
+2025-12-04,30,sa,upthrust,-1,10:00,6853.5,balance,arriba,94,-39,34,106,21,0.88,,True,True,5,-25.36,A,24,opuesto
+2025-12-05,15,ov,ruptura,1,10:00,6889.75,desequilibrio arriba,dentro,45,-39,-20,65,20,0.88,6.62,True,True,54,58.64,B,48,60
+2025-12-15,30,sa,upthrust,-1,10:00,6897.25,desequilibrio arriba,arriba,139,23,104,134,108,0.95,,True,True,131,102.64,A,24,opuesto
+2025-12-15,15,ov,ruptura,-1,10:00,6897.25,desequilibrio arriba,dentro,59,-108,-43,97,43,0.89,9.75,True,True,131,58.64,B,48,60
+2025-12-17,30,sa,upthrust,-1,10:00,6858.0,balance,arriba,54,18,97,125,25,0.45,,False,True,67,95.64,A,24,opuesto
+2025-12-22,15,ov,ruptura,1,10:30,6920.0,desequilibrio arriba,arriba,36,-36,-22,53,22,0.85,3.05,True,True,87,58.64,B,48,60
+2025-12-26,15,ov,ruptura,1,09:45,6992.75,desequilibrio arriba,dentro,55,-46,-32,24,32,0.98,33.63,True,True,84,-49.36,B,48,60
+2025-12-31,15,ov,ruptura,-1,10:45,6923.25,desequilibrio abajo,arriba,24,-50,-1,71,1,0.79,1.97,True,True,-61,-49.36,B,48,60
+2026-01-08,15,ov,ruptura,1,10:15,6962.5,desequilibrio abajo,dentro,75,-30,-19,48,19,0.91,5.94,True,True,-145,-49.36,B,48,60
+2026-01-12,15,ov,ruptura,1,09:45,6991.0,desequilibrio abajo,dentro,90,-99,-56,79,56,0.83,22.76,True,True,-151,58.64,B,48,60
+2026-01-15,15,ov,ruptura,1,11:45,7012.5,desequilibrio arriba,dentro,21,-85,-5,160,5,0.87,0.91,True,True,190,-49.36,B,48,60
+2026-01-19,15,ov,ruptura,-1,10:30,6899.5,desequilibrio abajo,abajo,11,-82,-8,118,8,0.37,1.56,False,True,-265,-49.36,B,48,60
+2026-01-20,15,ov,ruptura,1,09:45,6888.75,desequilibrio abajo,dentro,72,-81,-12,108,12,0.95,13.87,True,True,-471,-49.36,B,48,60
+2026-01-22,15,ov,ruptura,-1,10:15,6930.0,desequilibrio arriba,dentro,30,-83,-9,105,9,0.62,5.05,True,True,173,-49.36,B,48,60
+2026-01-27,15,ov,ruptura,-1,09:45,6993.75,desequilibrio arriba,dentro,13,-16,-1,33,1,0.35,20.62,False,True,32,-49.36,B,48,60
+2026-01-28,15,ov,ruptura,-1,10:15,7013.5,desequilibrio arriba,dentro,50,-51,-22,56,22,0.98,5.82,True,True,55,58.64,B,48,60
+2026-01-28,30,sa,upthrust,-1,11:00,7007.5,desequilibrio arriba,arriba,52,-20,10,45,16,0.98,,True,True,55,-25.36,A,24,opuesto
+2026-02-11,30,sa,upthrust,-1,10:00,6981.0,balance,arriba,123,17,46,110,58,0.89,,True,False,-9,-25.36,A,24,opuesto
+2026-02-12,30,sa,upthrust,-1,10:00,6967.25,balance,arriba,103,9,64,106,60,0.83,,True,True,67,-25.36,A,24,opuesto
+2026-03-02,15,ov,ruptura,1,09:45,6845.25,desequilibrio abajo,dentro,164,-128,-21,145,21,0.92,15.18,True,True,-276,58.64,B,48,60
+2026-03-03,15,ov,ruptura,-1,10:00,6746.25,desequilibrio abajo,dentro,99,-86,-19,225,19,0.84,4.87,True,True,-479,-49.36,B,48,60
+2026-03-09,15,ov,ruptura,1,11:15,6705.5,desequilibrio abajo,dentro,49,-118,-19,282,19,0.86,1.53,True,True,-372,58.64,B,48,60
+2026-03-10,15,ov,ruptura,1,10:45,6818.0,desequilibrio arriba,dentro,98,-112,-26,175,26,0.91,2.81,True,True,304,58.64,B,48,60
+2026-03-12,15,ov,ruptura,-1,10:00,6704.0,desequilibrio abajo,dentro,84,-82,-55,122,55,0.75,7.51,True,True,-217,-49.36,B,48,60
+2026-03-19,15,ov,ruptura,-1,10:30,6623.5,desequilibrio abajo,abajo,84,-172,-73,163,73,0.88,2.4,True,True,-225,-49.36,B,48,60
+2026-03-23,30,sa,upthrust,-1,12:30,6618.0,balance,arriba,144,72,237,249,131,0.95,2.03,True,False,-264,-25.36,A,24,opuesto
+2026-03-25,15,ov,ruptura,-1,10:00,6639.5,desequilibrio arriba,dentro,111,-70,-35,79,35,0.97,6.12,True,True,200,-49.36,B,48,60
+2026-03-26,15,ov,ruptura,-1,12:30,6566.75,desequilibrio abajo,dentro,76,-93,-37,167,37,0.9,1.64,True,True,-204,58.64,B,48,60
+2026-03-27,15,ov,ruptura,-1,09:45,6479.25,desequilibrio abajo,dentro,67,-62,-1,251,1,0.56,11.15,False,True,-367,-49.36,B,48,60
+2026-03-31,30,sa,upthrust,-1,11:00,6454.0,balance,arriba,162,104,256,263,154,0.85,,True,True,77,-25.36,A,24,opuesto
+2026-04-02,15,ov,ruptura,1,10:00,6560.25,desequilibrio abajo,dentro,172,-166,-3,219,3,0.94,7.07,True,True,-402,58.64,B,48,60
+2026-04-08,15,ov,ruptura,-1,10:45,6799.25,desequilibrio arriba,dentro,40,-137,-16,171,16,0.81,2.76,True,True,823,58.64,B,48,60
+2026-04-13,15,ov,ruptura,1,10:00,6858.5,desequilibrio abajo,arriba,124,-175,-109,130,109,0.98,11.13,True,True,-167,-49.36,B,48,60
+2026-04-14,15,ov,ruptura,1,09:45,6960.0,desequilibrio arriba,dentro,91,-78,-68,56,68,0.95,18.43,True,True,336,58.64,B,48,60
+2026-04-16,15,ov,ruptura,-1,10:00,7056.25,desequilibrio arriba,dentro,56,-55,-39,33,39,0.59,10.57,True,True,136,-49.36,B,48,60
+2026-04-17,15,ov,ruptura,1,10:15,7151.75,desequilibrio arriba,dentro,42,-77,-19,190,19,0.77,3.25,True,True,217,58.64,B,48,60
+2026-04-20,15,ov,ruptura,1,11:30,7143.0,desequilibrio abajo,arriba,77,-96,-36,115,36,0.89,2.91,True,True,-173,-49.36,B,48,60
+2026-04-21,15,ov,ruptura,-1,11:00,7135.25,desequilibrio arriba,dentro,95,-107,-77,67,77,0.95,3.78,True,True,96,58.64,B,48,60
+2026-04-30,30,sa,upthrust,-1,10:00,7165.25,desequilibrio arriba,arriba,143,23,68,69,141,0.88,,True,True,146,-25.36,A,24,opuesto
+2026-04-30,15,ov,ruptura,-1,10:00,7165.25,desequilibrio arriba,dentro,80,-123,-11,167,11,0.8,6.0,True,True,146,-49.36,B,48,60
+2026-05-05,15,ov,ruptura,1,09:45,7271.5,desequilibrio arriba,dentro,30,-67,-11,94,11,0.74,14.09,True,True,110,58.64,B,48,60
+2026-05-06,15,ov,ruptura,1,10:00,7346.0,desequilibrio arriba,dentro,59,-147,-12,178,12,0.91,3.8,True,True,85,58.64,B,48,60
+2026-05-07,15,ov,ruptura,-1,09:45,7391.0,desequilibrio arriba,dentro,38,-26,-2,48,2,0.9,14.42,True,True,123,-49.36,B,48,60
+2026-05-07,30,sa,upthrust,-1,13:00,7368.5,desequilibrio arriba,arriba,73,7,165,214,23,0.8,2.2,True,True,123,-25.36,A,24,opuesto
+2026-05-12,15,ov,ruptura,-1,10:00,7396.25,desequilibrio abajo,dentro,72,-75,-28,65,28,0.87,8.07,True,True,-83,-49.36,B,48,60
+2026-05-13,15,ov,ruptura,-1,09:45,7413.5,desequilibrio arriba,dentro,65,-35,-19,93,19,0.8,14.05,True,True,59,-49.36,B,48,60
+2026-05-15,15,ov,ruptura,-1,09:45,7427.5,desequilibrio abajo,dentro,139,-94,-14,192,14,0.99,12.82,True,True,-294,-49.36,B,48,60
+2026-05-18,15,ov,ruptura,1,10:00,7445.75,desequilibrio abajo,arriba,123,-222,-96,169,96,0.78,6.35,True,True,-254,-49.36,B,48,60
+2026-05-26,15,ov,ruptura,1,10:15,7548.25,desequilibrio arriba,abajo,38,-30,-4,50,4,0.97,3.77,True,True,135,-49.36,B,48,60
+2026-06-04,15,ov,ruptura,1,10:00,7559.5,desequilibrio abajo,dentro,65,-77,-39,58,39,0.76,5.38,True,True,-136,58.64,B,48,60
+2026-06-09,30,sa,upthrust,-1,10:30,7433.5,balance,arriba,156,77,110,176,89,0.68,,True,True,119,108.64,A,24,opuesto
+2026-06-12,30,sa,upthrust,-1,10:00,7445.25,balance,arriba,174,-70,313,459,27,0.73,,True,True,37,-25.36,A,24,opuesto
+2026-06-15,15,ov,ruptura,1,09:45,7609.5,desequilibrio arriba,dentro,45,-75,-37,68,37,0.63,20.53,False,True,374,58.64,B,48,60
+2026-06-23,15,ov,ruptura,1,10:15,7484.0,desequilibrio abajo,dentro,82,-202,-48,199,48,0.94,4.58,True,True,-439,-49.36,B,48,60
+2026-06-26,15,ov,ruptura,1,10:00,7401.5,desequilibrio abajo,dentro,122,-81,-4,137,4,0.88,6.95,True,True,-226,58.64,B,48,60
+2026-06-29,30,sa,upthrust,-1,10:30,7449.75,balance,arriba,45,108,173,176,41,0.21,,True,True,169,-25.36,A,24,opuesto
+2026-07-06,15,ov,ruptura,1,10:15,7573.0,desequilibrio arriba,dentro,59,-45,-28,53,28,0.97,4.54,True,True,205,58.64,B,48,60
+2026-07-09,15,ov,ruptura,1,11:00,7562.0,desequilibrio arriba,dentro,62,-62,-34,74,34,0.9,2.07,True,True,87,58.64,B,48,60
+2026-07-15,30,sa,upthrust,-1,12:00,7596.25,desequilibrio arriba,arriba,50,23,70,72,47,0.77,2.13,True,True,69,68.64,A,24,opuesto
+2026-07-15,15,ov,ruptura,-1,12:00,7596.25,desequilibrio arriba,arriba,26,-46,-11,42,11,0.62,1.04,True,True,69,58.64,B,48,60
+2026-07-17,15,ov,ruptura,1,10:15,7528.75,desequilibrio abajo,abajo,66,-60,-27,118,27,0.76,5.77,True,True,-354,-49.36,B,48,60
+2026-07-27,15,ov,ruptura,-1,09:45,7493.25,desequilibrio arriba,dentro,84,-79,-44,76,44,0.97,17.47,True,True,281,58.64,B,48,60
+2026-07-27,30,sa,upthrust,-1,10:30,7440.75,desequilibrio arriba,arriba,155,-8,35,119,70,0.97,,True,True,281,33.64,A,24,opuesto
+2026-08-05,30,sa,upthrust,-1,11:30,7768.75,balance,arriba,92,-18,218,287,22,0.75,,True,True,98,-25.36,A,24,opuesto
+2026-08-11,30,sa,upthrust,-1,10:00,7782.25,balance,arriba,42,28,44,50,35,0.49,,False,True,53,42.64,A,24,opuesto
+2026-08-12,30,sa,upthrust,-1,10:00,7770.5,balance,arriba,95,85,110,128,76,0.82,,True,False,80,-25.36,A,24,opuesto
+2026-08-18,15,ov,ruptura,-1,10:15,7721.25,desequilibrio abajo,dentro,47,-37,-1,74,1,0.71,5.15,True,True,-254,23.64,B,48,60
+2026-08-25,15,ov,ruptura,-1,10:30,7680.0,desequilibrio arriba,dentro,39,-73,-9,111,9,1.0,3.18,True,True,113,58.64,B,48,60
+2026-08-27,15,ov,ruptura,1,11:00,7735.25,desequilibrio arriba,dentro,42,-51,-11,69,11,0.93,2.5,True,True,132,58.64,B,48,60
+2026-08-28,30,sa,upthrust,-1,10:30,7742.0,balance,arriba,75,18,81,95,60,0.54,,True,False,10,-25.36,A,24,opuesto
+2026-08-31,15,ov,ruptura,-1,09:45,7686.0,desequilibrio abajo,dentro,74,-92,-32,75,32,0.96,18.81,True,True,-53,-49.36,B,48,60
+2026-09-11,15,ov,ruptura,1,10:00,7681.0,desequilibrio arriba,dentro,66,-167,-33,216,33,0.94,4.17,True,True,165,-49.36,B,48,60
+2026-09-14,15,ov,ruptura,1,10:00,7683.25,desequilibrio abajo,dentro,24,-34,-2,70,2,0.46,5.78,True,True,-221,-49.36,B,48,60
+2026-09-16,15,ov,ruptura,1,10:00,7684.25,desequilibrio arriba,dentro,60,-46,-11,55,11,0.87,5.23,True,True,75,-49.36,B,48,60
+2026-09-17,30,sa,upthrust,-1,10:00,7693.75,balance,arriba,91,56,286,307,69,0.8,,True,False,148,-25.36,A,24,opuesto
+2026-09-21,15,ov,ruptura,1,10:00,7774.75,desequilibrio arriba,dentro,37,-50,-17,98,17,0.97,6.07,True,True,301,58.64,B,48,60
+2026-09-24,15,ov,ruptura,1,10:00,7747.75,desequilibrio abajo,dentro,37,-46,-12,99,12,0.88,3.82,True,True,-144,-49.36,B,48,60
+2026-09-28,15,ov,ruptura,-1,10:15,7762.0,desequilibrio abajo,dentro,48,-55,-8,61,8,0.81,3.46,True,True,-107,58.64,B,48,60
+2026-09-30,15,ov,ruptura,1,10:00,7767.5,desequilibrio arriba,dentro,79,-59,-16,89,16,0.99,5.56,True,True,132,-49.36,B,48,60
+2026-10-01,15,ov,ruptura,-1,10:00,7711.25,desequilibrio abajo,dentro,63,-127,-33,109,33,0.93,5.34,True,True,-108,58.64,B,48,60
+2026-10-16,30,sa,upthrust,-1,10:00,7783.75,balance,arriba,79,47,98,163,13,0.83,,True,True,123,-25.36,A,24,opuesto
+2026-10-21,30,sa,upthrust,-1,10:00,7774.0,balance,arriba,28,79,115,118,24,0.42,,False,False,80,-25.36,A,24,opuesto
+2026-10-22,15,ov,ruptura,-1,10:30,7698.5,desequilibrio abajo,dentro,107,-107,-51,112,51,0.92,4.15,True,True,-306,-49.36,B,48,60
+2026-10-27,30,sa,upthrust,-1,10:00,7723.25,balance,arriba,88,27,74,92,69,0.81,,True,True,73,-25.36,A,24,opuesto
+2026-10-28,30,sa,upthrust,-1,10:00,7765.75,balance,arriba,47,34,92,117,21,0.45,,False,True,23,-25.36,A,24,opuesto
+2026-10-30,15,ov,ruptura,-1,09:45,7656.75,desequilibrio abajo,dentro,54,-55,-37,73,37,0.65,14.11,True,True,-327,-49.36,B,48,60
+2026-11-03,15,ov,ruptura,1,09:45,7596.75,desequilibrio abajo,dentro,82,-131,-55,105,55,0.99,5.91,True,True,-373,-49.36,B,48,60
+2026-11-11,15,ov,ruptura,1,10:45,7619.75,desequilibrio arriba,dentro,57,-20,-3,117,3,0.89,2.54,True,True,364,58.64,B,48,60
+2026-11-19,15,ov,ruptura,-1,10:15,7378.0,desequilibrio arriba,dentro,138,-156,-63,187,63,0.99,5.14,True,True,307,58.64,B,48,60
+2026-11-19,30,sa,upthrust,-1,10:30,7343.5,desequilibrio arriba,arriba,276,13,42,130,187,0.95,,True,True,307,40.64,A,24,opuesto
