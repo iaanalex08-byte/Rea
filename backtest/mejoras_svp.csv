@@ -1,0 +1,110 @@
+regla,prueba,cambio,ops,gana%,PF,PF_18_22,PF_23_26,neto_1ES,real
+A,temporalidad,5 min,393,35.9,1.29,1.41,1.17,22756,
+A,temporalidad,15 min,346,36.4,1.23,1.36,1.09,15605,
+A,temporalidad,30 min,297,40.1,1.45,1.67,1.23,25201,
+A,entrada,al cierre de la vela de señal,297,40.1,1.45,1.67,1.23,25201,
+A,entrada,esperar que la vela siguiente cierre a favor,113,51.3,1.56,1.55,1.58,9442,
+A,entrada,orden límite en el nivel (retesteo),193,35.2,1.15,1.08,1.22,5819,
+A,filtro,EMA 20 a favor,257,40.5,1.46,1.68,1.22,21856,False
+A,filtro,EMA 50 a favor,202,45.5,1.74,1.78,1.68,25141,True
+A,filtro,EMA 50 en contra,95,28.4,1.0,1.45,0.64,60,False
+A,filtro,EMA 20 sobre EMA 50 en contra,266,38.7,1.32,1.49,1.16,16315,False
+A,filtro,VWAP a favor,284,40.1,1.47,1.72,1.2,24797,False
+A,filtro,Vela de señal con cuerpo a favor,296,39.9,1.44,1.67,1.19,24155,False
+A,filtro,RSI a favor 40–60,184,38.0,1.4,1.63,1.19,14422,False
+A,filtro,RSI a favor > 60,111,42.3,1.48,1.67,1.24,9476,False
+A,filtro,Volumen vs mismo horario: bajo,102,41.2,1.54,1.92,1.18,10103,False
+A,filtro,Volumen vs mismo horario: medio,90,36.7,1.32,1.63,0.93,5670,False
+A,filtro,Volumen vs mismo horario: alto,98,41.8,1.41,1.3,1.51,7471,False
+A,filtro,Volumen vs mismo horario: no bajo,188,39.4,1.37,1.48,1.26,13142,False
+A,filtro,Tamaño de la vela vs ATR: bajo,111,45.9,1.6,1.83,1.41,11300,True
+A,filtro,Tamaño de la vela vs ATR: medio,97,34.0,1.26,1.47,0.96,5114,False
+A,filtro,Tamaño de la vela vs ATR: no bajo,186,36.6,1.38,1.6,1.12,13900,False
+A,filtro,Mecha de rechazo: medio,126,48.4,1.83,1.49,2.18,16758,False
+A,filtro,Mecha de rechazo: alto,99,30.3,1.25,2.18,0.41,5367,False
+A,filtro,Mecha de rechazo: no bajo,225,40.4,1.53,1.83,1.23,22125,False
+A,filtro,Cierre dentro de la vela: bajo,111,38.7,1.28,1.21,1.33,5763,False
+A,filtro,Cierre dentro de la vela: medio,99,36.4,1.57,1.78,1.3,11342,True
+A,filtro,Cierre dentro de la vela: no bajo,186,40.9,1.56,1.91,1.16,19438,False
+A,filtro,Rango del overnight: medio,98,43.9,1.32,1.33,1.31,5459,False
+A,filtro,Rango del overnight: alto,133,35.3,1.8,2.52,1.3,21676,True
+A,filtro,Rango del overnight: no bajo,231,39.0,1.61,1.99,1.3,27135,True
+A,filtro,Distancia al VWAP: medio,100,40.0,1.2,1.39,0.99,3712,False
+A,filtro,Distancia al VWAP: alto,114,37.7,1.94,2.69,1.43,21249,True
+A,filtro,Distancia al VWAP: no bajo,214,38.8,1.61,2.01,1.25,24962,True
+A,filtro,Señal antes de las 11:00,220,40.5,1.56,1.98,1.12,22735,False
+A,filtro,Señal de 10:00 a 12:00,264,40.9,1.54,1.8,1.26,26362,True
+B,temporalidad,5 min,762,49.0,1.11,1.15,1.05,23758,
+B,temporalidad,15 min,721,51.9,1.3,1.42,1.15,56730,
+B,temporalidad,30 min,656,52.0,1.31,1.38,1.22,52098,
+B,entrada,al cierre de la vela de señal,721,51.9,1.3,1.42,1.15,56730,
+B,entrada,esperar que la vela siguiente cierre a favor,375,50.1,1.22,1.2,1.24,21900,
+B,entrada,orden límite en el nivel (retesteo),438,50.9,1.14,1.17,1.1,16354,
+B,filtro,EMA 20 a favor,718,51.8,1.3,1.42,1.15,56294,False
+B,filtro,EMA 50 a favor,717,52.0,1.31,1.43,1.16,57848,False
+B,filtro,EMA 20 sobre EMA 50 a favor,445,53.3,1.39,1.73,1.01,43572,False
+B,filtro,EMA 20 sobre EMA 50 en contra,276,49.6,1.17,1.02,1.39,13158,False
+B,filtro,VWAP a favor,672,51.9,1.31,1.43,1.16,54038,False
+B,filtro,Vela de señal con cuerpo a favor,720,51.8,1.3,1.42,1.14,55997,False
+B,filtro,RSI a favor > 60,573,53.1,1.39,1.48,1.27,56359,False
+B,filtro,Volumen vs mismo horario: medio,239,49.4,1.12,1.27,0.95,7962,False
+B,filtro,Volumen vs mismo horario: alto,251,51.4,1.3,1.39,1.21,21021,False
+B,filtro,Volumen vs mismo horario: no bajo,490,50.4,1.21,1.34,1.08,28982,False
+B,filtro,Tamaño de la vela vs ATR: bajo,261,55.9,1.51,1.66,1.37,31076,True
+B,filtro,Tamaño de la vela vs ATR: medio,252,46.0,1.01,1.12,0.89,1004,False
+B,filtro,Tamaño de la vela vs ATR: no bajo,460,49.6,1.2,1.33,1.02,25655,False
+B,filtro,Mecha de rechazo: bajo,240,52.5,1.33,1.43,1.2,20745,False
+B,filtro,Mecha de rechazo: medio,256,51.2,1.24,1.68,0.81,16760,False
+B,filtro,Mecha de rechazo: alto,225,52.0,1.34,1.16,1.64,19225,False
+B,filtro,Mecha de rechazo: no bajo,481,51.6,1.29,1.42,1.13,35985,False
+B,filtro,Cierre dentro de la vela: bajo,222,47.3,1.01,1.05,0.95,614,False
+B,filtro,Cierre dentro de la vela: medio,264,56.4,1.66,1.83,1.48,40074,True
+B,filtro,Cierre dentro de la vela: alto,235,51.1,1.26,1.49,1.01,16043,False
+B,filtro,Cierre dentro de la vela: no bajo,499,53.9,1.46,1.66,1.24,56117,True
+B,filtro,Rango del overnight: medio,257,50.6,1.24,1.27,1.2,17268,False
+B,filtro,Rango del overnight: alto,290,53.1,1.31,1.56,1.1,25970,False
+B,filtro,Rango del overnight: no bajo,547,51.9,1.28,1.41,1.14,43238,False
+B,filtro,Distancia al VWAP: medio,242,50.8,1.29,1.41,1.14,17848,False
+B,filtro,Distancia al VWAP: alto,287,52.3,1.3,1.57,1.08,24808,False
+B,filtro,Distancia al VWAP: no bajo,529,51.6,1.3,1.49,1.1,42657,False
+B,filtro,Señal antes de las 11:00,640,51.1,1.26,1.38,1.11,43982,False
+B,filtro,Señal de 10:00 a 12:00,455,53.8,1.4,1.59,1.2,45090,True
+C,temporalidad,5 min,202,29.7,1.24,1.27,1.2,11641,
+C,temporalidad,15 min,291,29.6,1.15,1.3,0.97,14640,
+C,temporalidad,30 min,316,40.8,1.29,1.28,1.29,33490,
+C,entrada,al cierre de la vela de señal,316,40.8,1.29,1.28,1.29,33490,
+C,entrada,esperar que la vela siguiente cierre a favor,157,45.9,1.03,1.18,0.85,2156,
+C,entrada,orden límite en el nivel (retesteo),194,28.9,1.02,0.78,1.41,839,
+C,filtro,EMA 20 a favor,135,48.9,1.39,1.34,1.47,22267,False
+C,filtro,EMA 20 en contra,181,34.8,1.19,1.22,1.14,11223,False
+C,filtro,EMA 50 a favor,151,47.7,1.57,1.95,1.25,27345,False
+C,filtro,EMA 50 en contra,165,34.5,1.09,0.97,1.33,6145,False
+C,filtro,EMA 20 sobre EMA 50 a favor,141,44.0,1.5,1.78,1.24,21365,False
+C,filtro,EMA 20 sobre EMA 50 en contra,175,38.3,1.16,1.07,1.33,12125,False
+C,filtro,VWAP a favor,244,42.2,1.24,1.23,1.27,25164,False
+C,filtro,Vela de señal con cuerpo a favor,219,43.8,1.28,1.27,1.31,26252,False
+C,filtro,Vela de señal con cuerpo en contra,97,34.0,1.3,1.37,1.23,7238,False
+C,filtro,RSI a favor 40–60,220,44.5,1.56,1.47,1.7,41172,True
+C,filtro,Volumen vs mismo horario: bajo,102,39.2,1.16,1.72,0.57,4803,False
+C,filtro,Volumen vs mismo horario: medio,102,46.1,1.98,1.53,2.84,29378,True
+C,filtro,Volumen vs mismo horario: alto,106,38.7,1.02,0.99,1.06,1173,False
+C,filtro,Volumen vs mismo horario: no bajo,208,42.3,1.36,1.2,1.59,30551,False
+C,filtro,Tamaño de la vela vs ATR: bajo,104,36.5,1.24,1.23,1.25,7932,False
+C,filtro,Tamaño de la vela vs ATR: medio,104,42.3,1.79,1.91,1.57,28369,True
+C,filtro,Tamaño de la vela vs ATR: alto,107,43.9,1.01,0.88,1.14,393,False
+C,filtro,Tamaño de la vela vs ATR: no bajo,211,43.1,1.36,1.4,1.31,28763,True
+C,filtro,Mecha de rechazo: bajo,107,47.7,2.06,1.98,2.21,35368,True
+C,filtro,Mecha de rechazo: medio,109,37.6,0.99,1.16,0.8,-541,False
+C,filtro,Mecha de rechazo: alto,100,37.0,0.97,0.85,1.15,-1338,False
+C,filtro,Mecha de rechazo: no bajo,209,37.3,0.98,0.99,0.97,-1878,False
+C,filtro,Cierre dentro de la vela: bajo,102,34.3,1.4,1.76,0.99,9078,False
+C,filtro,Cierre dentro de la vela: alto,120,49.2,1.67,2.08,1.32,34660,True
+C,filtro,Cierre dentro de la vela: no bajo,214,43.9,1.26,1.18,1.37,24412,False
+C,filtro,Rango del overnight: medio,118,46.6,1.51,1.34,1.72,18081,False
+C,filtro,Rango del overnight: alto,123,38.2,1.26,1.35,1.15,17859,False
+C,filtro,Rango del overnight: no bajo,241,42.3,1.35,1.35,1.35,35940,False
+C,filtro,Distancia al VWAP: bajo,103,33.0,1.14,1.15,1.13,3074,False
+C,filtro,Distancia al VWAP: alto,123,48.8,1.34,1.37,1.31,24409,False
+C,filtro,Distancia al VWAP: no bajo,213,44.6,1.32,1.32,1.33,30416,False
+C,filtro,Señal antes de las 11:00,316,40.8,1.29,1.28,1.29,33490,False
+C,filtro,Señal de 10:00 a 12:00,316,40.8,1.29,1.28,1.29,33490,False
