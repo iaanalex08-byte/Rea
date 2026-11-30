@@ -1,0 +1,6 @@
+opción,ops,gana%,PF,PF_18_22,PF_23_26,ticks_op,caída_1ES,rachas,Lucid_4MES%
+Base: operar igual todos los días,2307,61.2,1.07,1.05,1.09,1.06,-23736,13/6,26
+Días malos con medio tamaño,2307,61.2,1.12,1.13,1.12,1.53,-14145,13/6,39
+Días malos invertidos (contra la EMA),2307,62.8,1.14,1.17,1.1,2.17,-10473,14/8,31
+Perfil OV en contra → a favor del perfil; otros malos medio tamaño,2307,61.4,1.11,1.16,1.04,1.52,-12982,18/6,27
+"Solo días buenos (referencia, no opera todos)",1357,64.1,1.23,1.29,1.17,3.4,-6590,16/7,42
