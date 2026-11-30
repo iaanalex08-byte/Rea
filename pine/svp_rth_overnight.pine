@@ -11,11 +11,11 @@
 //      Ampliar POC / VAH / VAL a la derecha: desactivado
 //  Uso: futuros (ES, MES, NQ, MNQ…) en 30 min con horario extendido (ETH).
 // ════════════════════════════════════════════════════════════════════════════
-indicator("SVP RTH + Overnight", "SVP RTH/ON", overlay = true, max_polys_count = 100,
+indicator("SVP RTH + Overnight", "SVP RTH/ON", overlay = true, max_polylines_count = 100,
      max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500, max_bars_back = 5000)
 
 // ───────────────────────────── GENERAL ─────────────────────────────
-G0 = "⚙ General"
+G0 = "General"
 tz        = input.string("America/New_York", "Zona horaria", group = G0)
 showLive  = input.bool(true, "Mostrar perfil en desarrollo (sesión actual)", group = G0)
 lblSize   = input.string(size.small, "Tamaño de etiquetas", options = [size.tiny, size.small, size.normal], group = G0)
@@ -24,72 +24,70 @@ EXT_NAKED = "Hasta que se toque (naked)"
 EXT_RIGHT = "Siempre a la derecha"
 
 // ───────────────────────────── OVERNIGHT ─────────────────────────────
-G1 = "🌙 Overnight (ETH) · Entradas"
-G1s = "🌙 Overnight (ETH) · Estilo"
-o_on      = input.bool(true, "Activar", group = G1)
-o_sess    = input.session("1800-0930", "Sesión personalizada", group = G1)
-o_vtype   = input.string("Arriba/Abajo", "Volumen", options = ["Arriba/Abajo", "Total", "Delta"], group = G1)
-o_va      = input.int(70, "Volumen del área de valor", minval = 1, maxval = 100, group = G1)
-o_rmode   = input.string("Número de filas", "Diseño de las filas", options = ["Número de filas", "Ticks por fila"], group = G1)
-o_rsize   = input.int(100, "Tamaño de la fila", minval = 1, maxval = 1000, group = G1)
-o_extPoc  = input.bool(false, "Ampliar POC a la derecha", group = G1)
-o_extVah  = input.bool(false, "Ampliar límite superior de la zona de valor (VAH) a la derecha", group = G1)
-o_extVal  = input.bool(false, "Ampliar límite inferior de la zona de valor (VAL) a la derecha", group = G1)
-o_ext     = input.string(EXT_RIGHT, "Modo de ampliación", options = [EXT_NAKED, EXT_RIGHT], group = G1,
-     tooltip = "Cómo se amplían los niveles marcados arriba: sin límite o solo hasta que el precio los toque (naked).")
-o_keep    = input.int(5, "Perfiles a mostrar", minval = 1, maxval = 7, group = G1)
-o_width   = input.int(70, "Ancho (% de la sesión)", minval = 1, maxval = 100, inline = "o1", group = G1s)
-o_place   = input.string("Izquierda", "", options = ["Izquierda", "Derecha"], inline = "o1", group = G1s)
-o_upVa    = input.color(color.new(#B2B5BE, 45), "Área de valor ↑", inline = "o2", group = G1s)
-o_dnVa    = input.color(color.new(#787B86, 45), "↓", inline = "o2", group = G1s)
-o_up      = input.color(color.new(#B2B5BE, 78), "Fuera de VA ↑", inline = "o3", group = G1s)
-o_dn      = input.color(color.new(#787B86, 78), "↓", inline = "o3", group = G1s)
-o_poc     = input.bool(true, "POC", inline = "o4", group = G1s)
-o_pocCol  = input.color(color.white, "", inline = "o4", group = G1s)
-o_vaLn    = input.bool(false, "VAH/VAL", inline = "o4", group = G1s)
-o_vaLnCol = input.color(#2962FF, "", inline = "o4", group = G1s)
-o_hl      = input.bool(false, "ONH/ONL", inline = "o5", group = G1s)
-o_hlCol   = input.color(#26A69A, "", inline = "o5", group = G1s)
-o_box     = input.bool(false, "Caja de Value Area", inline = "o6", group = G1s)
-o_boxCol  = input.color(color.new(#2962FF, 90), "", inline = "o6", group = G1s)
-o_bg      = input.bool(true, "Fondo de sesión", inline = "o7", group = G1s)
-o_bgCol   = input.color(color.new(#1E3A8A, 88), "", inline = "o7", group = G1s)
-o_lw      = input.int(2, "Grosor", minval = 1, maxval = 4, inline = "o8", group = G1s)
-o_lbl     = input.bool(false, "Etiquetas", inline = "o8", group = G1s)
+G1  = "Overnight (ETH) - Entradas"
+G1s = "Overnight (ETH) - Estilo"
+o_on      = input.bool(true, "Activar ON", group = G1)
+o_sess    = input.session("1800-0930", "Sesión personalizada ON", group = G1)
+o_vtype   = input.string("Arriba/Abajo", "Volumen ON", options = ["Arriba/Abajo", "Total", "Delta"], group = G1)
+o_va      = input.int(70, "Volumen del área de valor ON", minval = 1, maxval = 100, group = G1)
+o_rmode   = input.string("Número de filas", "Diseño de las filas ON", options = ["Número de filas", "Ticks por fila"], group = G1)
+o_rsize   = input.int(100, "Tamaño de la fila ON", minval = 1, maxval = 1000, group = G1)
+o_extPoc  = input.bool(false, "Ampliar POC a la derecha ON", group = G1)
+o_extVah  = input.bool(false, "Ampliar VAH a la derecha ON", group = G1)
+o_extVal  = input.bool(false, "Ampliar VAL a la derecha ON", group = G1)
+o_ext     = input.string(EXT_RIGHT, "Modo de ampliación ON", options = [EXT_NAKED, EXT_RIGHT], group = G1)
+o_keep    = input.int(5, "Perfiles a mostrar ON", minval = 1, maxval = 7, group = G1)
+o_width   = input.int(70, "Ancho % ON", minval = 1, maxval = 100, group = G1s)
+o_place   = input.string("Izquierda", "Ubicación ON", options = ["Izquierda", "Derecha"], group = G1s)
+o_upVa    = input.color(color.new(#B2B5BE, 45), "Color VA alcista ON", group = G1s)
+o_dnVa    = input.color(color.new(#787B86, 45), "Color VA bajista ON", group = G1s)
+o_up      = input.color(color.new(#B2B5BE, 78), "Color fuera VA alcista ON", group = G1s)
+o_dn      = input.color(color.new(#787B86, 78), "Color fuera VA bajista ON", group = G1s)
+o_poc     = input.bool(true, "Mostrar POC ON", group = G1s)
+o_pocCol  = input.color(color.white, "Color POC ON", group = G1s)
+o_vaLn    = input.bool(false, "Mostrar líneas VAH y VAL ON", group = G1s)
+o_vaLnCol = input.color(#2962FF, "Color VAH y VAL ON", group = G1s)
+o_hl      = input.bool(false, "Mostrar ONH y ONL ON", group = G1s)
+o_hlCol   = input.color(#26A69A, "Color ONH y ONL ON", group = G1s)
+o_box     = input.bool(false, "Mostrar caja de Value Area ON", group = G1s)
+o_boxCol  = input.color(color.new(#2962FF, 90), "Color caja VA ON", group = G1s)
+o_bg      = input.bool(true, "Mostrar fondo de sesión ON", group = G1s)
+o_bgCol   = input.color(color.new(#1E3A8A, 88), "Color fondo ON", group = G1s)
+o_lw      = input.int(2, "Grosor de líneas ON", minval = 1, maxval = 4, group = G1s)
+o_lbl     = input.bool(false, "Mostrar etiquetas ON", group = G1s)
 
 // ───────────────────────────── RTH ─────────────────────────────
-G2 = "🇺🇸 Sesión americana (RTH) · Entradas"
-G2s = "🇺🇸 Sesión americana (RTH) · Estilo"
-r_on      = input.bool(true, "Activar", group = G2)
-r_sess    = input.session("0930-1700", "Sesión personalizada", group = G2)
-r_vtype   = input.string("Arriba/Abajo", "Volumen", options = ["Arriba/Abajo", "Total", "Delta"], group = G2)
-r_va      = input.int(70, "Volumen del área de valor", minval = 1, maxval = 100, group = G2)
-r_rmode   = input.string("Número de filas", "Diseño de las filas", options = ["Número de filas", "Ticks por fila"], group = G2)
-r_rsize   = input.int(100, "Tamaño de la fila", minval = 1, maxval = 1000, group = G2)
-r_extPoc  = input.bool(false, "Ampliar POC a la derecha", group = G2)
-r_extVah  = input.bool(false, "Ampliar límite superior de la zona de valor (VAH) a la derecha", group = G2)
-r_extVal  = input.bool(false, "Ampliar límite inferior de la zona de valor (VAL) a la derecha", group = G2)
-r_ext     = input.string(EXT_RIGHT, "Modo de ampliación", options = [EXT_NAKED, EXT_RIGHT], group = G2,
-     tooltip = "Cómo se amplían los niveles marcados arriba: sin límite o solo hasta que el precio los toque (naked).")
-r_keep    = input.int(5, "Perfiles a mostrar", minval = 1, maxval = 7, group = G2)
-r_width   = input.int(70, "Ancho (% de la sesión)", minval = 1, maxval = 100, inline = "r1", group = G2s)
-r_place   = input.string("Izquierda", "", options = ["Izquierda", "Derecha"], inline = "r1", group = G2s)
-r_upVa    = input.color(color.new(#B2B5BE, 45), "Área de valor ↑", inline = "r2", group = G2s)
-r_dnVa    = input.color(color.new(#787B86, 45), "↓", inline = "r2", group = G2s)
-r_up      = input.color(color.new(#B2B5BE, 78), "Fuera de VA ↑", inline = "r3", group = G2s)
-r_dn      = input.color(color.new(#787B86, 78), "↓", inline = "r3", group = G2s)
-r_poc     = input.bool(true, "POC", inline = "r4", group = G2s)
-r_pocCol  = input.color(color.white, "", inline = "r4", group = G2s)
-r_vaLn    = input.bool(false, "VAH/VAL", inline = "r4", group = G2s)
-r_vaLnCol = input.color(#2962FF, "", inline = "r4", group = G2s)
-r_hl      = input.bool(false, "High/Low", inline = "r5", group = G2s)
-r_hlCol   = input.color(#B2B5BE, "", inline = "r5", group = G2s)
-r_box     = input.bool(false, "Caja de Value Area", inline = "r6", group = G2s)
-r_boxCol  = input.color(color.new(#26A69A, 90), "", inline = "r6", group = G2s)
-r_bg      = input.bool(true, "Fondo de sesión", inline = "r7", group = G2s)
-r_bgCol   = input.color(color.new(#1B5E20, 88), "", inline = "r7", group = G2s)
-r_lw      = input.int(2, "Grosor", minval = 1, maxval = 4, inline = "r8", group = G2s)
-r_lbl     = input.bool(false, "Etiquetas", inline = "r8", group = G2s)
+G2  = "Sesion americana (RTH) - Entradas"
+G2s = "Sesion americana (RTH) - Estilo"
+r_on      = input.bool(true, "Activar RTH", group = G2)
+r_sess    = input.session("0930-1700", "Sesión personalizada RTH", group = G2)
+r_vtype   = input.string("Arriba/Abajo", "Volumen RTH", options = ["Arriba/Abajo", "Total", "Delta"], group = G2)
+r_va      = input.int(70, "Volumen del área de valor RTH", minval = 1, maxval = 100, group = G2)
+r_rmode   = input.string("Número de filas", "Diseño de las filas RTH", options = ["Número de filas", "Ticks por fila"], group = G2)
+r_rsize   = input.int(100, "Tamaño de la fila RTH", minval = 1, maxval = 1000, group = G2)
+r_extPoc  = input.bool(false, "Ampliar POC a la derecha RTH", group = G2)
+r_extVah  = input.bool(false, "Ampliar VAH a la derecha RTH", group = G2)
+r_extVal  = input.bool(false, "Ampliar VAL a la derecha RTH", group = G2)
+r_ext     = input.string(EXT_RIGHT, "Modo de ampliación RTH", options = [EXT_NAKED, EXT_RIGHT], group = G2)
+r_keep    = input.int(5, "Perfiles a mostrar RTH", minval = 1, maxval = 7, group = G2)
+r_width   = input.int(70, "Ancho % RTH", minval = 1, maxval = 100, group = G2s)
+r_place   = input.string("Izquierda", "Ubicación RTH", options = ["Izquierda", "Derecha"], group = G2s)
+r_upVa    = input.color(color.new(#B2B5BE, 45), "Color VA alcista RTH", group = G2s)
+r_dnVa    = input.color(color.new(#787B86, 45), "Color VA bajista RTH", group = G2s)
+r_up      = input.color(color.new(#B2B5BE, 78), "Color fuera VA alcista RTH", group = G2s)
+r_dn      = input.color(color.new(#787B86, 78), "Color fuera VA bajista RTH", group = G2s)
+r_poc     = input.bool(true, "Mostrar POC RTH", group = G2s)
+r_pocCol  = input.color(color.white, "Color POC RTH", group = G2s)
+r_vaLn    = input.bool(false, "Mostrar líneas VAH y VAL RTH", group = G2s)
+r_vaLnCol = input.color(#2962FF, "Color VAH y VAL RTH", group = G2s)
+r_hl      = input.bool(false, "Mostrar High y Low RTH", group = G2s)
+r_hlCol   = input.color(#B2B5BE, "Color High y Low RTH", group = G2s)
+r_box     = input.bool(false, "Mostrar caja de Value Area RTH", group = G2s)
+r_boxCol  = input.color(color.new(#26A69A, 90), "Color caja VA RTH", group = G2s)
+r_bg      = input.bool(true, "Mostrar fondo de sesión RTH", group = G2s)
+r_bgCol   = input.color(color.new(#1B5E20, 88), "Color fondo RTH", group = G2s)
+r_lw      = input.int(2, "Grosor de líneas RTH", minval = 1, maxval = 4, group = G2s)
+r_lbl     = input.bool(false, "Mostrar etiquetas RTH", group = G2s)
 
 // ───────────────────────────── TIPOS ─────────────────────────────
 type Cfg
