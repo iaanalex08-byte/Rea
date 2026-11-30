@@ -1,0 +1,5 @@
+candidata,PF p5,PF mediana,PF p95,winrate mediana %,neto 1 ES p5,neto 1 ES mediana,neto 1 ES p95,caída 1 ES mediana,caída 1 ES p5 (peor 1 de 20),años en pérdida %
+Actual 45 / 30 / 60 sin BE,0.93,1.17,1.48,50.6,-3634.35,8111.37,20050.44,-5484.69,-10700.36,12.6
+Mejor PF: 70 / 15 / 40 BE sí,0.83,1.1,1.52,82.0,-6441.65,3008.94,11983.72,-5123.75,-10674.03,30.1
+Mejor winrate con PF ≥ 1.15: 60 / 30 / 60 BE sí,0.91,1.15,1.48,67.5,-5231.53,7182.56,19250.54,-6064.88,-12071.54,17.5
+Mejor PF con winrate ≥ 60 %: 70 / 15 / 80 BE sí,0.83,1.12,1.58,82.0,-6414.07,3611.0,13257.22,-5267.19,-10785.16,27.1
