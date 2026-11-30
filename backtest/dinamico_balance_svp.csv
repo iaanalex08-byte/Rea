@@ -1,0 +1,103 @@
+tf,método,ops,gana%,PF,PF_18_22,PF_23_26,neto_1ES
+15,"atr · stop 0.5 ATR, objetivo 0.5 ATR",879,51.4,0.91,0.9,0.91,-7949
+15,"atr · stop 0.5 ATR, objetivo 0.75 ATR",879,41.9,0.95,0.9,0.99,-5027
+15,"atr · stop 0.5 ATR, objetivo 1 ATR",879,35.7,0.98,0.94,1.01,-2251
+15,"atr · stop 0.5 ATR, objetivo 1.5 ATR",879,25.5,0.92,0.89,0.94,-10830
+15,"atr · stop 0.5 ATR, objetivo 2 ATR",879,19.0,0.85,0.82,0.87,-21263
+15,"atr · stop 0.5 ATR, objetivo 3 ATR",879,14.1,0.84,0.69,0.96,-24155
+15,"atr · stop 0.75 ATR, objetivo 0.5 ATR",879,61.1,0.88,0.86,0.89,-12498
+15,"atr · stop 0.75 ATR, objetivo 0.75 ATR",879,49.9,0.88,0.83,0.92,-15311
+15,"atr · stop 0.75 ATR, objetivo 1 ATR",879,43.3,0.91,0.89,0.93,-12607
+15,"atr · stop 0.75 ATR, objetivo 1.5 ATR",879,32.3,0.88,0.9,0.87,-20779
+15,"atr · stop 0.75 ATR, objetivo 2 ATR",879,25.3,0.86,0.87,0.85,-26828
+15,"atr · stop 0.75 ATR, objetivo 3 ATR",879,19.7,0.88,0.78,0.95,-25549
+15,"atr · stop 1 ATR, objetivo 0.5 ATR",879,68.3,0.91,0.89,0.93,-9293
+15,"atr · stop 1 ATR, objetivo 0.75 ATR",879,57.1,0.91,0.86,0.96,-12707
+15,"atr · stop 1 ATR, objetivo 1 ATR",879,50.5,0.94,0.9,0.97,-9967
+15,"atr · stop 1 ATR, objetivo 1.5 ATR",879,40.2,0.94,0.94,0.94,-11993
+15,"atr · stop 1 ATR, objetivo 2 ATR",879,32.1,0.9,0.88,0.92,-21754
+15,"atr · stop 1 ATR, objetivo 3 ATR",879,25.6,0.92,0.78,1.03,-19889
+15,"atr · stop 1.5 ATR, objetivo 0.5 ATR",879,76.3,0.94,0.91,0.96,-7147
+15,"atr · stop 1.5 ATR, objetivo 0.75 ATR",879,67.3,0.97,0.95,0.99,-4032
+15,"atr · stop 1.5 ATR, objetivo 1 ATR",879,60.8,0.99,0.97,1.0,-2510
+15,"atr · stop 1.5 ATR, objetivo 1.5 ATR",879,50.4,0.98,1.0,0.97,-4755
+15,"atr · stop 1.5 ATR, objetivo 2 ATR",879,42.5,0.95,0.97,0.93,-13750
+15,"atr · stop 1.5 ATR, objetivo 3 ATR",879,35.2,0.98,0.9,1.05,-5647
+15,"atr · stop 2 ATR, objetivo 0.5 ATR",879,81.1,0.93,0.94,0.92,-9059
+15,"atr · stop 2 ATR, objetivo 0.75 ATR",879,73.0,0.95,0.94,0.95,-9445
+15,"atr · stop 2 ATR, objetivo 1 ATR",879,66.6,0.95,0.92,0.97,-11312
+15,"atr · stop 2 ATR, objetivo 1.5 ATR",879,56.1,0.94,0.95,0.93,-16083
+15,"atr · stop 2 ATR, objetivo 2 ATR",879,48.5,0.93,0.93,0.93,-23220
+15,"atr · stop 2 ATR, objetivo 3 ATR",879,40.2,0.93,0.87,0.99,-23423
+15,"be · mecha → POC, break-even al 25 % del camino",879,28.9,0.9,1.07,0.79,-7543
+15,"be · mecha → POC, break-even al 50 % del camino",879,38.6,0.89,0.8,0.96,-11768
+15,"be · mecha → POC, break-even al 75 % del camino",879,49.5,0.89,0.83,0.94,-14393
+15,"be · stop 0.5 ATR → POC, break-even al 50 %",879,31.6,0.9,0.83,0.95,-8197
+15,"be · stop 1 ATR → POC, break-even al 50 %",879,39.0,0.93,0.81,1.03,-6556
+15,"parcial · mecha, ½ en mitad al POC, ½ al POC",879,68.4,0.89,0.83,0.94,-10877
+15,"parcial · mecha, ½ al POC, ½ al lado opuesto",879,57.8,0.91,0.83,0.97,-13324
+15,"parcial · 1 ATR, ½ al POC, ½ al lado opuesto",879,57.3,0.95,0.82,1.05,-7637
+15,"trailing · 0.5 ATR, sin objetivo",879,35.9,0.88,0.88,0.87,-8343
+15,"trailing · 0.5 ATR, objetivo lado opuesto",879,35.9,0.86,0.86,0.87,-9147
+15,"trailing · 1 ATR, sin objetivo",879,35.4,0.9,0.9,0.9,-12795
+15,"trailing · 1 ATR, objetivo lado opuesto",879,36.9,0.91,0.93,0.9,-10993
+15,"trailing · 1.5 ATR, sin objetivo",879,36.1,0.92,0.91,0.93,-14526
+15,"trailing · 1.5 ATR, objetivo lado opuesto",879,40.2,0.95,0.94,0.96,-8891
+15,"trailing · 2 ATR, sin objetivo",879,34.4,0.9,0.88,0.92,-23259
+15,"trailing · 2 ATR, objetivo lado opuesto",879,42.4,0.99,0.96,1.02,-1423
+15,"trailing · distancia de la mecha, sin objetivo",879,33.0,0.7,0.71,0.69,-49556
+15,"tiempo · mecha → POC, cierra a los 30 min",879,58.0,0.91,0.87,0.94,-10956
+15,"tiempo · mecha → POC, cierra a los 60 min",879,58.7,0.98,0.93,1.02,-3218
+15,"tiempo · mecha → POC, cierra a los 120 min",879,58.1,0.94,0.88,0.99,-8981
+15,fijo · mecha → POC (lo que se usaba),879,57.8,0.95,0.89,1.0,-7981
+30,"atr · stop 0.5 ATR, objetivo 0.5 ATR",715,51.5,0.89,0.79,0.99,-9423
+30,"atr · stop 0.5 ATR, objetivo 0.75 ATR",715,41.8,0.96,0.93,0.98,-4555
+30,"atr · stop 0.5 ATR, objetivo 1 ATR",715,33.8,0.93,0.9,0.96,-7886
+30,"atr · stop 0.5 ATR, objetivo 1.5 ATR",715,28.4,1.12,1.08,1.14,14523
+30,"atr · stop 0.5 ATR, objetivo 2 ATR",715,23.1,1.17,1.19,1.15,22290
+30,"atr · stop 0.5 ATR, objetivo 3 ATR",715,17.8,1.04,0.94,1.12,5410
+30,"atr · stop 0.75 ATR, objetivo 0.5 ATR",715,62.0,0.91,0.79,1.03,-8873
+30,"atr · stop 0.75 ATR, objetivo 0.75 ATR",715,52.3,1.0,0.95,1.04,4
+30,"atr · stop 0.75 ATR, objetivo 1 ATR",715,43.6,0.96,0.93,0.99,-5593
+30,"atr · stop 0.75 ATR, objetivo 1.5 ATR",715,37.3,1.13,1.13,1.12,20108
+30,"atr · stop 0.75 ATR, objetivo 2 ATR",715,31.2,1.15,1.21,1.1,25662
+30,"atr · stop 0.75 ATR, objetivo 3 ATR",715,24.6,1.06,1.01,1.1,10923
+30,"atr · stop 1 ATR, objetivo 0.5 ATR",715,68.5,0.96,0.84,1.07,-4472
+30,"atr · stop 1 ATR, objetivo 0.75 ATR",715,59.2,1.03,0.99,1.07,4415
+30,"atr · stop 1 ATR, objetivo 1 ATR",715,50.5,0.99,0.95,1.03,-1055
+30,"atr · stop 1 ATR, objetivo 1.5 ATR",715,44.1,1.15,1.13,1.17,27463
+30,"atr · stop 1 ATR, objetivo 2 ATR",715,36.6,1.12,1.14,1.1,24591
+30,"atr · stop 1 ATR, objetivo 3 ATR",715,30.3,1.07,0.98,1.15,15793
+30,"atr · stop 1.5 ATR, objetivo 0.5 ATR",715,76.2,1.03,0.93,1.12,3358
+30,"atr · stop 1.5 ATR, objetivo 0.75 ATR",715,67.3,1.05,0.98,1.11,6999
+30,"atr · stop 1.5 ATR, objetivo 1 ATR",715,58.3,0.95,0.89,1.0,-10702
+30,"atr · stop 1.5 ATR, objetivo 1.5 ATR",715,51.3,1.08,1.01,1.15,18044
+30,"atr · stop 1.5 ATR, objetivo 2 ATR",715,43.5,1.04,1.04,1.04,10584
+30,"atr · stop 1.5 ATR, objetivo 3 ATR",715,36.6,1.0,0.9,1.08,-1113
+30,"atr · stop 2 ATR, objetivo 0.5 ATR",715,80.0,0.98,0.94,1.02,-1986
+30,"atr · stop 2 ATR, objetivo 0.75 ATR",715,72.2,1.01,1.02,1.0,1759
+30,"atr · stop 2 ATR, objetivo 1 ATR",715,63.5,0.91,0.9,0.92,-18913
+30,"atr · stop 2 ATR, objetivo 1.5 ATR",715,56.5,1.05,1.02,1.08,12974
+30,"atr · stop 2 ATR, objetivo 2 ATR",715,49.2,1.04,1.03,1.04,9952
+30,"atr · stop 2 ATR, objetivo 3 ATR",715,42.5,0.99,0.92,1.06,-1901
+30,"be · mecha → POC, break-even al 25 % del camino",715,29.8,0.93,1.01,0.88,-3955
+30,"be · mecha → POC, break-even al 50 % del camino",715,41.7,0.94,0.84,1.03,-5130
+30,"be · mecha → POC, break-even al 75 % del camino",715,53.7,0.93,0.92,0.94,-7955
+30,"be · stop 0.5 ATR → POC, break-even al 50 %",715,34.3,0.85,0.72,0.96,-11296
+30,"be · stop 1 ATR → POC, break-even al 50 %",715,41.5,0.95,0.87,1.03,-4571
+30,"parcial · mecha, ½ en mitad al POC, ½ al POC",715,71.3,0.91,0.84,0.98,-7327
+30,"parcial · mecha, ½ al POC, ½ al lado opuesto",715,62.0,0.91,0.86,0.96,-10824
+30,"parcial · 1 ATR, ½ al POC, ½ al lado opuesto",715,61.8,0.94,0.86,1.02,-7290
+30,"trailing · 0.5 ATR, sin objetivo",715,35.0,0.97,1.05,0.92,-1712
+30,"trailing · 0.5 ATR, objetivo lado opuesto",715,35.0,0.93,1.01,0.87,-4593
+30,"trailing · 1 ATR, sin objetivo",715,36.8,1.06,1.01,1.1,7856
+30,"trailing · 1 ATR, objetivo lado opuesto",715,39.0,1.02,0.94,1.1,3168
+30,"trailing · 1.5 ATR, sin objetivo",715,37.9,0.98,0.86,1.09,-3397
+30,"trailing · 1.5 ATR, objetivo lado opuesto",715,45.3,1.1,1.0,1.18,15689
+30,"trailing · 2 ATR, sin objetivo",715,38.9,0.99,0.93,1.05,-1362
+30,"trailing · 2 ATR, objetivo lado opuesto",715,49.8,1.07,1.02,1.13,15311
+30,"trailing · distancia de la mecha, sin objetivo",715,36.5,0.92,0.92,0.91,-12218
+30,"tiempo · mecha → POC, cierra a los 30 min",715,61.3,0.99,0.97,1.01,-968
+30,"tiempo · mecha → POC, cierra a los 60 min",715,61.8,1.02,1.01,1.03,2295
+30,"tiempo · mecha → POC, cierra a los 120 min",715,62.2,0.94,0.92,0.96,-6693
+30,fijo · mecha → POC (lo que se usaba),715,62.0,0.94,0.91,0.96,-8043
