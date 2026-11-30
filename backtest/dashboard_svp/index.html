@@ -6,6 +6,7 @@
 .w8-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
 .w8-lead { margin: var(--cds-gap-xs) 0 0; color: var(--color-fg-muted); max-width: 68ch; line-height: 1.5; }
 .w8-lead b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
+.w8-ctls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); }
 .w8-ctl { display: flex; flex-direction: column; gap: var(--cds-gap-xs); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
 .w8-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
 .w8-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); min-width: 0; }
@@ -42,11 +43,16 @@
   <header class="w8-head" id="encabezado">
     <div>
       <h1>SVP · winrate y rachas</h1>
-      <p class="w8-lead"><b data-draw="t-var">—</b>: ganó <b data-draw="t-wr" data-source="resumen" data-field="winrate" data-row="0">—</b> % de <b data-draw="t-ops" data-source="resumen" data-field="ops" data-row="0">—</b> operaciones en ES de diciembre de 2017 a noviembre de 2026, con un profit factor de <b data-draw="t-pf" data-source="resumen" data-field="pf" data-row="0">—</b>. La peor racha fue de <b data-draw="t-rp" data-source="resumen" data-field="racha_perdedora" data-row="0">—</b> perdedoras seguidas y la mejor de <b data-draw="t-rg" data-source="resumen" data-field="racha_ganadora" data-row="0">—</b> ganadoras.</p>
+      <p class="w8-lead"><b data-draw="t-var">—</b>, versión <b data-draw="t-ver">—</b>: ganó <b data-draw="t-wr" data-source="resumen" data-field="winrate" data-row="0">—</b> % de <b data-draw="t-ops" data-source="resumen" data-field="ops" data-row="0">—</b> operaciones en ES de diciembre de 2017 a noviembre de 2026, con un profit factor de <b data-draw="t-pf" data-source="resumen" data-field="pf" data-row="0">—</b>. La peor racha fue de <b data-draw="t-rp" data-source="resumen" data-field="racha_perdedora" data-row="0">—</b> perdedoras seguidas y la mejor de <b data-draw="t-rg" data-source="resumen" data-field="racha_ganadora" data-row="0">—</b> ganadoras.</p>
     </div>
+    <div class="w8-ctls">
+    <label class="w8-ctl" for="w8-ver">Versión
+      <select class="dash-select" id="w8-ver" aria-label="Versión" data-draw="selver" data-source="ops"></select>
+    </label>
     <label class="w8-ctl" for="w8-var">Regla
       <select class="dash-select" id="w8-var" aria-label="Regla" data-draw="selvar" data-source="ops"></select>
     </label>
+    </div>
   </header>
 
   <section class="w8-tiles" id="resumen">
@@ -88,10 +94,11 @@
   </section>
 
   <section class="w8-sec" id="comparar">
-    <h2>Las tres reglas</h2>
+    <h2>Original contra mejorado</h2>
+    <p class="w8-note">Las tres reglas y el total en las dos versiones. La fila en negritas es la que estás viendo.</p>
     <div class="w8-tw">
-      <table data-source="comparar" data-row-key="variante">
-        <thead><tr><th data-field="variante">Regla</th><th data-field="ops">Operaciones</th><th data-field="winrate">Winrate %</th><th data-field="equilibrio">Necesita %</th><th data-field="racha_ganadora">Mejor racha</th><th data-field="racha_perdedora">Peor racha</th><th data-field="pf">Profit factor</th><th data-field="pf_is">PF 2018–22</th><th data-field="pf_oos">PF 2023–26</th><th data-field="neto">Neto 1 ES</th></tr></thead>
+      <table data-source="comparar" data-row-key="clave">
+        <thead><tr><th data-field="version">Versión</th><th data-field="variante">Regla</th><th data-field="ops">Operaciones</th><th data-field="winrate">Winrate %</th><th data-field="equilibrio">Necesita %</th><th data-field="racha_ganadora">Mejor racha</th><th data-field="racha_perdedora">Peor racha</th><th data-field="pf">Profit factor</th><th data-field="pf_is">PF 2018–22</th><th data-field="pf_oos">PF 2023–26</th><th data-field="neto">Neto 1 ES</th></tr></thead>
         <tbody data-draw="tb-comp"></tbody>
       </table>
     </div>
@@ -109,7 +116,7 @@
 
   <section class="w8-sec" id="veredicto">
     <h2>¿Funciona?</h2>
-    <p class="w8-note">Sí, con una ventaja chica: las tres reglas ganan en 2018–2022 y en 2023–2026 por separado, con costos de ES. Tres cosas a cuidar: los filtros (abrir arriba del valor de ayer y operar solo días de desequilibrio) salieron de revisar todos los años, así que el resultado puede ser algo optimista; 2026 va en pérdida; y el stop de la regla C es grande, unos 15 puntos en promedio. El Spring y el Upthrust al POC tal como los explica el video pierden y no están aquí.</p>
+    <p class="w8-note">Sí, con una ventaja chica: las tres reglas ganan en 2018–2022 y en 2023–2026 por separado, con costos de ES. La versión mejorada agrega un filtro a cada regla, elegido solo con 2018–2022 y que también mejoró 2023–2026; opera menos y gana más por operación. Cosas a cuidar: se probaron unos 30 filtros por regla, así que alguno puede haber pasado por suerte; los filtros de contexto (abrir arriba del valor de ayer y operar solo días de desequilibrio) salieron de revisar todos los años; y el stop de la regla C es grande, unos 15 puntos en promedio. El Spring y el Upthrust al POC tal como los explica el video pierden y no están aquí.</p>
   </section>
 
   <details id="notas">
@@ -118,6 +125,7 @@
     <p>A · Upthrust del VAH de ayer: la sesión abre arriba del área de valor de la sesión americana de ayer; una vela de 30 min perfora el VAH de ayer y cierra adentro; venta al cierre, stop 6 puntos, objetivo el VAL de ayer.</p>
     <p>B · Ruptura del balance overnight: solo días en que el área de valor del overnight no se traslapa con la de ayer; una vela de 15 min cierra fuera del área de valor del overnight; entrada a favor, stop 12 puntos, objetivo 15 puntos.</p>
     <p>C · Barrido de la apertura: mismo día de desequilibrio; la primera vela de 30 min (9:30–10:00) perfora el VAH o el VAL del overnight y cierra adentro; entrada en contra del barrido, stop 1 tick fuera de la mecha, objetivo 3 veces el riesgo.</p>
+    <p>Versión mejorada, un filtro más por regla (cortes calculados con 2018–2022): A solo cuando el precio está lejos del VWAP, fuera del tercio más cercano; B solo cuando la vela de ruptura no cierra en el tercio contrario de su rango; C solo con el RSI 14 de 30 min entre 40 y 60.</p>
     <p>Todas cierran a las 15:59. Si una vela toca el stop y el objetivo, cuenta el stop. Costos de ES: 1 tick más $4.50 por contrato. Una operación es ganadora si deja ganancia después de costos. El stop y el objetivo se eligieron solo con 2018–2022.</p>
   </details>
 </div>
@@ -125,8 +133,10 @@
 <script>
 window.W8 = {
   REGLAS: { todas: 'Las tres reglas (A + B + C)', A: 'A · Upthrust del VAH de ayer (30 min)', B: 'B · Ruptura del balance overnight (15 min)', C: 'C · Barrido de la apertura (30 min)' },
+  VERS: { mejorado: 'Mejorada (un filtro por regla)', original: 'Original' },
   cur() { const v = dash.params().regla; return window.W8.REGLAS[v] ? v : 'todas'; },
-  rows(ops, v) { return ops.filter((r) => v === 'todas' || r.regla === v).map((r) => ({ ...r, t: +r.ticks_netos, u: +r.usd_1es, g: r.gana === '1' })); },
+  ver() { const v = dash.params().version; return window.W8.VERS[v] ? v : 'mejorado'; },
+  rows(ops, v, ver) { const w = ver || window.W8.ver(); return ops.filter((r) => r.version === w && (v === 'todas' || r.regla === v)).map((r) => ({ ...r, t: +r.ticks_netos, u: +r.usd_1es, g: r.gana === '1' })); },
   streaks(rs) {
     let w = 0, l = 0, bw = 0, bl = 0, lu = 0, worstU = 0;
     for (const r of rs) {
@@ -157,7 +167,7 @@ window.W8 = {
 
 dash.calc('resumen', {
   title: 'Resumen de la regla elegida',
-  description: 'Winrate, winrate necesario, rachas, profit factor y neto con 1 ES de la regla elegida arriba.',
+  description: 'Winrate, winrate necesario, rachas, profit factor y neto con 1 ES de la regla y la versión elegidas arriba.',
   inputs: ['ops'],
   fn: (ops) => {
     const v = window.W8.cur(), rs = window.W8.rows(ops, v);
@@ -177,7 +187,7 @@ dash.calc('resumen', {
 
 dash.calc('por_anio', {
   title: 'Datos por año',
-  description: 'Operaciones, winrate, rachas, profit factor y neto con 1 ES por año de la regla elegida.',
+  description: 'Operaciones, winrate, rachas, profit factor y neto con 1 ES por año de la regla y la versión elegidas.',
   inputs: ['ops'],
   fn: (ops) => d3.groups(window.W8.rows(ops, window.W8.cur()), (r) => r.fecha.slice(0, 4)).map(([anio, g]) => {
     const s = window.W8.streaks(g);
@@ -187,7 +197,7 @@ dash.calc('por_anio', {
 
 dash.calc('rachas', {
   title: 'Rachas por largo',
-  description: 'Cuántas veces hubo cada racha perdedora y ganadora, por largo, en la regla elegida.',
+  description: 'Cuántas veces hubo cada racha perdedora y ganadora, por largo, en la regla y la versión elegidas.',
   inputs: ['ops'],
   fn: (ops) => {
     const rs = window.W8.rows(ops, window.W8.cur()), runs = [];
@@ -202,27 +212,27 @@ dash.calc('rachas', {
 
 dash.calc('curva', {
   title: 'Curva de capital con 1 ES',
-  description: 'Saldo acumulado después de costos de la regla elegida, operación por operación.',
+  description: 'Saldo acumulado después de costos de la regla y la versión elegidas, operación por operación.',
   inputs: ['ops'],
   fn: (ops) => { let s = 0; return window.W8.rows(ops, window.W8.cur()).map((r, i) => ({ n: i + 1, fecha: r.fecha, saldo: Math.round((s += r.u)) })); },
 });
 
 dash.calc('comparar', {
-  title: 'Las tres reglas',
-  description: 'Operaciones, winrate, winrate necesario, rachas, profit factor por periodo y neto con 1 ES de cada regla y del total.',
+  title: 'Original contra mejorado',
+  description: 'Operaciones, winrate, winrate necesario, rachas, profit factor por periodo y neto con 1 ES de cada regla y del total, en las dos versiones.',
   inputs: ['ops'],
-  fn: (ops) => ['A', 'B', 'C', 'todas'].map((v) => {
-    const rs = window.W8.rows(ops, v), s = window.W8.streaks(rs);
-    return { variante: v === 'todas' ? 'Total' : v, ops: rs.length, winrate: Math.round(1000 * rs.filter((r) => r.g).length / rs.length) / 10,
+  fn: (ops) => ['original', 'mejorado'].flatMap((ver) => ['A', 'B', 'C', 'todas'].map((v) => {
+    const rs = window.W8.rows(ops, v, ver), s = window.W8.streaks(rs);
+    return { clave: ver + ' ' + v, version: ver === 'mejorado' ? 'Mejorada' : 'Original', variante: v === 'todas' ? 'Total' : v, ops: rs.length, winrate: Math.round(1000 * rs.filter((r) => r.g).length / rs.length) / 10,
       equilibrio: window.W8.eq(rs), racha_ganadora: s.bw, racha_perdedora: s.bl, pf: window.W8.pf(rs),
       pf_is: window.W8.pf(rs.filter((r) => r.fecha <= '2022-12-31')), pf_oos: window.W8.pf(rs.filter((r) => r.fecha > '2022-12-31')),
       neto: Math.round(d3.sum(rs, (r) => r.u)) };
-  }),
+  })),
 });
 
 dash.calc('ultimas', {
   title: 'Últimas 25 operaciones',
-  description: 'Las 25 operaciones más recientes de la regla elegida, con la racha en curso.',
+  description: 'Las 25 operaciones más recientes de la regla y la versión elegidas, con la racha en curso.',
   inputs: ['ops'],
   fn: (ops) => {
     let k = 0, prev = null;
@@ -243,6 +253,12 @@ dash.calc('ultimas', {
     el.textContent = d.status === 'ok' && d.data.length ? (fmt ? fmt(d.data[0][f]) : String(d.data[0][f])) : '—';
   };
   dash.draw('t-var', (el) => { el.textContent = window.W8.REGLAS[window.W8.cur()]; });
+  dash.draw('t-ver', (el) => { el.textContent = window.W8.ver() === 'mejorado' ? 'mejorada' : 'original'; });
+  dash.draw('selver', (sel) => {
+    sel.replaceChildren(...Object.entries(window.W8.VERS).map(([v, t]) => new Option(t, v)));
+    sel.value = window.W8.ver();
+    sel.onchange = () => dash.setParams({ version: sel.value });
+  });
   dash.draw('t-pf', field('pf', (x) => (x == null ? '—' : x.toFixed(2))));
   dash.draw('t-wr', field('winrate', (x) => x.toFixed(1)));
   dash.draw('t-ops', field('ops'));
@@ -370,7 +386,7 @@ dash.calc('ultimas', {
   const sign = (f) => (r) => (r[f] > 0 ? 'ok' : r[f] < 0 ? 'bad' : '');
   table('tb-anual', 'por_anio', [['anio'], ['ops'], ['winrate', f1], ['racha_ganadora'], ['racha_perdedora'], ['pf', f2, (r) => (r.pf != null && r.pf < 1 ? 'bad' : '')], ['neto', usd, sign('neto')]]);
   const pfc = (f) => (r) => (r[f] != null && r[f] < 1 ? 'bad' : '');
-  table('tb-comp', 'comparar', [['variante'], ['ops'], ['winrate', f1], ['equilibrio', (v) => (v == null ? '—' : v.toFixed(1))], ['racha_ganadora'], ['racha_perdedora'], ['pf', f2, pfc('pf')], ['pf_is', f2, pfc('pf_is')], ['pf_oos', f2, pfc('pf_oos')], ['neto', usd, sign('neto')]], (r) => r.variante === (window.W8.cur() === 'todas' ? 'Total' : window.W8.cur()));
+  table('tb-comp', 'comparar', [['version'], ['variante'], ['ops'], ['winrate', f1], ['equilibrio', (v) => (v == null ? '—' : v.toFixed(1))], ['racha_ganadora'], ['racha_perdedora'], ['pf', f2, pfc('pf')], ['pf_is', f2, pfc('pf_is')], ['pf_oos', f2, pfc('pf_oos')], ['neto', usd, sign('neto')]], (r) => r.clave === window.W8.ver() + ' ' + window.W8.cur());
   table('tb-ult', 'ultimas', [['fecha'], ['regla'], ['hora'], ['tipo'], ['dir'], ['stop_pts', f2], ['ticks_netos', f2, sign('ticks_netos')], ['usd_1es', usd, sign('usd_1es')], ['racha']]);
 })();
 </script>
