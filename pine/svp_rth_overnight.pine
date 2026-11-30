@@ -1,110 +1,130 @@
 //@version=6
 // ════════════════════════════════════════════════════════════════════════════
 //  SVP RTH + OVERNIGHT  ·  Session Volume Profile (sesión americana y overnight)
-//  - Perfil de volumen por sesión con POC, VAH, VAL y caja de Value Area
-//    (zona de balance / aceptación de precio).
-//  - Dos sesiones independientes, cada una con su propia configuración:
-//      · RTH (sesión americana)  09:30-16:00 Nueva York
-//      · Overnight (ETH)         18:00-09:30 Nueva York
-//  - Niveles extendibles (naked POC / VAH / VAL / High / Low) y alertas.
-//  Uso recomendado: futuros (ES, NQ, YM, RTY…) en marcos de 1-15 minutos
-//  con el gráfico en horario extendido (ETH) activado.
+//  Réplica del SVP de TradingView con dos sesiones personalizadas:
+//      · Overnight (ETH)        18:00 - 09:30  America/New_York
+//      · Sesión americana (RTH) 09:30 - 17:00  America/New_York
+//  Entradas de cada sesión (igual que el SVP nativo):
+//      Volumen: Arriba/Abajo · Total · Delta
+//      Volumen del área de valor: 70
+//      Diseño de las filas: Número de filas · Tamaño de la fila: 100
+//      Ampliar POC / VAH / VAL a la derecha: desactivado
+//  Uso: futuros (ES, MES, NQ, MNQ…) en 30 min con horario extendido (ETH).
 // ════════════════════════════════════════════════════════════════════════════
-indicator("SVP RTH + Overnight", "SVP RTH/ON", overlay = true,
+indicator("SVP RTH + Overnight", "SVP RTH/ON", overlay = true, max_polys_count = 100,
      max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500, max_bars_back = 5000)
 
 // ───────────────────────────── GENERAL ─────────────────────────────
 G0 = "⚙ General"
 tz        = input.string("America/New_York", "Zona horaria", group = G0)
-rowMode   = input.string("Número de filas", "Layout de filas", options = ["Número de filas", "Ticks por fila"], group = G0)
-rowSize   = input.int(24, "Tamaño de fila", minval = 1, maxval = 500, group = G0,
-     tooltip = "Número de filas: cuántas filas tiene cada perfil.\nTicks por fila: cuántos ticks agrupa cada fila (ej. ES = 4 ticks = 1 punto).")
-maxRows   = input.int(120, "Máximo de filas por perfil", minval = 10, maxval = 300, group = G0)
-vaPct     = input.int(70, "Value Area Volume (%)", minval = 1, maxval = 100, group = G0)
 showLive  = input.bool(true, "Mostrar perfil en desarrollo (sesión actual)", group = G0)
 lblSize   = input.string(size.small, "Tamaño de etiquetas", options = [size.tiny, size.small, size.normal], group = G0)
-
-// ───────────────────────────── RTH ─────────────────────────────
-G1 = "🇺🇸 Sesión americana (RTH)"
-r_on      = input.bool(true, "Activar", inline = "r0", group = G1)
-r_sess    = input.session("0930-1600", "Sesión", inline = "r0", group = G1)
-r_keep    = input.int(5, "Perfiles a mostrar", minval = 1, maxval = 30, group = G1)
-r_hist    = input.bool(true, "Histograma", inline = "r1", group = G1)
-r_width   = input.int(40, "Ancho (% de la sesión)", minval = 1, maxval = 100, inline = "r1", group = G1)
-r_place   = input.string("Izquierda", "Ubicación", options = ["Izquierda", "Derecha"], group = G1)
-r_vaCol   = input.color(color.new(#2962FF, 35), "Filas en VA", inline = "r2", group = G1)
-r_outCol  = input.color(color.new(#787B86, 65), "Filas fuera de VA", inline = "r2", group = G1)
-r_box     = input.bool(true, "Caja Value Area", inline = "r3", group = G1)
-r_boxCol  = input.color(color.new(#2962FF, 90), "", inline = "r3", group = G1)
-r_boxBrd  = input.color(color.new(#2962FF, 60), "Borde", inline = "r3", group = G1)
-r_poc     = input.bool(true, "POC", inline = "r4", group = G1)
-r_pocCol  = input.color(#FF5252, "", inline = "r4", group = G1)
-r_va      = input.bool(true, "VAH / VAL", inline = "r4", group = G1)
-r_vahCol  = input.color(#2962FF, "", inline = "r4", group = G1)
-r_valCol  = input.color(#2962FF, "", inline = "r4", group = G1)
-r_hl      = input.bool(false, "High / Low de sesión", inline = "r5", group = G1)
-r_hlCol   = input.color(#B2B5BE, "", inline = "r5", group = G1)
-r_lw      = input.int(2, "Grosor líneas", minval = 1, maxval = 4, inline = "r6", group = G1)
-r_ls      = input.string("Sólida", "Estilo", options = ["Sólida", "Discontinua", "Punteada"], inline = "r6", group = G1)
-r_ext     = input.string("Hasta que se toque (naked)", "Extender niveles", options = ["Ninguna", "Hasta que se toque (naked)", "Siempre a la derecha"], group = G1)
-r_lbl     = input.bool(true, "Etiquetas de niveles", group = G1)
+EXT_NONE  = "Ninguna"
+EXT_NAKED = "Hasta que se toque (naked)"
+EXT_RIGHT = "Siempre a la derecha"
 
 // ───────────────────────────── OVERNIGHT ─────────────────────────────
-G2 = "🌙 Sesión Overnight (ETH)"
-o_on      = input.bool(true, "Activar", inline = "o0", group = G2)
-o_sess    = input.session("1800-0930", "Sesión", inline = "o0", group = G2)
-o_keep    = input.int(5, "Perfiles a mostrar", minval = 1, maxval = 30, group = G2)
-o_hist    = input.bool(true, "Histograma", inline = "o1", group = G2)
-o_width   = input.int(40, "Ancho (% de la sesión)", minval = 1, maxval = 100, inline = "o1", group = G2)
-o_place   = input.string("Izquierda", "Ubicación", options = ["Izquierda", "Derecha"], group = G2)
-o_vaCol   = input.color(color.new(#FF9800, 35), "Filas en VA", inline = "o2", group = G2)
-o_outCol  = input.color(color.new(#787B86, 70), "Filas fuera de VA", inline = "o2", group = G2)
-o_box     = input.bool(true, "Caja Value Area", inline = "o3", group = G2)
-o_boxCol  = input.color(color.new(#FF9800, 92), "", inline = "o3", group = G2)
-o_boxBrd  = input.color(color.new(#FF9800, 65), "Borde", inline = "o3", group = G2)
-o_poc     = input.bool(true, "POC", inline = "o4", group = G2)
-o_pocCol  = input.color(#E040FB, "", inline = "o4", group = G2)
-o_va      = input.bool(true, "VAH / VAL", inline = "o4", group = G2)
-o_vahCol  = input.color(#FF9800, "", inline = "o4", group = G2)
-o_valCol  = input.color(#FF9800, "", inline = "o4", group = G2)
-o_hl      = input.bool(true, "ONH / ONL", inline = "o5", group = G2)
-o_hlCol   = input.color(#26A69A, "", inline = "o5", group = G2)
-o_lw      = input.int(1, "Grosor líneas", minval = 1, maxval = 4, inline = "o6", group = G2)
-o_ls      = input.string("Discontinua", "Estilo", options = ["Sólida", "Discontinua", "Punteada"], inline = "o6", group = G2)
-o_ext     = input.string("Hasta que se toque (naked)", "Extender niveles", options = ["Ninguna", "Hasta que se toque (naked)", "Siempre a la derecha"], group = G2)
-o_lbl     = input.bool(true, "Etiquetas de niveles", group = G2)
+G1 = "🌙 Overnight (ETH) · Entradas"
+G1s = "🌙 Overnight (ETH) · Estilo"
+o_on      = input.bool(true, "Activar", group = G1)
+o_sess    = input.session("1800-0930", "Sesión personalizada", group = G1)
+o_vtype   = input.string("Arriba/Abajo", "Volumen", options = ["Arriba/Abajo", "Total", "Delta"], group = G1)
+o_va      = input.int(70, "Volumen del área de valor", minval = 1, maxval = 100, group = G1)
+o_rmode   = input.string("Número de filas", "Diseño de las filas", options = ["Número de filas", "Ticks por fila"], group = G1)
+o_rsize   = input.int(100, "Tamaño de la fila", minval = 1, maxval = 1000, group = G1)
+o_extPoc  = input.bool(false, "Ampliar POC a la derecha", group = G1)
+o_extVah  = input.bool(false, "Ampliar límite superior de la zona de valor (VAH) a la derecha", group = G1)
+o_extVal  = input.bool(false, "Ampliar límite inferior de la zona de valor (VAL) a la derecha", group = G1)
+o_ext     = input.string(EXT_RIGHT, "Modo de ampliación", options = [EXT_NAKED, EXT_RIGHT], group = G1,
+     tooltip = "Cómo se amplían los niveles marcados arriba: sin límite o solo hasta que el precio los toque (naked).")
+o_keep    = input.int(5, "Perfiles a mostrar", minval = 1, maxval = 7, group = G1)
+o_width   = input.int(70, "Ancho (% de la sesión)", minval = 1, maxval = 100, inline = "o1", group = G1s)
+o_place   = input.string("Izquierda", "", options = ["Izquierda", "Derecha"], inline = "o1", group = G1s)
+o_upVa    = input.color(color.new(#B2B5BE, 45), "Área de valor ↑", inline = "o2", group = G1s)
+o_dnVa    = input.color(color.new(#787B86, 45), "↓", inline = "o2", group = G1s)
+o_up      = input.color(color.new(#B2B5BE, 78), "Fuera de VA ↑", inline = "o3", group = G1s)
+o_dn      = input.color(color.new(#787B86, 78), "↓", inline = "o3", group = G1s)
+o_poc     = input.bool(true, "POC", inline = "o4", group = G1s)
+o_pocCol  = input.color(color.white, "", inline = "o4", group = G1s)
+o_vaLn    = input.bool(false, "VAH/VAL", inline = "o4", group = G1s)
+o_vaLnCol = input.color(#2962FF, "", inline = "o4", group = G1s)
+o_hl      = input.bool(false, "ONH/ONL", inline = "o5", group = G1s)
+o_hlCol   = input.color(#26A69A, "", inline = "o5", group = G1s)
+o_box     = input.bool(false, "Caja de Value Area", inline = "o6", group = G1s)
+o_boxCol  = input.color(color.new(#2962FF, 90), "", inline = "o6", group = G1s)
+o_bg      = input.bool(true, "Fondo de sesión", inline = "o7", group = G1s)
+o_bgCol   = input.color(color.new(#1E3A8A, 88), "", inline = "o7", group = G1s)
+o_lw      = input.int(2, "Grosor", minval = 1, maxval = 4, inline = "o8", group = G1s)
+o_lbl     = input.bool(false, "Etiquetas", inline = "o8", group = G1s)
+
+// ───────────────────────────── RTH ─────────────────────────────
+G2 = "🇺🇸 Sesión americana (RTH) · Entradas"
+G2s = "🇺🇸 Sesión americana (RTH) · Estilo"
+r_on      = input.bool(true, "Activar", group = G2)
+r_sess    = input.session("0930-1700", "Sesión personalizada", group = G2)
+r_vtype   = input.string("Arriba/Abajo", "Volumen", options = ["Arriba/Abajo", "Total", "Delta"], group = G2)
+r_va      = input.int(70, "Volumen del área de valor", minval = 1, maxval = 100, group = G2)
+r_rmode   = input.string("Número de filas", "Diseño de las filas", options = ["Número de filas", "Ticks por fila"], group = G2)
+r_rsize   = input.int(100, "Tamaño de la fila", minval = 1, maxval = 1000, group = G2)
+r_extPoc  = input.bool(false, "Ampliar POC a la derecha", group = G2)
+r_extVah  = input.bool(false, "Ampliar límite superior de la zona de valor (VAH) a la derecha", group = G2)
+r_extVal  = input.bool(false, "Ampliar límite inferior de la zona de valor (VAL) a la derecha", group = G2)
+r_ext     = input.string(EXT_RIGHT, "Modo de ampliación", options = [EXT_NAKED, EXT_RIGHT], group = G2,
+     tooltip = "Cómo se amplían los niveles marcados arriba: sin límite o solo hasta que el precio los toque (naked).")
+r_keep    = input.int(5, "Perfiles a mostrar", minval = 1, maxval = 7, group = G2)
+r_width   = input.int(70, "Ancho (% de la sesión)", minval = 1, maxval = 100, inline = "r1", group = G2s)
+r_place   = input.string("Izquierda", "", options = ["Izquierda", "Derecha"], inline = "r1", group = G2s)
+r_upVa    = input.color(color.new(#B2B5BE, 45), "Área de valor ↑", inline = "r2", group = G2s)
+r_dnVa    = input.color(color.new(#787B86, 45), "↓", inline = "r2", group = G2s)
+r_up      = input.color(color.new(#B2B5BE, 78), "Fuera de VA ↑", inline = "r3", group = G2s)
+r_dn      = input.color(color.new(#787B86, 78), "↓", inline = "r3", group = G2s)
+r_poc     = input.bool(true, "POC", inline = "r4", group = G2s)
+r_pocCol  = input.color(color.white, "", inline = "r4", group = G2s)
+r_vaLn    = input.bool(false, "VAH/VAL", inline = "r4", group = G2s)
+r_vaLnCol = input.color(#2962FF, "", inline = "r4", group = G2s)
+r_hl      = input.bool(false, "High/Low", inline = "r5", group = G2s)
+r_hlCol   = input.color(#B2B5BE, "", inline = "r5", group = G2s)
+r_box     = input.bool(false, "Caja de Value Area", inline = "r6", group = G2s)
+r_boxCol  = input.color(color.new(#26A69A, 90), "", inline = "r6", group = G2s)
+r_bg      = input.bool(true, "Fondo de sesión", inline = "r7", group = G2s)
+r_bgCol   = input.color(color.new(#1B5E20, 88), "", inline = "r7", group = G2s)
+r_lw      = input.int(2, "Grosor", minval = 1, maxval = 4, inline = "r8", group = G2s)
+r_lbl     = input.bool(false, "Etiquetas", inline = "r8", group = G2s)
 
 // ───────────────────────────── TIPOS ─────────────────────────────
 type Cfg
     bool   enabled
     string name
     string sess
+    string vtype
+    int    vaPct
+    bool   byTicks
+    int    rsize
+    array<bool> extOn     // POC, VAH, VAL
+    string extMode
     int    keep
-    bool   hist
     int    widthPct
     bool   right
-    color  vaCol
-    color  outCol
-    bool   vaBox
-    color  boxCol
-    color  boxBrd
+    color  upVa
+    color  dnVa
+    color  up
+    color  dn
     bool   showPoc
     color  pocCol
     bool   showVa
-    color  vahCol
-    color  valCol
+    color  vaLnCol
     bool   showHL
     color  hlCol
+    bool   vaBox
+    color  boxCol
     int    lw
-    string ls
-    string ext
     bool   labels
-    string hlNames   // nombres para High / Low
 
 type Prof
     array<float> hi
     array<float> lo
     array<float> vo
+    array<bool>  isUp
     int   t0
     int   t1
     float poc
@@ -112,47 +132,52 @@ type Prof
     float val
     float top
     float bot
+    array<polyline> pl
     array<box>   bx
     array<line>  ln     // 0 POC · 1 VAH · 2 VAL · 3 High · 4 Low
     array<label> lb
-    array<bool>  live   // nivel aún sin tocar (naked)
+    array<bool>  live   // nivel extendiéndose (naked) aún sin tocar
 
 newProf(int b) =>
-    Prof.new(array.new<float>(), array.new<float>(), array.new<float>(), b, b, na, na, na, na, na,
-         array.new<box>(), array.new<line>(), array.new<label>(), array.new<bool>())
+    Prof.new(array.new<float>(), array.new<float>(), array.new<float>(), array.new<bool>(), b, b,
+         na, na, na, na, na, array.new<polyline>(), array.new<box>(), array.new<line>(), array.new<label>(), array.new<bool>())
 
-lineStyle(string s) =>
-    s == "Discontinua" ? line.style_dashed : s == "Punteada" ? line.style_dotted : line.style_solid
-
-// ───────────────────────────── CÁLCULO DEL PERFIL ─────────────────────────────
+// ───────────────────────────── CÁLCULO ─────────────────────────────
 method clear(Prof p) =>
-    for b in p.bx
-        b.delete()
-    for l in p.ln
-        l.delete()
-    for l in p.lb
-        l.delete()
+    for x in p.pl
+        x.delete()
+    for x in p.bx
+        x.delete()
+    for x in p.ln
+        x.delete()
+    for x in p.lb
+        x.delete()
+    p.pl.clear()
     p.bx.clear()
     p.ln.clear()
     p.lb.clear()
     p.live.clear()
 
-// Reparte el volumen de cada vela proporcionalmente entre las filas que toca
-// y calcula POC y Value Area (expansión desde el POC hacia la fila de mayor volumen).
-method calc(Prof p) =>
+// Reparte el volumen de cada vela entre las filas que toca (proporcional al rango),
+// separando volumen alcista/bajista. Value Area = expansión desde el POC.
+method calc(Prof p, Cfg c) =>
     float top = p.hi.max()
     float bot = p.lo.min()
-    int n = rowMode == "Ticks por fila" ? int(math.ceil((top - bot) / (rowSize * syminfo.mintick))) : rowSize
-    n := math.max(1, math.min(maxRows, n))
+    int n = c.byTicks ? int(math.ceil((top - bot) / (c.rsize * syminfo.mintick))) : c.rsize
+    n := math.max(1, math.min(1000, n))
     float step = (top - bot) / n
-    bins = array.new<float>(n, 0.0)
+    tot = array.new<float>(n, 0.0)
+    upv = array.new<float>(n, 0.0)
     for i = 0 to p.hi.size() - 1
         float h = p.hi.get(i)
         float l = p.lo.get(i)
         float v = p.vo.get(i)
+        bool  u = p.isUp.get(i)
         if step <= 0 or h == l
             int k = step <= 0 ? 0 : math.min(n - 1, int((h - bot) / step))
-            bins.set(k, bins.get(k) + v)
+            tot.set(k, tot.get(k) + v)
+            if u
+                upv.set(k, upv.get(k) + v)
         else
             int i0 = math.max(0, int((l - bot) / step))
             int i1 = math.min(n - 1, int((h - bot) / step))
@@ -160,70 +185,104 @@ method calc(Prof p) =>
                 float rb = bot + j * step
                 float ov = math.min(h, rb + step) - math.max(l, rb)
                 if ov > 0
-                    bins.set(j, bins.get(j) + v * ov / (h - l))
-    int pocIdx = bins.indexof(bins.max())
-    float target = bins.sum() * vaPct / 100.0
+                    float add = v * ov / (h - l)
+                    tot.set(j, tot.get(j) + add)
+                    if u
+                        upv.set(j, upv.get(j) + add)
+    int pocIdx = tot.indexof(tot.max())
+    float target = tot.sum() * c.vaPct / 100.0
     int loI = pocIdx
     int hiI = pocIdx
-    float acc = bins.get(pocIdx)
+    float acc = tot.get(pocIdx)
     while acc < target and (loI > 0 or hiI < n - 1)
-        float up = hiI < n - 1 ? bins.get(hiI + 1) : -1.0
-        float dn = loI > 0     ? bins.get(loI - 1) : -1.0
-        if up >= dn
+        float a = hiI < n - 1 ? tot.get(hiI + 1) : -1.0
+        float b = loI > 0     ? tot.get(loI - 1) : -1.0
+        if a >= b
             hiI += 1
-            acc += up
+            acc += a
         else
             loI -= 1
-            acc += dn
+            acc += b
     p.top := top
     p.bot := bot
     p.poc := bot + (pocIdx + 0.5) * step
     p.vah := bot + (hiI + 1) * step
     p.val := bot + loI * step
-    [bins, step, loI, hiI]
+    [tot, upv, step, loI, hiI]
 
 // ───────────────────────────── DIBUJO ─────────────────────────────
-method addLevel(Prof p, Cfg c, bool show, float y, color col, string txt, bool finished) =>
+// Histograma como polígono relleno (filas a..b) → admite 100+ filas sin límite de cajas
+method poly(Prof p, int x0, bool right, float step, array<int> w, int a, int b, color col) =>
+    if b >= a
+        pts = array.new<chart.point>()
+        pts.push(chart.point.from_index(x0, p.bot + a * step))
+        for j = a to b
+            int x = right ? x0 - w.get(j) : x0 + w.get(j)
+            pts.push(chart.point.from_index(x, p.bot + j * step))
+            pts.push(chart.point.from_index(x, p.bot + (j + 1) * step))
+        pts.push(chart.point.from_index(x0, p.bot + (b + 1) * step))
+        p.pl.push(polyline.new(pts, false, true, xloc.bar_index, col, col, line.style_solid, 1))
+
+method addLevel(Prof p, Cfg c, bool show, float y, color col, string txt, bool finished, bool ext) =>
     line  ln = na
     label lb = na
     if show
-        bool extRight = finished and c.ext == "Siempre a la derecha"
-        ln := line.new(p.t0, y, p.t1, y, color = col, width = c.lw, style = lineStyle(c.ls),
-             extend = extRight ? extend.right : extend.none)
+        bool extR = finished and ext and c.extMode == EXT_RIGHT
+        ln := line.new(p.t0, y, p.t1, y, color = col, width = c.lw, extend = extR ? extend.right : extend.none)
         if c.labels
             lb := label.new(p.t1, y, c.name + " " + txt + "  " + str.tostring(y, format.mintick),
-                 style = label.style_label_left, color = color.new(color.black, 100),
-                 textcolor = col, size = lblSize)
+                 style = label.style_label_left, color = color.new(color.black, 100), textcolor = col, size = lblSize)
     p.ln.push(ln)
     p.lb.push(lb)
-    p.live.push(show and finished and c.ext == "Hasta que se toque (naked)")
+    p.live.push(show and finished and ext and c.extMode == EXT_NAKED)
 
 method draw(Prof p, Cfg c, bool finished) =>
     p.clear()
-    [bins, step, loI, hiI] = p.calc()
+    [tot, upv, step, loI, hiI] = p.calc(c)
+    int n    = tot.size()
     int len  = math.max(1, p.t1 - p.t0)
     int maxW = math.max(1, int(len * c.widthPct / 100))
-    float mx = bins.max()
+    int x0   = c.right ? p.t1 : p.t0
     if c.vaBox
-        p.bx.push(box.new(p.t0, p.vah, p.t1, p.val, border_color = c.boxBrd, bgcolor = c.boxCol))
-    if c.hist and mx > 0
-        for j = 0 to bins.size() - 1
-            int w = int(math.round(maxW * bins.get(j) / mx))
-            if w > 0
-                float b = p.bot + j * step
-                color col = j >= loI and j <= hiI ? c.vaCol : c.outCol
-                int x0 = c.right ? p.t1 - w : p.t0
-                int x1 = c.right ? p.t1 : p.t0 + w
-                p.bx.push(box.new(x0, b + step, x1, b, border_color = col, bgcolor = col))
+        p.bx.push(box.new(p.t0, p.vah, p.t1, p.val, border_color = c.boxCol, bgcolor = c.boxCol))
+    wTot = array.new<int>(n, 0)
+    wAlt = array.new<int>(n, 0)
+    if c.vtype == "Delta"
+        float mx = 0.0
+        for j = 0 to n - 1
+            mx := math.max(mx, math.abs(2 * upv.get(j) - tot.get(j)))
+        if mx > 0
+            for j = 0 to n - 1
+                float d = 2 * upv.get(j) - tot.get(j)
+                int w = int(math.round(maxW * math.abs(d) / mx))
+                if d >= 0
+                    wTot.set(j, w)
+                else
+                    wAlt.set(j, w)
+            p.poly(x0, c.right, step, wTot, 0, n - 1, c.upVa)
+            p.poly(x0, c.right, step, wAlt, 0, n - 1, c.dnVa)
+    else
+        float mx = tot.max()
+        if mx > 0
+            for j = 0 to n - 1
+                wTot.set(j, int(math.round(maxW * tot.get(j) / mx)))
+                wAlt.set(j, int(math.round(maxW * upv.get(j) / mx)))
+            bool ud = c.vtype == "Arriba/Abajo"
+            // capa total (en "Arriba/Abajo" es el color bajista; el alcista se pinta encima)
+            p.poly(x0, c.right, step, wTot, 0, loI - 1,   ud ? c.dn   : c.up)
+            p.poly(x0, c.right, step, wTot, loI, hiI,     ud ? c.dnVa : c.upVa)
+            p.poly(x0, c.right, step, wTot, hiI + 1, n - 1, ud ? c.dn : c.up)
+            if ud
+                p.poly(x0, c.right, step, wAlt, 0, loI - 1,     c.up)
+                p.poly(x0, c.right, step, wAlt, loI, hiI,       c.upVa)
+                p.poly(x0, c.right, step, wAlt, hiI + 1, n - 1, c.up)
     string tag = finished ? "" : " (dev)"
-    names = str.split(c.hlNames, "|")
-    p.addLevel(c, c.showPoc, p.poc, c.pocCol, "POC" + tag, finished)
-    p.addLevel(c, c.showVa,  p.vah, c.vahCol, "VAH" + tag, finished)
-    p.addLevel(c, c.showVa,  p.val, c.valCol, "VAL" + tag, finished)
-    p.addLevel(c, c.showHL,  p.top, c.hlCol,  names.get(0) + tag, finished)
-    p.addLevel(c, c.showHL,  p.bot, c.hlCol,  names.get(1) + tag, finished)
+    p.addLevel(c, c.showPoc, p.poc, c.pocCol,  "POC" + tag,  finished, c.extOn.get(0))
+    p.addLevel(c, c.showVa,  p.vah, c.vaLnCol, "VAH" + tag,  finished, c.extOn.get(1))
+    p.addLevel(c, c.showVa,  p.val, c.vaLnCol, "VAL" + tag,  finished, c.extOn.get(2))
+    p.addLevel(c, c.showHL,  p.top, c.hlCol,   "High" + tag, finished, false)
+    p.addLevel(c, c.showHL,  p.bot, c.hlCol,   "Low" + tag,  finished, false)
 
-// Extiende niveles "naked" hasta que el precio los toque
 method extendLevels(Prof p) =>
     for i = 0 to p.live.size() - 1
         if p.live.get(i)
@@ -241,7 +300,6 @@ runSession(Cfg c) =>
     var Prof cur = na
     var array<Prof> done = array.new<Prof>()
     bool inS  = c.enabled and not na(time(timeframe.period, c.sess, tz))
-    // nueva sesión: entra a la ventana, o hay un hueco grande (gráfico solo RTH)
     bool newS = inS and (not inS[1] or time - time[1] > 2 * 3600000)
     bool endS = not inS and inS[1]
     if (endS or newS) and not na(cur)
@@ -257,26 +315,31 @@ runSession(Cfg c) =>
         cur.hi.push(high)
         cur.lo.push(low)
         cur.vo.push(nz(volume, 1.0))
+        cur.isUp.push(close >= open)
         cur.t1 := bar_index
     for p in done
-        if bar_index > p.t1
+        if bar_index > p.t1 and p.live.size() > 0
             p.extendLevels()
     if barstate.islast and showLive and inS and not na(cur) and cur.hi.size() > 0
         cur.draw(c, false)
     Prof last = done.size() > 0 ? done.last() : na
-    [na(last) ? na : last.poc, na(last) ? na : last.vah, na(last) ? na : last.val,
+    [inS, na(last) ? na : last.poc, na(last) ? na : last.vah, na(last) ? na : last.val,
      na(last) ? na : last.top, na(last) ? na : last.bot]
 
-rthCfg = Cfg.new(r_on, "RTH", r_sess, r_keep, r_hist, r_width, r_place == "Derecha", r_vaCol, r_outCol,
-     r_box, r_boxCol, r_boxBrd, r_poc, r_pocCol, r_va, r_vahCol, r_valCol, r_hl, r_hlCol, r_lw, r_ls, r_ext, r_lbl, "High|Low")
-onCfg  = Cfg.new(o_on, "ON", o_sess, o_keep, o_hist, o_width, o_place == "Derecha", o_vaCol, o_outCol,
-     o_box, o_boxCol, o_boxBrd, o_poc, o_pocCol, o_va, o_vahCol, o_valCol, o_hl, o_hlCol, o_lw, o_ls, o_ext, o_lbl, "High|Low")
+onCfg = Cfg.new(o_on, "ON", o_sess, o_vtype, o_va, o_rmode == "Ticks por fila", o_rsize,
+     array.from(o_extPoc, o_extVah, o_extVal), o_ext, o_keep, o_width, o_place == "Derecha",
+     o_upVa, o_dnVa, o_up, o_dn, o_poc, o_pocCol, o_vaLn, o_vaLnCol, o_hl, o_hlCol, o_box, o_boxCol, o_lw, o_lbl)
+rthCfg = Cfg.new(r_on, "RTH", r_sess, r_vtype, r_va, r_rmode == "Ticks por fila", r_rsize,
+     array.from(r_extPoc, r_extVah, r_extVal), r_ext, r_keep, r_width, r_place == "Derecha",
+     r_upVa, r_dnVa, r_up, r_dn, r_poc, r_pocCol, r_vaLn, r_vaLnCol, r_hl, r_hlCol, r_box, r_boxCol, r_lw, r_lbl)
 
-[rPoc, rVah, rVal, rHi, rLo] = runSession(rthCfg)
-[oPoc, oVah, oVal, oHi, oLo] = runSession(onCfg)
+[oIn, oPoc, oVah, oVal, oHi, oLo] = runSession(onCfg)
+[rIn, rPoc, rVah, rVal, rHi, rLo] = runSession(rthCfg)
+
+bgcolor(o_bg and oIn ? o_bgCol : r_bg and rIn ? r_bgCol : na, title = "Fondo de sesión")
 
 if barstate.islast and not timeframe.isintraday
-    label.new(bar_index, high, "SVP RTH/ON: usa un marco intradía (1-15 min)", style = label.style_label_down,
+    label.new(bar_index, high, "SVP RTH/ON: usa un marco intradía (ej. 30 min)", style = label.style_label_down,
          color = color.orange, textcolor = color.black)
 
 // ───────────────────────────── VALORES Y ALERTAS ─────────────────────────────
@@ -292,6 +355,7 @@ plot(oLo,  "ONL", display = display.data_window)
 alertcondition(ta.crossover(close, rVah),  "Cruce arriba de VAH RTH previo", "{{ticker}} cruzó arriba del VAH RTH previo")
 alertcondition(ta.crossunder(close, rVal), "Cruce abajo de VAL RTH previo",  "{{ticker}} cruzó abajo del VAL RTH previo")
 alertcondition(ta.cross(close, rPoc),      "Toque de POC RTH previo",        "{{ticker}} tocó el POC RTH previo")
+alertcondition(ta.crossover(close, oVah),  "Cruce arriba de VAH Overnight",  "{{ticker}} cruzó arriba del VAH overnight")
+alertcondition(ta.crossunder(close, oVal), "Cruce abajo de VAL Overnight",   "{{ticker}} cruzó abajo del VAL overnight")
 alertcondition(ta.crossover(close, oHi),   "Ruptura ONH",                    "{{ticker}} rompió el máximo overnight")
 alertcondition(ta.crossunder(close, oLo),  "Ruptura ONL",                    "{{ticker}} rompió el mínimo overnight")
-alertcondition(ta.cross(close, oPoc),      "Toque de POC Overnight",         "{{ticker}} tocó el POC overnight")
