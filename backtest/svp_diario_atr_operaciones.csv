@@ -1,0 +1,1372 @@
+fecha,hora,tipo,dir,contexto,stop_pts,objetivo_pts,x
+2017-12-05,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,32.64
+2017-12-07,10:30,upthrust,-1,balance,2.48,3.72,-11.288571428570648
+2017-12-08,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,5.64
+2017-12-11,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,16.64
+2017-12-12,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-2.3600000000000003
+2017-12-18,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-9.36
+2017-12-21,10:00,upthrust,-1,balance,1.84,2.76,-8.717142857143116
+2017-12-27,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,12.64
+2017-12-29,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,39.64
+2018-01-03,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,35.64
+2018-01-08,13:00,upthrust,-1,balance,2.68,4.02,-12.074285714286233
+2018-01-10,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,1.64
+2018-01-11,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,37.64
+2018-01-15,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-4.36
+2018-01-16,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-01-17,11:00,spring,1,balance,3.29,4.93,18.354285714285716
+2018-01-19,11:00,upthrust,-1,balance,3.62,5.44,-15.86
+2018-01-23,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-6.36
+2018-01-24,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-01-25,11:30,spring,1,balance,4.73,7.1,-20.28857142857065
+2018-01-26,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-01-29,10:30,spring,1,balance,3.71,5.57,-16.217142857143116
+2018-01-30,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,11.64
+2018-01-31,10:00,upthrust,-1,balance,3.52,5.28,19.747142857142858
+2018-02-01,10:00,spring,1,balance,4.84,7.26,-20.717142857143116
+2018-02-02,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-02-05,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-02-06,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-02-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-02-08,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-02-09,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-02-12,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-02-13,10:00,spring,1,balance,6.38,9.56,36.89
+2018-02-15,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-02-16,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-02-20,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-02-26,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-02-27,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-02-28,11:00,spring,1,balance,5.95,8.92,-25.145714285713765
+2018-03-01,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-03-02,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-03-06,10:00,spring,1,balance,4.93,7.39,-21.074285714286233
+2018-03-07,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-03-08,10:00,upthrust,-1,balance,3.86,5.79,21.782857142857143
+2018-03-12,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-16.36
+2018-03-13,10:00,upthrust,-1,balance,3.68,5.52,20.71142857142857
+2018-03-14,10:30,spring,1,balance,5.16,7.74,-22.002857142856882
+2018-03-16,12:00,upthrust,-1,balance,4.21,6.32,-18.217142857143116
+2018-03-19,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-03-22,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2018-03-26,10:00,upthrust,-1,balance,5.8,8.71,33.46142857142857
+2018-03-27,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2018-03-28,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2018-03-29,10:00,spring,1,balance,5.5,8.25,31.64
+2018-04-03,10:00,upthrust,-1,balance,4.52,6.78,25.74714285714286
+2018-04-05,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-04-06,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-04-11,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-30.36
+2018-04-13,12:00,spring,1,balance,6.2,9.29,-26.145714285713765
+2018-04-16,13:00,ruptura,1,desequilibrio arriba,12.0,15.0,-14.36
+2018-04-17,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,9.64
+2018-04-18,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,-29.36
+2018-04-23,10:00,spring,1,balance,3.61,5.41,-15.788571428570648
+2018-04-26,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-04-27,10:00,spring,1,balance,3.29,4.93,18.354285714285716
+2018-05-02,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-05-03,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2018-05-08,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-05-09,12:30,ruptura,1,desequilibrio arriba,12.0,15.0,35.64
+2018-05-14,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-05-18,10:30,spring,1,balance,3.8,5.71,-16.574285714286233
+2018-05-21,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-0.3600000000000001
+2018-05-22,10:00,upthrust,-1,balance,1.91,2.87,-9.002857142856882
+2018-05-23,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-05-24,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-05-29,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-05-30,10:00,upthrust,-1,balance,4.43,6.64,-19.074285714286233
+2018-06-04,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-6.36
+2018-06-05,11:00,upthrust,-1,balance,3.12,4.69,17.39
+2018-06-06,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-06-07,13:00,ruptura,-1,desequilibrio arriba,12.0,15.0,1.64
+2018-06-08,10:30,upthrust,-1,balance,4.64,6.96,-19.93142857142935
+2018-06-11,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,1.64
+2018-06-13,11:00,upthrust,-1,balance,2.05,3.08,-9.574285714286233
+2018-06-14,11:00,upthrust,-1,balance,4.07,6.11,-17.645714285713765
+2018-06-18,10:00,spring,1,balance,3.34,5.01,18.675714285714285
+2018-06-19,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,27.64
+2018-06-20,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-11.36
+2018-06-22,10:30,spring,1,balance,3.14,4.71,17.497142857142858
+2018-06-25,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-06-27,11:30,upthrust,-1,balance,7.79,11.68,-32.50285714285688
+2018-06-28,10:00,spring,1,balance,6.27,9.4,-26.43142857142935
+2018-06-29,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-07-02,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-07-05,10:00,upthrust,-1,balance,3.96,5.95,-17.217142857143116
+2018-07-09,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,37.64
+2018-07-10,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-1.36
+2018-07-11,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-16.36
+2018-07-12,10:00,upthrust,-1,balance,3.5,5.25,-15.36
+2018-07-13,11:00,upthrust,-1,balance,3.75,5.62,-1.36
+2018-07-16,12:30,spring,1,balance,3.73,5.6,-16.28857142857065
+2018-07-17,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-07-18,10:00,spring,1,balance,2.46,3.7,-11.217142857143116
+2018-07-20,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-12.36
+2018-07-23,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,18.64
+2018-07-25,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-07-31,10:30,upthrust,-1,balance,3.86,5.79,-16.78857142857065
+2018-08-01,11:30,upthrust,-1,balance,3.32,4.98,18.56857142857143
+2018-08-02,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-08-03,10:00,upthrust,-1,balance,3.07,4.61,-13.645714285713765
+2018-08-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-6.36
+2018-08-08,11:00,spring,1,balance,2.43,3.64,-11.074285714286233
+2018-08-14,10:00,spring,1,balance,3.27,4.9,-14.43142857142935
+2018-08-15,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-16.36
+2018-08-16,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-08-17,13:00,upthrust,-1,balance,4.34,6.51,-18.717142857143116
+2018-08-20,10:00,spring,1,balance,2.29,3.43,12.354285714285714
+2018-08-22,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,-2.3600000000000003
+2018-08-28,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-11.36
+2018-08-30,10:30,upthrust,-1,balance,2.64,3.96,-11.93142857142935
+2018-08-31,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,4.64
+2018-09-03,11:30,upthrust,-1,balance,1.95,2.92,-9.145714285713765
+2018-09-04,10:00,spring,1,balance,3.88,5.81,21.89
+2018-09-05,12:30,spring,1,balance,5.25,7.88,4.64
+2018-09-07,10:30,upthrust,-1,balance,4.36,6.54,-18.78857142857065
+2018-09-10,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-8.36
+2018-09-11,10:30,upthrust,-1,balance,4.14,6.21,-17.93142857142935
+2018-09-13,11:00,upthrust,-1,balance,3.54,5.3,-15.502857142856882
+2018-09-14,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,0.6399999999999999
+2018-09-17,10:00,spring,1,balance,2.48,3.72,-11.288571428570648
+2018-09-19,10:30,upthrust,-1,balance,2.57,3.86,-11.645714285713765
+2018-09-21,11:30,spring,1,balance,3.11,4.66,-13.788571428570648
+2018-09-24,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-13.36
+2018-09-25,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,25.64
+2018-09-26,11:00,spring,1,balance,2.36,3.54,12.782857142857143
+2018-10-01,13:00,ruptura,-1,desequilibrio arriba,12.0,15.0,10.64
+2018-10-03,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-10-04,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-10-08,10:30,upthrust,-1,balance,4.12,6.19,23.39
+2018-10-09,13:00,upthrust,-1,balance,6.98,10.47,-29.28857142857065
+2018-10-11,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-10-15,10:30,spring,1,balance,6.61,9.91,38.28285714285714
+2018-10-17,12:30,upthrust,-1,balance,8.02,12.03,46.747142857142855
+2018-10-22,11:00,spring,1,balance,7.41,11.12,-31.002857142856882
+2018-10-23,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2018-10-26,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-10-29,11:00,upthrust,-1,balance,8.7,13.04,50.81857142857143
+2018-10-31,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-11-01,10:00,spring,1,balance,6.04,9.05,-25.502857142856882
+2018-11-02,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2018-11-05,10:30,upthrust,-1,balance,4.95,7.42,-21.145714285713765
+2018-11-07,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-11-08,10:00,upthrust,-1,balance,3.86,5.79,21.782857142857143
+2018-11-09,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-11-13,11:00,spring,1,balance,7.98,11.97,46.53285714285714
+2018-11-14,10:00,upthrust,-1,balance,7.52,11.28,43.74714285714286
+2018-11-15,12:00,upthrust,-1,balance,10.84,16.26,-44.717142857143116
+2018-11-16,11:30,upthrust,-1,balance,8.0,12.0,-33.36
+2018-11-20,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2018-11-21,10:00,upthrust,-1,balance,6.84,10.26,-28.717142857143116
+2018-11-22,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,11.64
+2018-11-23,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2018-11-26,12:00,upthrust,-1,balance,5.45,8.17,31.31857142857143
+2018-11-27,12:30,upthrust,-1,balance,7.73,11.6,-32.28857142857065
+2018-11-28,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2018-11-29,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-12-03,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-9.36
+2018-12-06,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2018-12-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2018-12-11,11:00,upthrust,-1,balance,8.5,12.75,49.64
+2018-12-12,10:00,upthrust,-1,balance,6.96,10.45,-29.217142857143116
+2018-12-13,11:00,spring,1,balance,7.95,11.92,-33.145714285713765
+2018-12-14,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2018-12-18,11:00,upthrust,-1,balance,6.88,10.31,-28.86
+2018-12-20,10:00,spring,1,balance,8.7,13.04,-36.145714285713765
+2018-12-21,11:00,upthrust,-1,balance,11.11,16.66,65.28285714285714
+2018-12-26,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2018-12-27,10:00,spring,1,balance,11.84,17.76,-48.717142857143116
+2018-12-28,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2018-12-31,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-01-02,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2019-01-03,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2019-01-07,10:30,upthrust,-1,balance,6.55,9.83,-27.574285714286233
+2019-01-08,10:30,spring,1,balance,6.54,9.8,-27.502857142856882
+2019-01-10,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2019-01-11,11:00,spring,1,balance,5.32,7.98,-22.645714285713765
+2019-01-17,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2019-01-22,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2019-01-23,10:30,upthrust,-1,balance,5.09,7.63,29.175714285714285
+2019-01-24,10:00,spring,1,balance,5.36,8.04,30.78285714285714
+2019-01-29,11:00,spring,1,balance,5.61,8.41,32.28285714285714
+2019-01-31,10:00,spring,1,balance,4.34,6.51,24.675714285714285
+2019-02-07,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2019-02-08,10:00,spring,1,balance,3.93,5.89,-17.074285714286233
+2019-02-11,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-2.3600000000000003
+2019-02-12,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2019-02-13,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-23.36
+2019-02-14,12:30,spring,1,balance,6.88,10.31,-28.86
+2019-02-18,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-0.3600000000000001
+2019-02-19,11:00,upthrust,-1,balance,3.84,5.76,-16.717142857143116
+2019-02-20,13:00,spring,1,balance,3.54,5.3,19.854285714285716
+2019-02-26,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,6.64
+2019-02-27,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2019-02-28,10:00,upthrust,-1,balance,2.86,4.29,15.782857142857143
+2019-03-01,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2019-03-04,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-03-05,11:30,spring,1,balance,4.66,6.99,0.6399999999999999
+2019-03-08,11:30,spring,1,balance,5.95,8.92,-25.145714285713765
+2019-03-11,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2019-03-12,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-14.36
+2019-03-14,10:00,spring,1,balance,3.79,5.68,-16.502857142856882
+2019-03-15,10:00,upthrust,-1,balance,3.16,4.74,17.604285714285716
+2019-03-18,12:00,spring,1,balance,4.07,6.11,23.068571428571428
+2019-03-19,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2019-03-20,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2019-03-25,10:30,spring,1,balance,6.52,9.78,37.74714285714286
+2019-03-29,10:00,upthrust,-1,balance,3.88,5.81,21.89
+2019-04-01,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,48.64
+2019-04-03,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2019-04-04,10:30,upthrust,-1,balance,3.27,4.9,-14.43142857142935
+2019-04-11,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-17.36
+2019-04-12,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-9.36
+2019-04-16,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,10.64
+2019-04-18,10:00,upthrust,-1,balance,3.95,5.92,22.31857142857143
+2019-04-22,10:30,upthrust,-1,balance,2.36,3.54,-10.788571428570648
+2019-04-24,10:30,spring,1,balance,2.46,3.7,-11.217142857143116
+2019-04-25,12:00,upthrust,-1,balance,5.0,7.5,13.64
+2019-04-29,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,4.64
+2019-04-30,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-45.36
+2019-05-01,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-05-02,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2019-05-06,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2019-05-08,12:00,upthrust,-1,balance,8.73,13.1,-36.28857142857065
+2019-05-10,13:00,spring,1,balance,10.55,15.83,61.96142857142857
+2019-05-14,10:00,upthrust,-1,balance,5.52,8.28,-23.43142857142935
+2019-05-15,10:00,spring,1,balance,6.18,9.27,35.71142857142857
+2019-05-17,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2019-05-21,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-7.36
+2019-05-22,10:30,upthrust,-1,balance,5.04,7.55,28.854285714285716
+2019-05-23,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-7.36
+2019-05-24,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-14.36
+2019-05-27,10:30,spring,1,balance,2.57,3.86,8.64
+2019-05-28,10:30,upthrust,-1,balance,5.79,8.68,33.354285714285716
+2019-05-29,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2019-05-30,11:30,spring,1,balance,4.79,7.18,-20.502857142856882
+2019-05-31,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2019-06-03,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2019-06-04,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2019-06-05,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2019-06-06,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2019-06-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2019-06-10,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-25.36
+2019-06-13,10:00,upthrust,-1,balance,4.71,7.07,26.925714285714285
+2019-06-17,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-30.36
+2019-06-20,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2019-06-25,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2019-06-26,10:00,upthrust,-1,balance,4.39,6.59,24.99714285714286
+2019-06-27,11:00,upthrust,-1,balance,4.75,7.12,-20.36
+2019-06-28,12:30,ruptura,1,desequilibrio arriba,12.0,15.0,4.64
+2019-07-01,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,12.64
+2019-07-03,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,41.64
+2019-07-09,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,51.64
+2019-07-11,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-14.36
+2019-07-12,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-38.36
+2019-07-15,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-0.3600000000000001
+2019-07-18,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2019-07-19,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-07-22,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-7.36
+2019-07-23,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2019-07-26,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,32.64
+2019-07-29,11:30,spring,1,balance,2.77,4.15,-12.43142857142935
+2019-07-31,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-08-06,10:00,upthrust,-1,balance,8.89,13.34,51.997142857142855
+2019-08-07,11:00,spring,1,balance,11.95,17.92,-49.145714285713765
+2019-08-09,10:00,spring,1,balance,5.64,8.46,-23.93142857142935
+2019-08-12,10:00,spring,1,balance,7.73,11.6,-32.28857142857065
+2019-08-13,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2019-08-14,10:00,spring,1,balance,8.95,13.42,-37.145714285713765
+2019-08-15,10:00,spring,1,balance,15.55,23.33,-63.57428571428623
+2019-08-16,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-0.3600000000000001
+2019-08-19,13:00,ruptura,1,desequilibrio arriba,12.0,15.0,-11.36
+2019-08-21,10:00,upthrust,-1,balance,4.04,6.05,22.854285714285716
+2019-08-22,10:00,upthrust,-1,balance,5.7,8.54,32.81857142857143
+2019-08-23,10:00,spring,1,balance,6.7,10.04,38.81857142857143
+2019-08-27,11:30,spring,1,balance,7.21,10.82,-30.217142857143116
+2019-08-28,10:00,spring,1,balance,8.27,12.4,48.247142857142855
+2019-08-29,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2019-08-30,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-09-03,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2019-09-05,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,7.64
+2019-09-09,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,6.64
+2019-09-10,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2019-09-11,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,43.64
+2019-09-12,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2019-09-13,10:30,spring,1,balance,3.48,5.22,-15.288571428570648
+2019-09-16,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-12.36
+2019-09-17,10:00,upthrust,-1,balance,3.98,5.97,-17.28857142857065
+2019-09-18,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-09-20,12:00,spring,1,balance,3.89,5.84,-16.93142857142935
+2019-09-24,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2019-09-27,10:30,spring,1,balance,4.3,6.46,24.461428571428574
+2019-10-02,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2019-10-11,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2019-10-15,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2019-10-16,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-10.36
+2019-10-21,10:00,upthrust,-1,balance,3.57,5.36,-15.645714285713765
+2019-10-23,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,18.64
+2019-10-24,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-22.36
+2019-10-29,10:00,upthrust,-1,balance,3.04,4.55,-13.502857142856882
+2019-11-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2019-11-08,12:30,ruptura,1,desequilibrio abajo,12.0,15.0,18.64
+2019-11-11,11:00,upthrust,-1,balance,2.95,4.42,-13.145714285713765
+2019-11-12,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2019-11-13,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,23.64
+2019-11-15,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,35.64
+2019-11-18,10:00,spring,1,balance,3.14,4.71,-13.93142857142935
+2019-11-19,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,3.6399999999999997
+2019-11-20,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2019-11-21,11:00,spring,1,balance,5.05,7.58,4.64
+2019-11-25,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,20.64
+2019-11-26,10:30,upthrust,-1,balance,2.89,4.34,-12.93142857142935
+2019-11-27,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-37.36
+2019-11-29,12:00,spring,1,balance,2.25,3.38,-10.36
+2019-12-04,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-6.36
+2019-12-05,10:00,upthrust,-1,balance,3.89,5.84,21.997142857142858
+2019-12-09,13:00,spring,1,balance,2.91,4.37,-13.002857142856882
+2019-12-10,10:00,spring,1,balance,6.43,9.64,37.21142857142857
+2019-12-11,11:00,upthrust,-1,balance,3.45,5.17,-15.145714285713765
+2019-12-13,10:30,spring,1,balance,7.21,10.82,-30.217142857143116
+2019-12-18,10:00,upthrust,-1,balance,2.46,3.7,-11.217142857143116
+2019-12-27,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-13.36
+2019-12-31,10:00,spring,1,balance,3.62,5.44,-15.86
+2020-01-02,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2020-01-07,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,1.64
+2020-01-08,10:30,upthrust,-1,balance,5.86,8.79,-24.78857142857065
+2020-01-09,10:00,spring,1,balance,3.09,4.63,-13.717142857143116
+2020-01-10,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-01-14,10:30,spring,1,balance,5.21,7.82,29.925714285714285
+2020-01-16,13:00,ruptura,1,desequilibrio arriba,12.0,15.0,35.64
+2020-01-17,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-25.36
+2020-01-22,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,17.64
+2020-01-24,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-01-27,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2020-01-28,10:00,upthrust,-1,balance,6.09,9.13,-25.717142857143116
+2020-01-29,11:00,spring,1,balance,5.3,7.96,30.461428571428574
+2020-01-30,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2020-01-31,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-02-04,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,7.64
+2020-02-06,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-34.36
+2020-02-07,10:30,spring,1,balance,6.3,9.46,-26.574285714286233
+2020-02-11,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-02-12,10:30,upthrust,-1,balance,3.41,5.12,-15.002857142856882
+2020-02-18,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2020-02-20,10:30,upthrust,-1,balance,4.29,6.43,24.354285714285716
+2020-02-24,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-02-25,10:00,spring,1,balance,10.61,15.91,-43.78857142857065
+2020-02-27,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-03-03,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-03-10,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2020-03-11,10:30,spring,1,balance,26.2,39.29,-106.14571428571377
+2020-03-17,11:00,spring,1,balance,49.84,74.76,297.67571428571426
+2020-03-18,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-03-19,10:00,spring,1,balance,34.55,51.83,205.96142857142857
+2020-03-20,10:00,spring,1,balance,32.02,48.03,190.74714285714288
+2020-03-25,10:00,upthrust,-1,balance,29.61,44.41,-119.78857142857065
+2020-03-27,11:30,spring,1,balance,22.55,33.83,-91.57428571428623
+2020-03-30,10:00,upthrust,-1,balance,21.7,32.54,-88.14571428571377
+2020-03-31,10:30,spring,1,balance,16.71,25.07,-68.21714285714312
+2020-04-01,12:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-04-02,10:30,spring,1,balance,17.59,26.38,104.17571428571429
+2020-04-03,10:30,upthrust,-1,balance,19.11,28.66,113.28285714285714
+2020-04-06,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-04-08,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2020-04-13,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-04-14,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-04-16,11:00,spring,1,balance,13.34,20.01,-54.717142857143116
+2020-04-20,11:30,upthrust,-1,balance,12.16,18.24,71.60428571428572
+2020-04-21,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-04-22,10:00,upthrust,-1,balance,10.88,16.31,-44.86
+2020-04-27,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-04-29,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-05-01,12:00,ruptura,-1,desequilibrio abajo,12.0,15.0,20.64
+2020-05-04,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2020-05-05,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-05-06,11:00,spring,1,balance,9.36,14.04,-38.78857142857065
+2020-05-07,10:30,upthrust,-1,balance,7.54,11.3,-31.502857142856882
+2020-05-08,13:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-05-13,12:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-05-14,12:30,spring,1,balance,16.61,24.91,98.28285714285714
+2020-05-18,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-05-19,10:30,upthrust,-1,balance,10.02,15.03,-41.43142857142935
+2020-05-21,11:00,upthrust,-1,balance,9.11,13.66,53.28285714285715
+2020-05-25,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,8.64
+2020-05-26,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-05-27,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-05-28,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-06-01,11:30,upthrust,-1,balance,8.86,13.29,-36.78857142857065
+2020-06-04,11:30,upthrust,-1,balance,8.07,12.11,47.06857142857143
+2020-06-08,11:30,upthrust,-1,balance,8.36,12.54,-34.78857142857065
+2020-06-11,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-06-12,12:00,spring,1,balance,17.71,26.57,-72.21714285714312
+2020-06-15,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2020-06-17,12:00,spring,1,balance,13.14,19.71,-53.93142857142935
+2020-06-18,11:30,upthrust,-1,balance,13.93,20.89,5.64
+2020-06-19,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2020-06-24,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-06-25,10:00,spring,1,balance,15.05,22.58,88.96142857142857
+2020-06-26,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-06-29,10:00,spring,1,balance,10.45,15.67,61.31857142857143
+2020-06-30,10:00,upthrust,-1,balance,8.46,12.7,-35.217142857143116
+2020-07-01,11:30,upthrust,-1,balance,11.7,17.54,-48.145714285713765
+2020-07-02,10:30,upthrust,-1,balance,8.91,13.37,52.10428571428572
+2020-07-07,12:30,upthrust,-1,balance,7.68,11.52,44.71142857142857
+2020-07-08,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2020-07-09,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-07-10,10:00,upthrust,-1,balance,9.46,14.2,-39.217142857143116
+2020-07-13,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-07-15,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-07-20,10:00,upthrust,-1,balance,6.91,10.37,-29.002857142856882
+2020-07-21,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-07-22,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2020-07-23,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-07-24,10:00,spring,1,balance,7.79,11.68,45.354285714285716
+2020-07-28,10:30,spring,1,balance,7.43,11.14,-31.074285714286233
+2020-07-30,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2020-07-31,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2020-08-04,10:30,upthrust,-1,balance,6.77,10.15,-28.43142857142935
+2020-08-06,11:00,spring,1,balance,7.27,10.9,42.24714285714286
+2020-08-07,10:30,upthrust,-1,balance,7.04,10.55,-29.502857142856882
+2020-08-10,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-08-14,11:00,upthrust,-1,balance,6.5,9.75,-27.36
+2020-08-18,11:30,spring,1,balance,5.71,8.57,32.925714285714285
+2020-08-19,11:30,upthrust,-1,balance,3.5,5.25,-15.36
+2020-08-28,10:00,spring,1,balance,6.73,10.1,-28.28857142857065
+2020-08-31,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2020-09-01,10:00,spring,1,balance,6.23,9.35,36.03285714285714
+2020-09-02,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2020-09-08,10:00,spring,1,balance,15.8,23.71,-64.57428571428623
+2020-09-10,10:00,upthrust,-1,balance,11.82,17.73,69.56857142857143
+2020-09-14,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-09-17,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2020-09-21,10:00,spring,1,balance,15.68,23.52,-64.07428571428623
+2020-09-22,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-09-23,10:30,spring,1,balance,7.29,10.93,-30.502857142856882
+2020-09-24,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2020-09-25,11:00,upthrust,-1,balance,12.52,18.78,-51.43142857142935
+2020-09-28,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-09-29,10:00,spring,1,balance,6.91,10.37,-29.002857142856882
+2020-10-01,11:30,spring,1,balance,10.36,15.54,-42.78857142857065
+2020-10-02,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2020-10-05,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-10-08,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-10-09,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-10-13,10:00,spring,1,balance,7.71,11.57,-32.217142857143116
+2020-10-14,10:30,spring,1,balance,9.02,13.53,-37.43142857142935
+2020-10-16,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-10-20,12:00,upthrust,-1,balance,8.86,13.29,20.64
+2020-10-22,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-9.36
+2020-10-26,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-10-29,10:00,spring,1,balance,13.0,19.5,76.64
+2020-10-30,10:00,upthrust,-1,balance,13.48,20.22,79.53285714285714
+2020-11-02,13:00,upthrust,-1,balance,11.54,17.3,67.85428571428572
+2020-11-03,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-11-05,12:00,upthrust,-1,balance,12.38,18.56,-50.86
+2020-11-10,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2020-11-16,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2020-11-17,10:30,spring,1,balance,7.23,10.85,42.03285714285714
+2020-11-23,11:00,spring,1,balance,8.21,12.32,-34.217142857143116
+2020-11-24,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2020-11-25,13:00,spring,1,balance,6.93,10.39,-29.074285714286233
+2020-11-26,10:00,spring,1,balance,3.73,5.6,-16.28857142857065
+2020-12-02,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,34.64
+2020-12-08,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2020-12-09,10:00,spring,1,balance,3.23,4.85,-14.288571428570648
+2020-12-10,10:00,spring,1,balance,7.75,11.62,-32.36
+2020-12-14,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2020-12-16,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2020-12-17,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-22.36
+2020-12-22,10:00,spring,1,balance,5.93,8.89,-25.074285714286233
+2020-12-24,10:00,upthrust,-1,balance,3.23,4.85,-14.288571428570648
+2020-12-28,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,7.64
+2020-12-30,11:00,spring,1,balance,4.29,6.43,-18.502857142856882
+2020-12-31,10:00,spring,1,balance,4.04,6.05,22.854285714285716
+2021-01-05,10:30,upthrust,-1,balance,11.11,16.66,-45.78857142857065
+2021-01-08,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-01-11,10:00,spring,1,balance,7.41,11.12,43.104285714285716
+2021-01-12,10:30,spring,1,balance,7.2,10.79,-30.145714285713765
+2021-01-13,10:30,spring,1,balance,7.07,10.61,41.06857142857143
+2021-01-14,11:00,upthrust,-1,balance,4.34,6.51,24.675714285714285
+2021-01-15,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-01-22,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,20.64
+2021-01-27,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-01-29,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2021-02-02,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-02-05,13:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-02-08,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-02-09,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-02-10,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2021-02-11,10:30,spring,1,balance,5.05,7.58,-21.574285714286233
+2021-02-15,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,4.64
+2021-02-16,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2021-02-19,13:00,spring,1,balance,7.25,10.88,-30.36
+2021-02-23,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-02-24,10:00,spring,1,balance,10.5,15.75,-43.36
+2021-02-26,11:00,spring,1,balance,18.73,28.1,111.03285714285714
+2021-03-02,11:00,spring,1,balance,9.55,14.33,-39.57428571428623
+2021-03-03,11:30,spring,1,balance,11.59,17.38,-47.717142857143116
+2021-03-04,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2021-03-05,10:00,upthrust,-1,balance,16.89,25.34,-68.93142857142935
+2021-03-11,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-03-12,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2021-03-15,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2021-03-16,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-03-17,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-03-18,12:30,upthrust,-1,balance,8.32,12.48,48.56857142857143
+2021-03-25,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2021-03-26,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-03-29,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-03-30,11:30,spring,1,balance,6.86,10.29,-28.78857142857065
+2021-04-01,10:00,upthrust,-1,balance,4.12,6.19,-17.86
+2021-04-07,10:00,upthrust,-1,balance,4.18,6.27,-18.074285714286233
+2021-04-08,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-35.36
+2021-04-09,12:00,upthrust,-1,balance,5.77,8.65,-24.43142857142753
+2021-04-12,11:00,spring,1,balance,4.34,6.51,24.675714285714285
+2021-04-13,11:00,upthrust,-1,balance,6.34,9.51,-26.717142857141297
+2021-04-14,11:30,upthrust,-1,balance,4.62,6.94,26.39
+2021-04-15,10:00,upthrust,-1,balance,4.05,6.08,-17.574285714286233
+2021-04-19,10:00,upthrust,-1,balance,3.79,5.68,21.354285714285716
+2021-04-22,11:30,upthrust,-1,balance,5.52,8.28,-23.43142857142753
+2021-04-28,11:30,upthrust,-1,balance,4.21,6.32,23.925714285714285
+2021-05-03,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,10.64
+2021-05-04,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2021-05-05,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-05-10,11:30,spring,1,balance,5.04,7.55,-21.5028571428587
+2021-05-11,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2021-05-14,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-05-21,11:30,upthrust,-1,balance,7.09,10.63,41.175714285714285
+2021-05-26,12:00,spring,1,balance,6.46,9.7,-27.217142857141297
+2021-05-28,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,2.6399999999999997
+2021-06-03,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-29.36
+2021-06-07,10:00,upthrust,-1,balance,4.68,7.02,26.711428571428574
+2021-06-09,12:00,upthrust,-1,balance,4.79,7.18,-20.5028571428587
+2021-06-11,10:00,upthrust,-1,balance,3.34,5.01,18.675714285714285
+2021-06-14,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-40.36
+2021-06-15,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,18.64
+2021-06-16,10:00,spring,1,balance,3.88,5.81,-16.86
+2021-06-22,10:30,spring,1,balance,6.75,10.12,39.14
+2021-06-23,10:00,upthrust,-1,balance,4.91,7.37,28.104285714285716
+2021-06-24,10:00,upthrust,-1,balance,3.98,5.97,-17.288571428572467
+2021-06-28,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-34.36
+2021-06-30,10:00,upthrust,-1,balance,4.73,7.1,-20.288571428572467
+2021-07-02,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-07-07,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-07-08,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2021-07-14,11:30,upthrust,-1,balance,6.34,9.51,36.675714285714285
+2021-07-16,11:00,spring,1,balance,6.79,10.18,-28.5028571428587
+2021-07-19,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2021-07-22,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-07-23,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-07-27,10:00,spring,1,balance,7.27,10.9,-30.43142857142753
+2021-07-30,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2021-08-02,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2021-08-06,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,4.64
+2021-08-09,10:00,spring,1,balance,4.79,7.18,27.354285714285716
+2021-08-11,11:30,upthrust,-1,balance,4.59,6.88,-19.717142857141297
+2021-08-12,11:30,upthrust,-1,balance,3.45,5.17,-15.145714285713765
+2021-08-13,10:00,upthrust,-1,balance,2.55,3.83,13.96142857142857
+2021-08-16,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-08-17,10:30,spring,1,balance,6.77,10.15,-28.43142857142753
+2021-08-18,11:00,upthrust,-1,balance,5.75,8.62,33.14
+2021-08-19,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2021-08-24,11:00,upthrust,-1,balance,3.98,5.97,22.532857142857143
+2021-08-31,10:30,spring,1,balance,5.68,8.52,9.64
+2021-09-02,12:30,upthrust,-1,balance,3.75,5.62,21.14
+2021-09-09,11:30,upthrust,-1,balance,7.18,10.77,41.71142857142857
+2021-09-13,10:00,spring,1,balance,5.34,8.01,-22.717142857141297
+2021-09-20,12:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2021-09-21,10:00,spring,1,balance,9.5,14.25,-39.36
+2021-09-24,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2021-09-28,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2021-09-29,10:30,upthrust,-1,balance,8.86,13.29,51.78285714285715
+2021-10-01,10:00,upthrust,-1,balance,13.25,19.88,78.14
+2021-10-04,10:00,upthrust,-1,balance,9.98,14.97,58.53285714285715
+2021-10-06,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2021-10-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-10-08,10:00,spring,1,balance,8.91,13.37,-37.0028571428587
+2021-10-12,10:00,upthrust,-1,balance,10.7,16.04,-44.145714285713765
+2021-10-13,12:00,spring,1,balance,11.48,17.22,67.53285714285714
+2021-10-14,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-10-15,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,20.64
+2021-10-19,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,28.64
+2021-10-21,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2021-10-22,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-10-25,10:00,spring,1,balance,4.75,7.12,27.14
+2021-10-26,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-10-29,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2021-11-01,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-25.36
+2021-11-04,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,6.64
+2021-11-05,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-11-10,12:30,upthrust,-1,balance,7.41,11.12,43.104285714285716
+2021-11-11,10:00,spring,1,balance,4.59,6.88,-19.717142857141297
+2021-11-12,10:00,spring,1,balance,4.64,6.96,26.49714285714286
+2021-11-15,10:00,upthrust,-1,balance,4.25,6.38,24.14
+2021-11-18,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2021-11-19,10:30,upthrust,-1,balance,9.75,14.62,-40.36
+2021-11-22,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-11-23,12:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-11-25,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-6.36
+2021-11-26,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-11-29,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2021-12-01,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2021-12-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-12-09,11:00,spring,1,balance,7.38,11.06,-30.86
+2021-12-10,11:30,spring,1,balance,10.12,15.19,59.39
+2021-12-14,10:00,spring,1,balance,11.02,16.53,-45.43142857142753
+2021-12-16,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-12-17,11:30,upthrust,-1,balance,16.39,24.59,96.99714285714286
+2021-12-20,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2021-12-21,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2021-12-23,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2021-12-29,10:00,upthrust,-1,balance,4.62,6.94,26.39
+2021-12-30,10:00,upthrust,-1,balance,4.61,6.91,-19.788571428572467
+2021-12-31,13:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2022-01-03,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-01-04,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-01-05,11:00,upthrust,-1,balance,6.8,10.21,39.46142857142857
+2022-01-06,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2022-01-07,10:00,spring,1,balance,10.57,15.86,-43.645714285713765
+2022-01-10,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-01-11,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2022-01-12,11:00,upthrust,-1,balance,10.43,15.64,61.21142857142857
+2022-01-13,10:30,upthrust,-1,balance,6.64,9.96,38.49714285714286
+2022-01-18,10:30,spring,1,balance,12.61,18.91,-51.78857142857247
+2022-01-19,11:30,spring,1,balance,12.79,19.18,75.35428571428572
+2022-01-21,12:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-01-26,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-01-28,10:30,spring,1,balance,24.84,37.26,147.67571428571426
+2022-02-01,10:00,upthrust,-1,balance,11.71,17.57,68.92571428571428
+2022-02-02,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2022-02-03,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-02-07,10:30,upthrust,-1,balance,11.55,17.33,67.96142857142857
+2022-02-09,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-02-10,10:00,spring,1,balance,12.75,19.12,75.14
+2022-02-11,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2022-02-14,10:30,spring,1,balance,19.79,29.68,-80.5028571428587
+2022-02-18,10:00,spring,1,balance,12.0,18.0,-49.36
+2022-02-22,10:00,upthrust,-1,balance,21.27,31.9,126.24714285714286
+2022-02-28,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2022-03-01,10:30,spring,1,balance,19.12,28.69,-77.86
+2022-03-03,10:30,upthrust,-1,balance,14.73,22.1,87.03285714285714
+2022-03-04,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-03-07,12:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-03-08,10:00,spring,1,balance,21.68,32.52,-88.07428571428623
+2022-03-09,10:30,upthrust,-1,balance,18.11,27.16,-73.78857142857247
+2022-03-10,10:00,spring,1,balance,17.61,26.41,-71.78857142857247
+2022-03-14,10:30,upthrust,-1,balance,18.25,27.38,108.14
+2022-03-16,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-03-17,11:00,upthrust,-1,balance,13.64,20.46,-55.93142857142753
+2022-03-24,10:00,spring,1,balance,8.66,12.99,50.60428571428572
+2022-03-25,10:00,spring,1,balance,8.73,13.1,51.03285714285715
+2022-03-28,13:00,spring,1,balance,11.86,17.79,69.78285714285714
+2022-03-30,12:00,spring,1,balance,8.54,12.8,-35.5028571428587
+2022-03-31,11:00,spring,1,balance,8.07,12.11,-33.645714285713765
+2022-04-06,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-04-08,11:30,upthrust,-1,balance,11.27,16.9,-46.43142857142753
+2022-04-11,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-04-12,11:00,upthrust,-1,balance,14.36,21.54,-58.78857142857247
+2022-04-21,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-04-25,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-04-26,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-05-02,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-05-03,10:30,upthrust,-1,balance,13.2,19.79,-54.145714285713765
+2022-05-04,12:30,spring,1,balance,10.95,16.42,64.31857142857143
+2022-05-05,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-05-06,11:30,upthrust,-1,balance,27.68,41.52,164.71142857142854
+2022-05-09,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-05-10,10:30,upthrust,-1,balance,15.68,23.52,92.71142857142857
+2022-05-11,10:00,spring,1,balance,21.7,32.54,-88.14571428571377
+2022-05-12,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-05-13,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-05-16,10:00,spring,1,balance,13.07,19.61,77.06857142857143
+2022-05-19,10:00,upthrust,-1,balance,19.0,28.5,-77.36
+2022-05-20,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-05-23,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-05-24,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-05-25,10:00,upthrust,-1,balance,13.0,19.5,-53.36
+2022-05-26,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-05-31,11:00,spring,1,balance,18.14,27.21,107.49714285714286
+2022-06-06,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-06-07,10:00,spring,1,balance,11.23,16.85,66.03285714285714
+2022-06-08,10:30,upthrust,-1,balance,10.2,15.29,-42.145714285713765
+2022-06-13,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-06-15,11:30,upthrust,-1,balance,14.12,21.19,-57.86
+2022-06-16,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-06-17,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-06-20,10:00,upthrust,-1,balance,8.23,12.35,-34.28857142857065
+2022-06-21,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-06-22,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2022-06-23,12:00,upthrust,-1,balance,15.32,22.98,90.56857142857143
+2022-06-24,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-06-27,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2022-06-29,10:00,spring,1,balance,12.46,18.7,-51.217142857143116
+2022-06-30,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2022-07-01,11:00,spring,1,balance,17.61,26.41,104.28285714285714
+2022-07-04,10:00,upthrust,-1,balance,7.18,10.77,-8.36
+2022-07-07,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-07-14,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-07-18,13:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-07-22,10:00,upthrust,-1,balance,8.32,12.48,-34.645714285713765
+2022-07-25,10:00,spring,1,balance,8.8,13.21,-36.57428571428623
+2022-07-27,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-07-29,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-08-02,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2022-08-05,10:30,upthrust,-1,balance,12.07,18.11,71.06857142857143
+2022-08-08,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-08-09,10:30,spring,1,balance,7.84,11.76,-32.7171428571413
+2022-08-10,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,17.64
+2022-08-12,11:00,upthrust,-1,balance,7.82,11.73,-32.645714285713765
+2022-08-15,11:00,upthrust,-1,balance,8.96,13.45,-37.2171428571413
+2022-08-17,11:30,spring,1,balance,9.05,13.58,-37.57428571428623
+2022-08-18,10:00,spring,1,balance,7.55,11.33,43.96142857142857
+2022-08-19,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-08-22,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-08-23,10:30,upthrust,-1,balance,10.36,15.54,60.78285714285715
+2022-08-25,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-08-26,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-08-29,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2022-09-01,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-09-02,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-09-05,11:30,upthrust,-1,balance,7.04,10.55,-29.502857142856882
+2022-09-08,10:00,spring,1,balance,11.39,17.09,-46.93142857142935
+2022-09-09,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-09-12,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2022-09-14,13:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2022-09-16,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-09-20,12:00,spring,1,balance,11.64,17.46,-47.93142857142935
+2022-09-22,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-09-23,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-09-26,13:00,spring,1,balance,18.27,27.4,-74.43142857142935
+2022-09-27,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2022-09-30,10:00,spring,1,balance,17.55,26.33,103.96142857142856
+2022-10-04,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2022-10-05,10:00,spring,1,balance,11.14,16.71,-45.93142857142935
+2022-10-06,10:00,upthrust,-1,balance,12.77,19.15,75.24714285714286
+2022-10-10,10:30,spring,1,balance,12.02,18.03,-49.43142857142935
+2022-10-11,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-10-13,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2022-10-18,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2022-10-19,10:00,spring,1,balance,15.62,23.44,92.39
+2022-10-24,10:30,spring,1,balance,20.21,30.32,119.92571428571429
+2022-11-01,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-11-03,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2022-11-04,11:30,upthrust,-1,balance,21.48,32.22,127.53285714285714
+2022-11-08,10:00,spring,1,balance,8.75,13.12,51.14
+2022-11-11,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2022-11-14,10:00,spring,1,balance,8.88,13.31,51.89
+2022-11-15,10:00,upthrust,-1,balance,11.14,16.71,65.49714285714286
+2022-11-18,10:30,spring,1,balance,10.82,16.23,-44.645714285713765
+2022-11-24,10:00,upthrust,-1,balance,4.18,6.27,0.6399999999999999
+2022-11-25,10:30,spring,1,balance,5.71,8.57,-24.217142857143116
+2022-11-28,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-11-29,10:30,spring,1,balance,8.52,12.78,-35.43142857142935
+2022-12-01,11:00,spring,1,balance,12.96,19.45,-53.217142857143116
+2022-12-08,12:30,upthrust,-1,balance,10.68,16.02,-44.07428571428623
+2022-12-09,10:00,spring,1,balance,11.55,17.33,67.96142857142857
+2022-12-12,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2022-12-13,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2022-12-15,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-12-16,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2022-12-19,10:30,spring,1,balance,8.32,12.48,-34.645714285713765
+2022-12-21,10:00,upthrust,-1,balance,8.45,12.67,-35.145714285713765
+2022-12-30,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2023-01-04,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-01-10,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2023-01-11,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-01-12,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2023-01-13,11:00,upthrust,-1,balance,10.27,15.4,-42.43142857142935
+2023-01-17,12:30,upthrust,-1,balance,10.32,15.48,-42.645714285713765
+2023-01-25,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2023-01-26,11:30,spring,1,balance,13.23,19.85,78.03285714285714
+2023-01-30,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2023-02-01,10:30,upthrust,-1,balance,7.11,10.66,41.28285714285714
+2023-02-02,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-02-03,10:00,spring,1,balance,10.88,16.31,-44.86
+2023-02-06,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2023-02-07,11:30,spring,1,balance,7.5,11.25,43.64
+2023-02-09,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2023-02-10,10:00,upthrust,-1,balance,9.5,14.25,55.64
+2023-02-14,10:30,upthrust,-1,balance,14.2,21.29,83.81857142857143
+2023-02-16,10:00,spring,1,balance,8.88,13.31,51.89
+2023-02-17,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2023-02-20,11:30,spring,1,balance,3.41,5.12,-15.002857142856882
+2023-02-22,12:00,spring,1,balance,9.62,14.44,56.39
+2023-02-24,11:30,spring,1,balance,10.12,15.19,-41.86
+2023-02-28,11:30,spring,1,balance,8.89,13.34,51.997142857142855
+2023-03-02,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2023-03-03,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-03-08,10:30,upthrust,-1,balance,8.0,12.0,-33.36
+2023-03-09,12:00,upthrust,-1,balance,8.88,13.31,51.89
+2023-03-10,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2023-03-13,10:00,spring,1,balance,26.8,40.21,159.46142857142854
+2023-03-16,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2023-03-17,10:00,spring,1,balance,11.5,17.25,-47.36
+2023-03-20,12:30,upthrust,-1,balance,15.91,23.87,-65.00285714285688
+2023-03-21,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-03-22,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-03-23,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2023-03-24,11:00,upthrust,-1,balance,17.38,26.06,-70.86
+2023-03-27,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2023-03-29,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-03-31,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-04-03,11:00,upthrust,-1,balance,7.93,11.89,-33.07428571428623
+2023-04-04,10:30,spring,1,balance,6.57,9.86,-27.645714285713765
+2023-04-10,11:30,spring,1,balance,6.34,9.51,-26.717142857141297
+2023-04-11,10:30,spring,1,balance,5.21,7.82,-22.217142857141297
+2023-04-12,11:30,spring,1,balance,11.52,17.28,67.74714285714286
+2023-04-18,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-41.36
+2023-04-19,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2023-04-20,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2023-04-24,11:00,upthrust,-1,balance,5.93,8.89,34.21142857142857
+2023-04-25,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2023-04-26,11:30,spring,1,balance,9.96,14.95,-41.217142857143116
+2023-05-01,11:30,upthrust,-1,balance,6.54,9.8,-27.5028571428587
+2023-05-02,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2023-05-04,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2023-05-08,11:00,spring,1,balance,4.75,7.12,-20.36
+2023-05-09,12:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2023-05-10,10:00,upthrust,-1,balance,9.96,14.95,-41.2171428571413
+2023-05-12,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2023-05-15,13:00,spring,1,balance,6.77,10.15,-28.43142857142753
+2023-05-17,10:00,spring,1,balance,6.2,9.29,35.81857142857143
+2023-05-19,11:00,upthrust,-1,balance,6.07,9.11,35.06857142857143
+2023-05-22,11:00,upthrust,-1,balance,7.04,10.55,-29.5028571428587
+2023-05-23,10:00,spring,1,balance,5.73,8.6,-24.288571428572467
+2023-05-24,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2023-05-25,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2023-05-30,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2023-06-01,10:30,spring,1,balance,7.0,10.5,40.64
+2023-06-02,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-06-06,13:00,upthrust,-1,balance,7.14,10.71,-29.93142857142753
+2023-06-07,10:30,spring,1,balance,5.18,7.77,-22.074285714286233
+2023-06-08,10:00,spring,1,balance,5.68,8.52,32.71142857142857
+2023-06-09,12:30,upthrust,-1,balance,8.54,12.8,-35.5028571428587
+2023-06-12,12:30,upthrust,-1,balance,5.7,8.54,-24.145714285713765
+2023-06-13,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-06-14,10:30,upthrust,-1,balance,5.11,7.66,-21.788571428572467
+2023-06-16,11:30,spring,1,balance,9.32,13.98,54.56857142857143
+2023-06-23,10:00,spring,1,balance,6.57,9.86,38.06857142857143
+2023-06-26,11:00,upthrust,-1,balance,7.41,11.12,43.104285714285716
+2023-06-29,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2023-07-10,11:00,upthrust,-1,balance,6.18,9.27,35.71142857142857
+2023-07-11,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-07-12,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-07-14,12:30,upthrust,-1,balance,6.02,9.03,34.74714285714286
+2023-07-25,11:00,upthrust,-1,balance,4.77,7.15,-20.43142857142753
+2023-07-27,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2023-07-31,10:00,spring,1,balance,5.2,7.79,29.818571428571428
+2023-08-01,10:30,spring,1,balance,6.23,9.35,36.03285714285714
+2023-08-02,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2023-08-03,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2023-08-04,10:30,spring,1,balance,9.52,14.28,55.747142857142855
+2023-08-07,10:00,upthrust,-1,balance,6.93,10.39,-29.074285714286233
+2023-08-10,11:30,upthrust,-1,balance,12.32,18.48,72.56857142857143
+2023-08-11,10:00,spring,1,balance,7.89,11.84,45.99714285714286
+2023-08-14,10:00,spring,1,balance,8.25,12.38,48.14
+2023-08-15,11:30,spring,1,balance,10.8,16.21,-44.57428571428623
+2023-08-16,10:30,upthrust,-1,balance,7.73,11.6,-32.28857142857247
+2023-08-17,10:00,spring,1,balance,6.04,9.05,-25.5028571428587
+2023-08-18,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2023-08-21,10:30,upthrust,-1,balance,7.79,11.68,45.354285714285716
+2023-08-22,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2023-08-24,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2023-08-25,10:30,upthrust,-1,balance,8.52,12.78,49.747142857142855
+2023-08-28,12:30,upthrust,-1,balance,7.77,11.65,-32.43142857142753
+2023-08-30,10:30,spring,1,balance,8.0,12.0,46.64
+2023-08-31,11:30,upthrust,-1,balance,6.88,10.31,39.89
+2023-09-01,10:00,spring,1,balance,7.73,11.6,-32.28857142857247
+2023-09-05,11:00,spring,1,balance,7.96,11.95,-31.36
+2023-09-06,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2023-09-11,11:30,spring,1,balance,7.12,10.69,41.39
+2023-09-14,10:30,upthrust,-1,balance,7.46,11.2,-31.217142857141297
+2023-09-18,10:00,spring,1,balance,5.73,8.6,33.03285714285714
+2023-09-21,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2023-09-22,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2023-09-25,10:00,spring,1,balance,9.36,14.04,-38.78857142857247
+2023-09-29,10:00,upthrust,-1,balance,7.04,10.55,40.854285714285716
+2023-10-02,11:30,spring,1,balance,10.21,15.32,-42.2171428571413
+2023-10-03,10:00,spring,1,balance,8.82,13.23,-36.645714285713765
+2023-10-04,10:00,upthrust,-1,balance,9.41,14.12,55.10428571428572
+2023-10-05,10:00,spring,1,balance,9.55,14.33,-39.57428571428623
+2023-10-06,11:00,upthrust,-1,balance,13.52,20.28,-55.43142857142753
+2023-10-11,10:30,spring,1,balance,7.11,10.66,-29.788571428572467
+2023-10-12,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2023-10-13,10:30,upthrust,-1,balance,9.11,13.66,53.28285714285715
+2023-10-17,10:30,spring,1,balance,9.2,13.79,53.81857142857143
+2023-10-18,10:00,spring,1,balance,6.79,10.18,-28.5028571428587
+2023-10-19,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2023-10-23,10:00,spring,1,balance,10.79,16.18,63.35428571428572
+2023-10-24,11:30,upthrust,-1,balance,8.48,12.72,49.53285714285715
+2023-10-26,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2023-10-30,11:00,spring,1,balance,8.27,12.4,48.247142857142855
+2023-10-31,10:30,spring,1,balance,9.36,14.04,-38.78857142857247
+2023-11-02,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-11-08,10:30,upthrust,-1,balance,4.54,6.8,25.854285714285716
+2023-11-09,10:00,spring,1,balance,6.2,9.29,-26.145714285713765
+2023-11-10,10:30,upthrust,-1,balance,7.86,11.79,-32.78857142857247
+2023-11-13,11:00,upthrust,-1,balance,5.77,8.65,-24.43142857142753
+2023-11-15,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-11-16,10:30,upthrust,-1,balance,7.02,10.53,40.74714285714286
+2023-11-22,10:00,upthrust,-1,balance,5.84,8.76,33.675714285714285
+2023-11-23,10:00,spring,1,balance,2.91,4.37,2.6399999999999997
+2023-11-24,10:00,spring,1,balance,3.5,5.25,-15.36
+2023-11-27,10:00,spring,1,balance,4.77,7.15,27.24714285714286
+2023-11-29,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-11-30,10:00,spring,1,balance,5.36,8.04,-22.788571428572467
+2023-12-01,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-12-04,13:00,spring,1,balance,8.18,12.27,-34.07428571428623
+2023-12-05,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-4.36
+2023-12-06,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2023-12-13,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2023-12-14,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2023-12-21,10:00,upthrust,-1,balance,6.02,9.03,-25.43142857142753
+2023-12-27,10:30,upthrust,-1,balance,3.89,5.84,21.997142857142858
+2023-12-29,10:00,spring,1,balance,3.62,5.44,-15.86
+2024-01-02,10:00,spring,1,balance,7.82,11.73,-32.645714285713765
+2024-01-04,10:00,spring,1,balance,6.36,9.54,36.78285714285714
+2024-01-09,11:30,spring,1,balance,6.68,10.02,38.71142857142857
+2024-01-11,10:00,spring,1,balance,9.38,14.06,-38.86
+2024-01-12,10:30,upthrust,-1,balance,10.41,15.62,-11.36
+2024-01-16,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2024-01-17,12:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-01-19,12:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-01-22,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-01-23,10:30,upthrust,-1,balance,4.36,6.54,24.78285714285714
+2024-01-24,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-01-25,12:30,upthrust,-1,balance,9.09,13.63,-37.7171428571413
+2024-01-26,12:30,upthrust,-1,balance,7.91,11.87,46.104285714285716
+2024-01-29,10:30,upthrust,-1,balance,4.52,6.78,-19.43142857142753
+2024-01-30,10:30,spring,1,balance,4.46,6.7,25.425714285714285
+2024-01-31,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-02-01,10:00,upthrust,-1,balance,5.84,8.76,-24.717142857141297
+2024-02-02,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-02-06,11:00,spring,1,balance,6.07,9.11,-25.645714285713765
+2024-02-09,13:00,ruptura,1,desequilibrio arriba,12.0,15.0,25.64
+2024-02-13,12:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-02-14,10:00,upthrust,-1,balance,6.88,10.31,-28.86
+2024-02-15,12:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-02-16,11:00,spring,1,balance,8.5,12.75,49.64
+2024-02-21,10:00,spring,1,balance,5.73,8.6,33.03285714285714
+2024-02-22,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-02-23,12:30,upthrust,-1,balance,7.54,11.3,-31.5028571428587
+2024-02-26,10:30,upthrust,-1,balance,4.91,7.37,28.104285714285716
+2024-02-27,10:00,spring,1,balance,5.32,7.98,-22.645714285713765
+2024-02-28,12:30,upthrust,-1,balance,6.59,9.88,-27.717142857141297
+2024-03-01,10:00,upthrust,-1,balance,6.75,10.12,-28.36
+2024-03-04,10:00,spring,1,balance,3.57,5.36,-15.645714285713765
+2024-03-05,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-03-06,10:30,upthrust,-1,balance,6.77,10.15,-28.43142857142753
+2024-03-08,11:30,spring,1,balance,12.16,18.24,-50.0028571428587
+2024-03-11,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2024-03-12,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-03-18,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-03-19,12:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2024-03-21,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-03-27,10:00,upthrust,-1,balance,4.71,7.07,26.925714285714285
+2024-04-04,11:00,upthrust,-1,balance,5.68,8.52,-24.074285714286233
+2024-04-05,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2024-04-08,10:00,upthrust,-1,balance,9.39,14.09,-38.93142857142753
+2024-04-11,10:00,upthrust,-1,balance,11.34,17.01,66.67571428571428
+2024-04-12,10:00,spring,1,balance,9.77,14.65,-40.43142857142753
+2024-04-15,11:30,spring,1,balance,11.07,16.61,-45.645714285713765
+2024-04-17,10:00,upthrust,-1,balance,8.73,13.1,51.03285714285715
+2024-04-19,10:00,upthrust,-1,balance,11.34,17.01,66.67571428571428
+2024-04-22,10:00,spring,1,balance,7.93,11.89,-33.07428571428623
+2024-04-24,10:00,spring,1,balance,7.12,10.69,-29.86
+2024-04-29,10:00,spring,1,balance,5.46,8.2,31.425714285714285
+2024-04-30,10:00,spring,1,balance,6.7,10.04,-28.145714285713765
+2024-05-03,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-05-08,10:00,spring,1,balance,5.8,8.71,33.46142857142857
+2024-05-10,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-05-14,10:00,upthrust,-1,balance,5.66,8.49,-24.0028571428587
+2024-05-15,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-05-16,10:00,spring,1,balance,3.89,5.84,-16.93142857142753
+2024-05-17,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2024-05-22,11:30,upthrust,-1,balance,3.75,5.62,21.14
+2024-05-23,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2024-05-28,12:00,spring,1,balance,6.55,9.83,-27.574285714286233
+2024-05-30,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2024-05-31,10:00,upthrust,-1,balance,8.91,13.37,52.10428571428572
+2024-06-03,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2024-06-07,10:00,spring,1,balance,9.36,14.04,54.78285714285715
+2024-06-10,10:00,spring,1,balance,5.7,8.54,32.81857142857143
+2024-06-11,10:30,spring,1,balance,6.91,10.37,40.104285714285716
+2024-06-12,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-06-14,12:30,upthrust,-1,balance,10.54,15.8,-43.5028571428587
+2024-06-17,10:30,spring,1,balance,5.55,8.33,31.96142857142857
+2024-06-18,11:00,upthrust,-1,balance,6.29,9.43,-26.5028571428587
+2024-06-19,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-1.36
+2024-06-21,12:30,upthrust,-1,balance,9.39,14.09,54.997142857142855
+2024-06-24,13:00,upthrust,-1,balance,9.25,13.88,54.14
+2024-06-26,12:00,upthrust,-1,balance,8.07,12.11,47.06857142857143
+2024-06-27,11:30,upthrust,-1,balance,7.07,10.61,-29.645714285713765
+2024-06-28,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-07-01,12:30,spring,1,balance,10.38,15.56,-42.86
+2024-07-02,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2024-07-03,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-07-04,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-1.36
+2024-07-08,12:00,upthrust,-1,balance,4.34,6.51,24.675714285714285
+2024-07-09,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,6.64
+2024-07-10,10:30,upthrust,-1,balance,3.14,4.71,17.497142857142858
+2024-07-16,10:30,upthrust,-1,balance,6.54,9.8,-27.5028571428587
+2024-07-17,10:00,spring,1,balance,9.57,14.36,-39.645714285713765
+2024-07-18,10:30,upthrust,-1,balance,7.61,11.41,44.28285714285714
+2024-07-19,10:00,upthrust,-1,balance,12.91,19.37,76.10428571428572
+2024-07-22,10:00,upthrust,-1,balance,7.27,10.9,42.24714285714286
+2024-07-23,11:00,upthrust,-1,balance,9.0,13.5,-37.36
+2024-07-24,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-07-25,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-07-26,11:00,upthrust,-1,balance,10.5,15.75,-43.36
+2024-07-29,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2024-07-31,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-08-01,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-08-02,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-08-05,12:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2024-08-06,11:30,upthrust,-1,balance,23.93,35.89,-97.07428571428623
+2024-08-07,10:30,upthrust,-1,balance,14.75,22.12,-60.36
+2024-08-09,10:30,spring,1,balance,14.07,21.11,83.06857142857143
+2024-08-12,10:30,spring,1,balance,11.5,17.25,-47.36
+2024-08-13,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-08-14,10:30,spring,1,balance,7.61,11.41,-31.788571428572467
+2024-08-15,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-08-16,10:00,spring,1,balance,7.8,11.71,45.46142857142857
+2024-08-21,11:00,spring,1,balance,8.32,12.48,-34.645714285713765
+2024-08-22,10:30,spring,1,balance,6.91,10.37,-29.0028571428587
+2024-08-23,12:30,upthrust,-1,balance,14.96,22.45,-61.2171428571413
+2024-08-30,10:30,upthrust,-1,balance,7.98,11.97,-33.28857142857247
+2024-09-02,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-4.36
+2024-09-04,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2024-09-06,10:00,upthrust,-1,balance,15.54,23.3,91.85428571428572
+2024-09-09,10:30,upthrust,-1,balance,8.91,13.37,52.10428571428572
+2024-09-10,10:30,upthrust,-1,balance,10.27,15.4,60.247142857142855
+2024-09-11,12:30,spring,1,balance,18.0,27.0,106.64
+2024-09-17,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-09-18,13:00,spring,1,balance,8.21,12.32,-34.2171428571413
+2024-09-19,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2024-09-20,13:00,spring,1,balance,10.16,15.24,-42.0028571428587
+2024-09-23,11:30,upthrust,-1,balance,8.59,12.88,50.17571428571428
+2024-09-24,11:30,spring,1,balance,9.05,13.58,37.64
+2024-09-25,12:30,spring,1,balance,6.11,9.16,-25.788571428572467
+2024-09-26,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2024-09-27,12:00,upthrust,-1,balance,7.18,10.77,41.71142857142857
+2024-09-30,11:00,upthrust,-1,balance,6.61,9.91,-27.788571428572467
+2024-10-01,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2024-10-02,10:00,spring,1,balance,10.68,16.02,62.71142857142857
+2024-10-03,11:30,spring,1,balance,11.41,17.12,67.10428571428572
+2024-10-04,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2024-10-10,10:30,spring,1,balance,7.82,11.73,-32.645714285713765
+2024-10-18,10:00,spring,1,balance,5.41,8.12,31.104285714285716
+2024-10-21,10:00,upthrust,-1,balance,6.14,9.21,-25.93142857142753
+2024-10-22,11:30,upthrust,-1,balance,9.16,13.74,-38.0028571428587
+2024-10-29,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2024-10-30,10:00,spring,1,balance,8.02,12.03,46.747142857142855
+2024-10-31,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-11-04,10:00,spring,1,balance,9.23,13.85,-38.28857142857247
+2024-11-11,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2024-11-12,10:30,spring,1,balance,7.21,10.82,-30.217142857141297
+2024-11-13,10:00,upthrust,-1,balance,8.02,12.03,46.747142857142855
+2024-11-15,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2024-11-18,10:00,spring,1,balance,7.95,11.92,46.31857142857143
+2024-11-19,10:00,spring,1,balance,16.66,24.99,98.60428571428571
+2024-11-21,10:00,upthrust,-1,balance,15.11,22.66,89.28285714285714
+2024-11-22,10:30,upthrust,-1,balance,12.82,19.23,-52.645714285713765
+2024-11-25,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2024-11-26,10:00,upthrust,-1,balance,7.2,10.79,-30.145714285713765
+2024-11-29,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-12-03,13:00,spring,1,balance,6.89,10.34,9.64
+2024-12-04,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-12-06,13:00,upthrust,-1,balance,8.21,12.32,-34.2171428571413
+2024-12-09,10:00,spring,1,balance,4.55,6.83,-19.574285714286233
+2024-12-10,11:00,upthrust,-1,balance,4.68,7.02,26.711428571428574
+2024-12-12,12:00,ruptura,-1,desequilibrio abajo,12.0,15.0,45.64
+2024-12-17,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2024-12-18,10:00,spring,1,balance,5.7,8.54,32.81857142857143
+2024-12-19,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2024-12-20,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2024-12-23,12:00,spring,1,balance,15.38,23.06,90.89
+2024-12-26,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2024-12-30,12:00,spring,1,balance,16.21,24.32,95.92571428571429
+2024-12-31,10:30,spring,1,balance,10.3,15.46,-42.57428571428623
+2025-01-02,11:30,spring,1,balance,18.32,27.48,-74.64571428571377
+2025-01-06,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-01-08,11:00,spring,1,balance,16.64,24.96,-67.93142857142753
+2025-01-10,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2025-01-13,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-01-14,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-01-15,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-01-16,11:00,spring,1,balance,11.27,16.9,-46.43142857142753
+2025-01-17,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-32.36
+2025-01-21,10:00,upthrust,-1,balance,9.05,13.58,52.96142857142857
+2025-01-22,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-0.3600000000000001
+2025-01-23,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-01-24,10:30,upthrust,-1,balance,6.04,9.05,-25.5028571428587
+2025-01-27,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-01-28,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2025-01-31,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-02-05,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-02-06,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2025-02-10,10:00,upthrust,-1,balance,5.91,8.87,-25.0028571428587
+2025-02-11,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-02-14,12:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2025-02-17,10:30,spring,1,balance,3.18,4.77,17.71142857142857
+2025-02-19,11:30,spring,1,balance,7.07,10.61,41.06857142857143
+2025-02-28,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-03-04,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2025-03-05,12:30,spring,1,balance,25.55,38.33,151.96142857142854
+2025-03-06,11:00,upthrust,-1,balance,19.75,29.62,117.14
+2025-03-07,10:00,spring,1,balance,17.52,26.28,-71.43142857142753
+2025-03-12,10:00,spring,1,balance,18.04,27.05,-73.5028571428587
+2025-03-13,10:30,spring,1,balance,19.54,29.3,-79.5028571428587
+2025-03-20,10:00,spring,1,balance,15.95,23.92,94.31857142857143
+2025-03-21,10:00,spring,1,balance,13.38,20.06,-54.86
+2025-03-24,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-03-25,10:00,upthrust,-1,balance,7.61,11.41,-31.788571428572467
+2025-03-28,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2025-03-31,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-04-01,10:00,spring,1,balance,14.02,21.03,-57.43142857142753
+2025-04-02,10:00,spring,1,balance,14.39,21.59,84.99714285714286
+2025-04-03,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2025-04-04,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2025-04-07,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-04-08,11:30,upthrust,-1,balance,36.16,54.24,-146.00285714285872
+2025-04-09,11:00,upthrust,-1,balance,61.23,91.85,-246.28857142857248
+2025-04-14,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-04-16,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2025-04-21,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2025-04-23,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-04-25,11:00,spring,1,balance,21.82,32.73,129.56857142857143
+2025-04-28,10:00,upthrust,-1,balance,11.79,17.68,-48.5028571428587
+2025-04-29,10:00,spring,1,balance,14.77,22.15,87.24714285714286
+2025-04-30,11:30,spring,1,balance,22.66,33.99,134.6042857142857
+2025-05-02,10:00,upthrust,-1,balance,14.88,22.31,-60.86
+2025-05-05,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-05-06,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2025-05-07,10:00,spring,1,balance,10.43,15.64,-43.07428571428623
+2025-05-08,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-05-12,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2025-05-14,10:00,upthrust,-1,balance,10.23,15.35,60.03285714285715
+2025-05-15,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-05-16,10:00,spring,1,balance,7.75,11.62,-32.36
+2025-05-19,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-05-20,11:00,spring,1,balance,8.5,12.75,-35.36
+2025-05-21,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-05-22,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2025-05-27,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-06-04,12:00,upthrust,-1,balance,9.88,14.81,-40.86
+2025-06-05,10:30,spring,1,balance,13.29,19.93,-54.5028571428587
+2025-06-06,11:30,upthrust,-1,balance,12.54,18.8,-51.5028571428587
+2025-06-09,10:00,spring,1,balance,6.48,9.72,37.53285714285714
+2025-06-10,10:00,upthrust,-1,balance,7.61,11.41,-31.788571428572467
+2025-06-11,12:00,upthrust,-1,balance,13.23,19.85,78.03285714285714
+2025-06-12,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-06-13,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-06-17,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-06-19,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-1.36
+2025-06-20,10:30,upthrust,-1,balance,12.73,19.1,75.03285714285714
+2025-06-23,12:00,upthrust,-1,balance,12.91,19.37,76.10428571428572
+2025-06-24,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-06-25,10:00,upthrust,-1,balance,5.45,8.17,31.31857142857143
+2025-06-26,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-06-30,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2025-07-01,10:30,upthrust,-1,balance,7.48,11.22,43.53285714285714
+2025-07-02,10:00,spring,1,balance,7.41,11.12,43.104285714285716
+2025-07-07,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-07-08,12:00,spring,1,balance,8.88,13.31,-36.86
+2025-07-11,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-07-16,11:30,spring,1,balance,10.96,16.45,-45.2171428571413
+2025-07-21,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-07-22,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2025-07-23,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2025-07-29,10:00,spring,1,balance,4.95,7.42,-21.145714285713765
+2025-07-30,10:00,spring,1,balance,5.61,8.41,32.28285714285714
+2025-08-01,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2025-08-04,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-08-05,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-08-06,10:00,spring,1,balance,8.23,12.35,48.03285714285715
+2025-08-07,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-08-11,10:00,spring,1,balance,5.84,8.76,-24.717142857141297
+2025-08-12,10:00,upthrust,-1,balance,10.2,15.29,-42.145714285713765
+2025-08-13,10:30,upthrust,-1,balance,6.54,9.8,37.854285714285716
+2025-08-14,10:00,spring,1,balance,8.07,12.11,47.06857142857143
+2025-08-18,13:00,spring,1,balance,7.3,10.96,42.46142857142857
+2025-08-19,10:30,upthrust,-1,balance,6.2,9.29,35.81857142857143
+2025-08-25,10:00,spring,1,balance,5.0,7.5,-21.36
+2025-08-26,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-08-27,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,38.64
+2025-08-28,11:00,spring,1,balance,8.14,12.21,47.497142857142855
+2025-09-02,11:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2025-09-03,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-09-04,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-09-05,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-09-08,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-09-09,13:00,spring,1,balance,7.7,11.54,44.81857142857143
+2025-09-12,11:30,upthrust,-1,balance,5.0,7.5,-21.36
+2025-09-16,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,10.64
+2025-09-18,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-09-19,10:00,upthrust,-1,balance,6.48,9.72,37.53285714285714
+2025-09-25,10:30,spring,1,balance,12.32,18.48,-50.645714285713765
+2025-09-26,10:30,upthrust,-1,balance,12.98,19.47,-53.28857142857247
+2025-09-29,11:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-09-30,10:30,upthrust,-1,balance,7.59,11.38,44.175714285714285
+2025-10-01,10:00,upthrust,-1,balance,9.18,13.77,-38.07428571428623
+2025-10-02,10:00,spring,1,balance,5.79,8.68,-24.5028571428587
+2025-10-03,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-10-06,13:00,upthrust,-1,balance,7.89,11.84,-32.93142857142753
+2025-10-07,10:30,upthrust,-1,balance,5.73,8.6,33.03285714285714
+2025-10-14,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2025-10-15,11:30,upthrust,-1,balance,11.18,16.77,65.71142857142857
+2025-10-16,10:30,spring,1,balance,10.8,16.21,63.46142857142857
+2025-10-17,10:00,upthrust,-1,balance,22.7,34.04,-92.14571428571377
+2025-10-22,10:00,spring,1,balance,7.82,11.73,-32.645714285713765
+2025-10-27,11:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-10-28,10:00,upthrust,-1,balance,6.27,9.4,-26.43142857142753
+2025-10-29,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-10-30,10:00,spring,1,balance,15.16,22.74,-62.0028571428587
+2025-10-31,11:00,spring,1,balance,10.46,15.7,-43.2171428571413
+2025-11-03,13:00,spring,1,balance,14.41,21.62,-32.36
+2025-11-04,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-11-10,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2025-11-12,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-11-14,11:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2025-11-18,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2025-11-19,11:30,upthrust,-1,balance,16.86,25.29,99.78285714285714
+2025-11-21,10:30,spring,1,balance,26.48,39.72,157.53285714285713
+2025-11-26,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-11-27,10:00,spring,1,balance,4.46,6.7,0.6399999999999999
+2025-12-01,10:30,upthrust,-1,balance,10.73,16.1,-44.28857142857247
+2025-12-02,10:00,upthrust,-1,balance,7.71,11.57,-32.2171428571413
+2025-12-03,10:00,spring,1,balance,9.84,14.76,57.67571428571428
+2025-12-05,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2025-12-10,10:30,upthrust,-1,balance,9.62,14.44,56.39
+2025-12-15,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2025-12-26,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-13.36
+2025-12-31,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-01-07,10:30,spring,1,balance,5.79,8.68,-24.5028571428587
+2026-01-08,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-01-12,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2026-01-15,12:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2026-01-20,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-01-21,12:00,upthrust,-1,balance,19.52,29.28,-79.43142857142753
+2026-01-22,12:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2026-01-27,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-15.36
+2026-01-28,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2026-01-30,10:00,upthrust,-1,balance,15.98,23.97,-65.28857142857247
+2026-02-09,10:30,upthrust,-1,balance,13.39,20.09,-54.93142857142753
+2026-02-11,10:00,upthrust,-1,balance,12.36,18.54,72.78285714285714
+2026-02-16,10:00,spring,1,balance,8.14,12.21,-33.93142857142753
+2026-02-17,11:00,spring,1,balance,18.75,28.12,111.14
+2026-02-20,10:00,spring,1,balance,13.82,20.73,81.56857142857143
+2026-02-24,10:00,spring,1,balance,13.82,20.73,81.56857142857143
+2026-02-27,10:30,spring,1,balance,15.29,22.93,53.64
+2026-03-02,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2026-03-03,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-03-09,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-03-10,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2026-03-11,10:00,upthrust,-1,balance,17.89,26.84,-72.93142857142753
+2026-03-12,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-03-18,10:00,spring,1,balance,13.59,20.38,-55.7171428571413
+2026-03-19,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-03-23,12:00,upthrust,-1,balance,52.46,78.7,12.64
+2026-03-24,10:00,spring,1,balance,21.3,31.96,126.46142857142856
+2026-03-25,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2026-03-26,12:30,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2026-03-27,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-03-31,11:00,upthrust,-1,balance,21.11,31.66,-85.78857142857247
+2026-04-01,10:00,upthrust,-1,balance,19.25,28.88,-78.36
+2026-04-02,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2026-04-06,11:00,upthrust,-1,balance,14.38,21.56,-58.86
+2026-04-07,12:30,spring,1,balance,24.2,36.29,-98.14571428571377
+2026-04-08,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2026-04-10,12:00,spring,1,balance,12.91,19.37,-5.36
+2026-04-14,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-04-16,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2026-04-17,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-04-20,11:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-04-21,11:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2026-04-24,10:00,spring,1,balance,13.3,19.96,78.46142857142857
+2026-04-27,11:00,upthrust,-1,balance,7.59,11.38,44.175714285714285
+2026-04-28,11:00,spring,1,balance,14.0,21.0,54.64
+2026-04-29,10:30,spring,1,balance,10.55,15.83,-43.57428571428623
+2026-04-30,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2026-05-04,10:30,upthrust,-1,balance,14.3,21.46,84.46142857142857
+2026-05-05,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-05-06,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-05-07,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2026-05-12,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-05-13,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,-49.36
+2026-05-19,10:00,spring,1,balance,16.27,24.4,-66.43142857142753
+2026-05-21,10:30,upthrust,-1,balance,18.18,27.27,-74.07428571428623
+2026-05-26,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2026-05-27,10:00,spring,1,balance,9.77,14.65,-40.43142857142753
+2026-06-01,12:30,spring,1,balance,11.18,16.77,65.71142857142857
+2026-06-02,10:30,upthrust,-1,balance,7.14,10.71,-29.93142857142753
+2026-06-04,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2026-06-08,10:00,upthrust,-1,balance,17.36,26.04,-70.78857142857247
+2026-06-09,10:30,spring,1,balance,15.75,23.62,-64.36
+2026-06-10,10:00,upthrust,-1,balance,22.75,34.12,-92.36
+2026-06-11,10:30,upthrust,-1,balance,18.3,27.46,108.46142857142856
+2026-06-15,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-06-18,10:00,spring,1,balance,15.34,23.01,90.67571428571428
+2026-06-22,11:00,spring,1,balance,14.75,22.12,-60.36
+2026-06-23,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-06-24,13:00,upthrust,-1,balance,19.73,29.6,117.03285714285714
+2026-06-29,10:30,spring,1,balance,16.27,24.4,96.24714285714286
+2026-07-02,10:30,upthrust,-1,balance,14.93,22.39,88.21142857142857
+2026-07-03,11:30,upthrust,-1,balance,5.71,8.57,-8.36
+2026-07-06,10:30,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-07-09,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-07-13,11:00,upthrust,-1,balance,11.86,17.79,69.78285714285714
+2026-07-14,10:30,upthrust,-1,balance,17.23,25.85,-70.28857142857247
+2026-07-15,12:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2026-07-16,10:00,spring,1,balance,11.54,17.3,67.85428571428572
+2026-07-17,10:30,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-07-20,11:30,spring,1,balance,14.59,21.88,-59.7171428571413
+2026-07-27,10:00,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2026-07-28,10:30,spring,1,balance,14.12,21.19,83.39
+2026-08-05,10:30,upthrust,-1,balance,9.39,14.09,54.997142857142855
+2026-08-07,11:00,upthrust,-1,balance,12.64,18.96,74.49714285714286
+2026-08-10,10:00,spring,1,balance,6.71,10.07,38.925714285714285
+2026-08-11,10:00,spring,1,balance,8.12,12.19,-33.86
+2026-08-12,10:00,upthrust,-1,balance,10.04,15.05,-41.5028571428587
+2026-08-14,10:00,spring,1,balance,4.43,6.64,-19.074285714286233
+2026-08-18,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,15.64
+2026-08-19,13:00,upthrust,-1,balance,14.39,21.59,28.64
+2026-08-20,10:30,spring,1,balance,12.23,18.35,72.03285714285714
+2026-08-21,10:00,spring,1,balance,8.52,12.78,49.747142857142855
+2026-08-24,11:00,spring,1,balance,10.91,16.37,-45.0028571428587
+2026-08-25,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64
+2026-08-27,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-08-28,10:00,upthrust,-1,balance,6.66,9.99,-28.0028571428587
+2026-08-31,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-09-01,10:00,spring,1,balance,11.3,16.96,66.46142857142857
+2026-09-04,10:00,spring,1,balance,8.11,12.16,-33.78857142857247
+2026-09-08,11:30,spring,1,balance,12.16,18.24,-50.0028571428587
+2026-09-09,10:00,spring,1,balance,10.73,16.1,-44.28857142857247
+2026-09-11,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2026-09-14,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-09-16,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2026-09-18,11:00,spring,1,balance,10.43,15.64,-43.07428571428623
+2026-09-21,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-09-22,13:00,spring,1,balance,9.02,13.53,52.747142857142855
+2026-09-24,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,-49.36
+2026-09-25,10:00,spring,1,balance,10.04,15.05,-41.5028571428587
+2026-09-28,11:00,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-09-30,10:00,ruptura,1,desequilibrio arriba,12.0,15.0,-49.36
+2026-10-01,10:00,ruptura,-1,desequilibrio abajo,12.0,15.0,58.64
+2026-10-02,11:30,upthrust,-1,balance,17.39,26.09,-27.36
+2026-10-08,10:00,upthrust,-1,balance,10.93,16.39,-45.07428571428623
+2026-10-09,11:00,upthrust,-1,balance,9.39,14.09,-38.93142857142753
+2026-10-13,11:00,spring,1,balance,7.77,11.65,-32.43142857142753
+2026-10-19,10:00,spring,1,balance,9.71,14.57,56.92571428571428
+2026-10-22,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-10-23,11:00,spring,1,balance,15.71,23.57,-64.2171428571413
+2026-10-27,10:30,spring,1,balance,13.46,20.2,79.42571428571428
+2026-10-28,10:30,upthrust,-1,balance,9.73,14.6,-40.28857142857247
+2026-10-29,10:30,spring,1,balance,14.29,21.43,-58.5028571428587
+2026-10-30,10:30,ruptura,-1,desequilibrio abajo,12.0,15.0,-49.36
+2026-11-02,11:30,upthrust,-1,balance,14.3,21.46,84.46142857142857
+2026-11-03,10:00,ruptura,1,desequilibrio abajo,12.0,15.0,58.64
+2026-11-10,10:00,spring,1,balance,19.41,29.12,-79.0028571428587
+2026-11-11,11:00,ruptura,1,desequilibrio arriba,12.0,15.0,58.64
+2026-11-19,10:30,ruptura,-1,desequilibrio arriba,12.0,15.0,58.64

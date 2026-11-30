@@ -1,4 +1,1375 @@
 version,regla,fecha,hora,tipo,dir,contexto,stop_pts,ticks_netos,usd_1es,gana
+atr,Ruptura,2017-12-05,10:00,Ruptura,Venta,desequilibrio abajo,12.0,32.64,408.0,1
+atr,Upthrust,2017-12-07,10:30,Upthrust,Venta,balance,2.48,-11.29,-141.11,0
+atr,Ruptura,2017-12-08,11:00,Ruptura,Compra,desequilibrio arriba,12.0,5.64,70.5,1
+atr,Ruptura,2017-12-11,11:30,Ruptura,Compra,desequilibrio arriba,12.0,16.64,208.0,1
+atr,Ruptura,2017-12-12,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-2.36,-29.5,0
+atr,Ruptura,2017-12-18,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-9.36,-117.0,0
+atr,Upthrust,2017-12-21,10:00,Upthrust,Venta,balance,1.84,-8.72,-108.96,0
+atr,Ruptura,2017-12-27,10:00,Ruptura,Venta,desequilibrio arriba,12.0,12.64,158.0,1
+atr,Ruptura,2017-12-29,10:00,Ruptura,Venta,desequilibrio arriba,12.0,39.64,495.5,1
+atr,Ruptura,2018-01-03,10:00,Ruptura,Compra,desequilibrio arriba,12.0,35.64,445.5,1
+atr,Upthrust,2018-01-08,13:00,Upthrust,Venta,balance,2.68,-12.07,-150.93,0
+atr,Ruptura,2018-01-10,12:00,Ruptura,Compra,desequilibrio abajo,12.0,1.64,20.5,1
+atr,Ruptura,2018-01-11,10:00,Ruptura,Compra,desequilibrio arriba,12.0,37.64,470.5,1
+atr,Ruptura,2018-01-15,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-4.36,-54.5,0
+atr,Ruptura,2018-01-16,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2018-01-17,11:00,Spring,Compra,balance,3.29,18.35,229.43,1
+atr,Upthrust,2018-01-19,11:00,Upthrust,Venta,balance,3.62,-15.86,-198.25,0
+atr,Ruptura,2018-01-23,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-6.36,-79.5,0
+atr,Ruptura,2018-01-24,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2018-01-25,11:30,Spring,Compra,balance,4.73,-20.29,-253.61,0
+atr,Ruptura,2018-01-26,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2018-01-29,10:30,Spring,Compra,balance,3.71,-16.22,-202.71,0
+atr,Ruptura,2018-01-30,11:30,Ruptura,Venta,desequilibrio abajo,12.0,11.64,145.5,1
+atr,Upthrust,2018-01-31,10:00,Upthrust,Venta,balance,3.52,19.75,246.84,1
+atr,Spring,2018-02-01,10:00,Spring,Compra,balance,4.84,-20.72,-258.96,0
+atr,Ruptura,2018-02-02,11:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2018-02-05,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-02-06,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2018-02-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2018-02-08,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2018-02-09,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2018-02-12,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2018-02-13,10:00,Spring,Compra,balance,6.38,36.89,461.12,1
+atr,Ruptura,2018-02-15,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-02-16,12:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-02-20,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-02-26,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2018-02-27,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2018-02-28,11:00,Spring,Compra,balance,5.95,-25.15,-314.32,0
+atr,Ruptura,2018-03-01,12:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-03-02,12:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2018-03-06,10:00,Spring,Compra,balance,4.93,-21.07,-263.43,0
+atr,Ruptura,2018-03-07,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2018-03-08,10:00,Upthrust,Venta,balance,3.86,21.78,272.29,1
+atr,Ruptura,2018-03-12,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-16.36,-204.5,0
+atr,Upthrust,2018-03-13,10:00,Upthrust,Venta,balance,3.68,20.71,258.89,1
+atr,Spring,2018-03-14,10:30,Spring,Compra,balance,5.16,-22.0,-275.04,0
+atr,Upthrust,2018-03-16,12:00,Upthrust,Venta,balance,4.21,-18.22,-227.71,0
+atr,Ruptura,2018-03-19,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2018-03-22,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2018-03-26,10:00,Upthrust,Venta,balance,5.8,33.46,418.27,1
+atr,Ruptura,2018-03-27,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2018-03-28,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2018-03-29,10:00,Spring,Compra,balance,5.5,31.64,395.5,1
+atr,Upthrust,2018-04-03,10:00,Upthrust,Venta,balance,4.52,25.75,321.84,1
+atr,Ruptura,2018-04-05,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-04-06,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-04-11,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-30.36,-379.5,0
+atr,Spring,2018-04-13,12:00,Spring,Compra,balance,6.2,-26.15,-326.82,0
+atr,Ruptura,2018-04-16,13:00,Ruptura,Compra,desequilibrio arriba,12.0,-14.36,-179.5,0
+atr,Ruptura,2018-04-17,11:00,Ruptura,Compra,desequilibrio arriba,12.0,9.64,120.5,1
+atr,Ruptura,2018-04-18,11:30,Ruptura,Compra,desequilibrio arriba,12.0,-29.36,-367.0,0
+atr,Spring,2018-04-23,10:00,Spring,Compra,balance,3.61,-15.79,-197.36,0
+atr,Ruptura,2018-04-26,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2018-04-27,10:00,Spring,Compra,balance,3.29,18.35,229.43,1
+atr,Ruptura,2018-05-02,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-05-03,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-05-08,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-05-09,12:30,Ruptura,Compra,desequilibrio arriba,12.0,35.64,445.5,1
+atr,Ruptura,2018-05-14,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2018-05-18,10:30,Spring,Compra,balance,3.8,-16.57,-207.18,0
+atr,Ruptura,2018-05-21,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-0.36,-4.5,0
+atr,Upthrust,2018-05-22,10:00,Upthrust,Venta,balance,1.91,-9.0,-112.54,0
+atr,Ruptura,2018-05-23,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2018-05-24,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-05-29,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2018-05-30,10:00,Upthrust,Venta,balance,4.43,-19.07,-238.43,0
+atr,Ruptura,2018-06-04,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-6.36,-79.5,0
+atr,Upthrust,2018-06-05,11:00,Upthrust,Venta,balance,3.12,17.39,217.38,1
+atr,Ruptura,2018-06-06,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-06-07,13:00,Ruptura,Venta,desequilibrio arriba,12.0,1.64,20.5,1
+atr,Upthrust,2018-06-08,10:30,Upthrust,Venta,balance,4.64,-19.93,-249.14,0
+atr,Ruptura,2018-06-11,10:30,Ruptura,Compra,desequilibrio arriba,12.0,1.64,20.5,1
+atr,Upthrust,2018-06-13,11:00,Upthrust,Venta,balance,2.05,-9.57,-119.68,0
+atr,Upthrust,2018-06-14,11:00,Upthrust,Venta,balance,4.07,-17.65,-220.57,0
+atr,Spring,2018-06-18,10:00,Spring,Compra,balance,3.34,18.68,233.45,1
+atr,Ruptura,2018-06-19,11:30,Ruptura,Compra,desequilibrio abajo,12.0,27.64,345.5,1
+atr,Ruptura,2018-06-20,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-11.36,-142.0,0
+atr,Spring,2018-06-22,10:30,Spring,Compra,balance,3.14,17.5,218.71,1
+atr,Ruptura,2018-06-25,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2018-06-27,11:30,Upthrust,Venta,balance,7.79,-32.5,-406.29,0
+atr,Spring,2018-06-28,10:00,Spring,Compra,balance,6.27,-26.43,-330.39,0
+atr,Ruptura,2018-06-29,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-07-02,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2018-07-05,10:00,Upthrust,Venta,balance,3.96,-17.22,-215.21,0
+atr,Ruptura,2018-07-09,10:00,Ruptura,Compra,desequilibrio arriba,12.0,37.64,470.5,1
+atr,Ruptura,2018-07-10,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-1.36,-17.0,0
+atr,Ruptura,2018-07-11,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-16.36,-204.5,0
+atr,Upthrust,2018-07-12,10:00,Upthrust,Venta,balance,3.5,-15.36,-192.0,0
+atr,Upthrust,2018-07-13,11:00,Upthrust,Venta,balance,3.75,-1.36,-17.0,0
+atr,Spring,2018-07-16,12:30,Spring,Compra,balance,3.73,-16.29,-203.61,0
+atr,Ruptura,2018-07-17,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2018-07-18,10:00,Spring,Compra,balance,2.46,-11.22,-140.21,0
+atr,Ruptura,2018-07-20,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-12.36,-154.5,0
+atr,Ruptura,2018-07-23,11:30,Ruptura,Compra,desequilibrio abajo,12.0,18.64,233.0,1
+atr,Ruptura,2018-07-25,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2018-07-31,10:30,Upthrust,Venta,balance,3.86,-16.79,-209.86,0
+atr,Upthrust,2018-08-01,11:30,Upthrust,Venta,balance,3.32,18.57,232.11,1
+atr,Ruptura,2018-08-02,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2018-08-03,10:00,Upthrust,Venta,balance,3.07,-13.65,-170.57,0
+atr,Ruptura,2018-08-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-6.36,-79.5,0
+atr,Spring,2018-08-08,11:00,Spring,Compra,balance,2.43,-11.07,-138.43,0
+atr,Spring,2018-08-14,10:00,Spring,Compra,balance,3.27,-14.43,-180.39,0
+atr,Ruptura,2018-08-15,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-16.36,-204.5,0
+atr,Ruptura,2018-08-16,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2018-08-17,13:00,Upthrust,Venta,balance,4.34,-18.72,-233.96,0
+atr,Spring,2018-08-20,10:00,Spring,Compra,balance,2.29,12.35,154.43,1
+atr,Ruptura,2018-08-22,11:00,Ruptura,Compra,desequilibrio abajo,12.0,-2.36,-29.5,0
+atr,Ruptura,2018-08-28,12:00,Ruptura,Venta,desequilibrio arriba,12.0,-11.36,-142.0,0
+atr,Upthrust,2018-08-30,10:30,Upthrust,Venta,balance,2.64,-11.93,-149.14,0
+atr,Ruptura,2018-08-31,10:00,Ruptura,Compra,desequilibrio abajo,12.0,4.64,58.0,1
+atr,Upthrust,2018-09-03,11:30,Upthrust,Venta,balance,1.95,-9.15,-114.32,0
+atr,Spring,2018-09-04,10:00,Spring,Compra,balance,3.88,21.89,273.62,1
+atr,Spring,2018-09-05,12:30,Spring,Compra,balance,5.25,4.64,58.0,1
+atr,Upthrust,2018-09-07,10:30,Upthrust,Venta,balance,4.36,-18.79,-234.86,0
+atr,Ruptura,2018-09-10,12:30,Ruptura,Venta,desequilibrio arriba,12.0,-8.36,-104.5,0
+atr,Upthrust,2018-09-11,10:30,Upthrust,Venta,balance,4.14,-17.93,-224.14,0
+atr,Upthrust,2018-09-13,11:00,Upthrust,Venta,balance,3.54,-15.5,-193.79,0
+atr,Ruptura,2018-09-14,10:00,Ruptura,Venta,desequilibrio arriba,12.0,0.64,8.0,1
+atr,Spring,2018-09-17,10:00,Spring,Compra,balance,2.48,-11.29,-141.11,0
+atr,Upthrust,2018-09-19,10:30,Upthrust,Venta,balance,2.57,-11.65,-145.57,0
+atr,Spring,2018-09-21,11:30,Spring,Compra,balance,3.11,-13.79,-172.36,0
+atr,Ruptura,2018-09-24,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-13.36,-167.0,0
+atr,Ruptura,2018-09-25,10:00,Ruptura,Venta,desequilibrio arriba,12.0,25.64,320.5,1
+atr,Spring,2018-09-26,11:00,Spring,Compra,balance,2.36,12.78,159.79,1
+atr,Ruptura,2018-10-01,13:00,Ruptura,Venta,desequilibrio arriba,12.0,10.64,133.0,1
+atr,Ruptura,2018-10-03,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-10-04,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2018-10-08,10:30,Upthrust,Venta,balance,4.12,23.39,292.38,1
+atr,Upthrust,2018-10-09,13:00,Upthrust,Venta,balance,6.98,-29.29,-366.11,0
+atr,Ruptura,2018-10-11,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2018-10-15,10:30,Spring,Compra,balance,6.61,38.28,478.54,1
+atr,Upthrust,2018-10-17,12:30,Upthrust,Venta,balance,8.02,46.75,584.34,1
+atr,Spring,2018-10-22,11:00,Spring,Compra,balance,7.41,-31.0,-387.54,0
+atr,Ruptura,2018-10-23,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-10-26,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2018-10-29,11:00,Upthrust,Venta,balance,8.7,50.82,635.23,1
+atr,Ruptura,2018-10-31,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2018-11-01,10:00,Spring,Compra,balance,6.04,-25.5,-318.79,0
+atr,Ruptura,2018-11-02,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2018-11-05,10:30,Upthrust,Venta,balance,4.95,-21.15,-264.32,0
+atr,Ruptura,2018-11-07,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2018-11-08,10:00,Upthrust,Venta,balance,3.86,21.78,272.29,1
+atr,Ruptura,2018-11-09,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2018-11-13,11:00,Spring,Compra,balance,7.98,46.53,581.66,1
+atr,Upthrust,2018-11-14,10:00,Upthrust,Venta,balance,7.52,43.75,546.84,1
+atr,Upthrust,2018-11-15,12:00,Upthrust,Venta,balance,10.84,-44.72,-558.96,0
+atr,Upthrust,2018-11-16,11:30,Upthrust,Venta,balance,8.0,-33.36,-417.0,0
+atr,Ruptura,2018-11-20,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2018-11-21,10:00,Upthrust,Venta,balance,6.84,-28.72,-358.96,0
+atr,Ruptura,2018-11-22,10:30,Ruptura,Venta,desequilibrio abajo,12.0,11.64,145.5,1
+atr,Ruptura,2018-11-23,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2018-11-26,12:00,Upthrust,Venta,balance,5.45,31.32,391.48,1
+atr,Upthrust,2018-11-27,12:30,Upthrust,Venta,balance,7.73,-32.29,-403.61,0
+atr,Ruptura,2018-11-28,12:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2018-11-29,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-12-03,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-9.36,-117.0,0
+atr,Ruptura,2018-12-06,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2018-12-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2018-12-11,11:00,Upthrust,Venta,balance,8.5,49.64,620.5,1
+atr,Upthrust,2018-12-12,10:00,Upthrust,Venta,balance,6.96,-29.22,-365.21,0
+atr,Spring,2018-12-13,11:00,Spring,Compra,balance,7.95,-33.15,-414.32,0
+atr,Ruptura,2018-12-14,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2018-12-18,11:00,Upthrust,Venta,balance,6.88,-28.86,-360.75,0
+atr,Spring,2018-12-20,10:00,Spring,Compra,balance,8.7,-36.15,-451.82,0
+atr,Upthrust,2018-12-21,11:00,Upthrust,Venta,balance,11.11,65.28,816.04,1
+atr,Ruptura,2018-12-26,11:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2018-12-27,10:00,Spring,Compra,balance,11.84,-48.72,-608.96,0
+atr,Ruptura,2018-12-28,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2018-12-31,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-01-02,11:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2019-01-03,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2019-01-07,10:30,Upthrust,Venta,balance,6.55,-27.57,-344.68,0
+atr,Spring,2019-01-08,10:30,Spring,Compra,balance,6.54,-27.5,-343.79,0
+atr,Ruptura,2019-01-10,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2019-01-11,11:00,Spring,Compra,balance,5.32,-22.65,-283.07,0
+atr,Ruptura,2019-01-17,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2019-01-22,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2019-01-23,10:30,Upthrust,Venta,balance,5.09,29.18,364.7,1
+atr,Spring,2019-01-24,10:00,Spring,Compra,balance,5.36,30.78,384.79,1
+atr,Spring,2019-01-29,11:00,Spring,Compra,balance,5.61,32.28,403.54,1
+atr,Spring,2019-01-31,10:00,Spring,Compra,balance,4.34,24.68,308.45,1
+atr,Ruptura,2019-02-07,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2019-02-08,10:00,Spring,Compra,balance,3.93,-17.07,-213.43,0
+atr,Ruptura,2019-02-11,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-2.36,-29.5,0
+atr,Ruptura,2019-02-12,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-02-13,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-23.36,-292.0,0
+atr,Spring,2019-02-14,12:30,Spring,Compra,balance,6.88,-28.86,-360.75,0
+atr,Ruptura,2019-02-18,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-0.36,-4.5,0
+atr,Upthrust,2019-02-19,11:00,Upthrust,Venta,balance,3.84,-16.72,-208.96,0
+atr,Spring,2019-02-20,13:00,Spring,Compra,balance,3.54,19.85,248.18,1
+atr,Ruptura,2019-02-26,10:00,Ruptura,Compra,desequilibrio abajo,12.0,6.64,83.0,1
+atr,Ruptura,2019-02-27,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2019-02-28,10:00,Upthrust,Venta,balance,2.86,15.78,197.29,1
+atr,Ruptura,2019-03-01,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-03-04,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2019-03-05,11:30,Spring,Compra,balance,4.66,0.64,8.0,1
+atr,Spring,2019-03-08,11:30,Spring,Compra,balance,5.95,-25.15,-314.32,0
+atr,Ruptura,2019-03-11,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-03-12,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-14.36,-179.5,0
+atr,Spring,2019-03-14,10:00,Spring,Compra,balance,3.79,-16.5,-206.29,0
+atr,Upthrust,2019-03-15,10:00,Upthrust,Venta,balance,3.16,17.6,220.05,1
+atr,Spring,2019-03-18,12:00,Spring,Compra,balance,4.07,23.07,288.36,1
+atr,Ruptura,2019-03-19,12:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-03-20,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2019-03-25,10:30,Spring,Compra,balance,6.52,37.75,471.84,1
+atr,Upthrust,2019-03-29,10:00,Upthrust,Venta,balance,3.88,21.89,273.62,1
+atr,Ruptura,2019-04-01,10:30,Ruptura,Compra,desequilibrio arriba,12.0,48.64,608.0,1
+atr,Ruptura,2019-04-03,11:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2019-04-04,10:30,Upthrust,Venta,balance,3.27,-14.43,-180.39,0
+atr,Ruptura,2019-04-11,12:00,Ruptura,Venta,desequilibrio arriba,12.0,-17.36,-217.0,0
+atr,Ruptura,2019-04-12,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-9.36,-117.0,0
+atr,Ruptura,2019-04-16,11:00,Ruptura,Venta,desequilibrio arriba,12.0,10.64,133.0,1
+atr,Upthrust,2019-04-18,10:00,Upthrust,Venta,balance,3.95,22.32,278.98,1
+atr,Upthrust,2019-04-22,10:30,Upthrust,Venta,balance,2.36,-10.79,-134.86,0
+atr,Spring,2019-04-24,10:30,Spring,Compra,balance,2.46,-11.22,-140.21,0
+atr,Upthrust,2019-04-25,12:00,Upthrust,Venta,balance,5.0,13.64,170.5,1
+atr,Ruptura,2019-04-29,10:00,Ruptura,Compra,desequilibrio arriba,12.0,4.64,58.0,1
+atr,Ruptura,2019-04-30,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-45.36,-567.0,0
+atr,Ruptura,2019-05-01,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-05-02,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-05-06,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2019-05-08,12:00,Upthrust,Venta,balance,8.73,-36.29,-453.61,0
+atr,Spring,2019-05-10,13:00,Spring,Compra,balance,10.55,61.96,774.52,1
+atr,Upthrust,2019-05-14,10:00,Upthrust,Venta,balance,5.52,-23.43,-292.89,0
+atr,Spring,2019-05-15,10:00,Spring,Compra,balance,6.18,35.71,446.39,1
+atr,Ruptura,2019-05-17,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2019-05-21,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-7.36,-92.0,0
+atr,Upthrust,2019-05-22,10:30,Upthrust,Venta,balance,5.04,28.85,360.68,1
+atr,Ruptura,2019-05-23,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-7.36,-92.0,0
+atr,Ruptura,2019-05-24,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-14.36,-179.5,0
+atr,Spring,2019-05-27,10:30,Spring,Compra,balance,2.57,8.64,108.0,1
+atr,Upthrust,2019-05-28,10:30,Upthrust,Venta,balance,5.79,33.35,416.93,1
+atr,Ruptura,2019-05-29,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2019-05-30,11:30,Spring,Compra,balance,4.79,-20.5,-256.29,0
+atr,Ruptura,2019-05-31,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-06-03,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-06-04,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-06-05,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-06-06,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-06-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-06-10,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-25.36,-317.0,0
+atr,Upthrust,2019-06-13,10:00,Upthrust,Venta,balance,4.71,26.93,336.57,1
+atr,Ruptura,2019-06-17,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-30.36,-379.5,0
+atr,Ruptura,2019-06-20,12:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-06-25,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2019-06-26,10:00,Upthrust,Venta,balance,4.39,25.0,312.46,1
+atr,Upthrust,2019-06-27,11:00,Upthrust,Venta,balance,4.75,-20.36,-254.5,0
+atr,Ruptura,2019-06-28,12:30,Ruptura,Compra,desequilibrio arriba,12.0,4.64,58.0,1
+atr,Ruptura,2019-07-01,10:30,Ruptura,Venta,desequilibrio arriba,12.0,12.64,158.0,1
+atr,Ruptura,2019-07-03,11:00,Ruptura,Compra,desequilibrio arriba,12.0,41.64,520.5,1
+atr,Ruptura,2019-07-09,10:00,Ruptura,Compra,desequilibrio abajo,12.0,51.64,645.5,1
+atr,Ruptura,2019-07-11,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-14.36,-179.5,0
+atr,Ruptura,2019-07-12,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-38.36,-479.5,0
+atr,Ruptura,2019-07-15,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-0.36,-4.5,0
+atr,Ruptura,2019-07-18,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2019-07-19,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-07-22,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-7.36,-92.0,0
+atr,Ruptura,2019-07-23,12:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-07-26,10:00,Ruptura,Compra,desequilibrio arriba,12.0,32.64,408.0,1
+atr,Spring,2019-07-29,11:30,Spring,Compra,balance,2.77,-12.43,-155.39,0
+atr,Ruptura,2019-07-31,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2019-08-06,10:00,Upthrust,Venta,balance,8.89,52.0,649.96,1
+atr,Spring,2019-08-07,11:00,Spring,Compra,balance,11.95,-49.15,-614.32,0
+atr,Spring,2019-08-09,10:00,Spring,Compra,balance,5.64,-23.93,-299.14,0
+atr,Spring,2019-08-12,10:00,Spring,Compra,balance,7.73,-32.29,-403.61,0
+atr,Ruptura,2019-08-13,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2019-08-14,10:00,Spring,Compra,balance,8.95,-37.15,-464.32,0
+atr,Spring,2019-08-15,10:00,Spring,Compra,balance,15.55,-63.57,-794.68,0
+atr,Ruptura,2019-08-16,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-0.36,-4.5,0
+atr,Ruptura,2019-08-19,13:00,Ruptura,Compra,desequilibrio arriba,12.0,-11.36,-142.0,0
+atr,Upthrust,2019-08-21,10:00,Upthrust,Venta,balance,4.04,22.85,285.68,1
+atr,Upthrust,2019-08-22,10:00,Upthrust,Venta,balance,5.7,32.82,410.23,1
+atr,Spring,2019-08-23,10:00,Spring,Compra,balance,6.7,38.82,485.23,1
+atr,Spring,2019-08-27,11:30,Spring,Compra,balance,7.21,-30.22,-377.71,0
+atr,Spring,2019-08-28,10:00,Spring,Compra,balance,8.27,48.25,603.09,1
+atr,Ruptura,2019-08-29,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-08-30,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-09-03,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-09-05,10:00,Ruptura,Compra,desequilibrio arriba,12.0,7.64,95.5,1
+atr,Ruptura,2019-09-09,10:00,Ruptura,Venta,desequilibrio arriba,12.0,6.64,83.0,1
+atr,Ruptura,2019-09-10,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-09-11,10:30,Ruptura,Compra,desequilibrio arriba,12.0,43.64,545.5,1
+atr,Ruptura,2019-09-12,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2019-09-13,10:30,Spring,Compra,balance,3.48,-15.29,-191.11,0
+atr,Ruptura,2019-09-16,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-12.36,-154.5,0
+atr,Upthrust,2019-09-17,10:00,Upthrust,Venta,balance,3.98,-17.29,-216.11,0
+atr,Ruptura,2019-09-18,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2019-09-20,12:00,Spring,Compra,balance,3.89,-16.93,-211.64,0
+atr,Ruptura,2019-09-24,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2019-09-27,10:30,Spring,Compra,balance,4.3,24.46,305.77,1
+atr,Ruptura,2019-10-02,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2019-10-11,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-10-15,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2019-10-16,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-10.36,-129.5,0
+atr,Upthrust,2019-10-21,10:00,Upthrust,Venta,balance,3.57,-15.65,-195.57,0
+atr,Ruptura,2019-10-23,10:00,Ruptura,Compra,desequilibrio abajo,12.0,18.64,233.0,1
+atr,Ruptura,2019-10-24,12:30,Ruptura,Venta,desequilibrio arriba,12.0,-22.36,-279.5,0
+atr,Upthrust,2019-10-29,10:00,Upthrust,Venta,balance,3.04,-13.5,-168.79,0
+atr,Ruptura,2019-11-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-11-08,12:30,Ruptura,Compra,desequilibrio abajo,12.0,18.64,233.0,1
+atr,Upthrust,2019-11-11,11:00,Upthrust,Venta,balance,2.95,-13.15,-164.32,0
+atr,Ruptura,2019-11-12,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2019-11-13,10:30,Ruptura,Compra,desequilibrio abajo,12.0,23.64,295.5,1
+atr,Ruptura,2019-11-15,10:30,Ruptura,Compra,desequilibrio arriba,12.0,35.64,445.5,1
+atr,Spring,2019-11-18,10:00,Spring,Compra,balance,3.14,-13.93,-174.14,0
+atr,Ruptura,2019-11-19,10:00,Ruptura,Venta,desequilibrio arriba,12.0,3.64,45.5,1
+atr,Ruptura,2019-11-20,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2019-11-21,11:00,Spring,Compra,balance,5.05,4.64,58.0,1
+atr,Ruptura,2019-11-25,10:00,Ruptura,Compra,desequilibrio arriba,12.0,20.64,258.0,1
+atr,Upthrust,2019-11-26,10:30,Upthrust,Venta,balance,2.89,-12.93,-161.64,0
+atr,Ruptura,2019-11-27,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-37.36,-467.0,0
+atr,Spring,2019-11-29,12:00,Spring,Compra,balance,2.25,-10.36,-129.5,0
+atr,Ruptura,2019-12-04,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-6.36,-79.5,0
+atr,Upthrust,2019-12-05,10:00,Upthrust,Venta,balance,3.89,22.0,274.96,1
+atr,Spring,2019-12-09,13:00,Spring,Compra,balance,2.91,-13.0,-162.54,0
+atr,Spring,2019-12-10,10:00,Spring,Compra,balance,6.43,37.21,465.14,1
+atr,Upthrust,2019-12-11,11:00,Upthrust,Venta,balance,3.45,-15.15,-189.32,0
+atr,Spring,2019-12-13,10:30,Spring,Compra,balance,7.21,-30.22,-377.71,0
+atr,Upthrust,2019-12-18,10:00,Upthrust,Venta,balance,2.46,-11.22,-140.21,0
+atr,Ruptura,2019-12-27,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-13.36,-167.0,0
+atr,Spring,2019-12-31,10:00,Spring,Compra,balance,3.62,-15.86,-198.25,0
+atr,Ruptura,2020-01-02,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-01-07,12:00,Ruptura,Venta,desequilibrio arriba,12.0,1.64,20.5,1
+atr,Upthrust,2020-01-08,10:30,Upthrust,Venta,balance,5.86,-24.79,-309.86,0
+atr,Spring,2020-01-09,10:00,Spring,Compra,balance,3.09,-13.72,-171.46,0
+atr,Ruptura,2020-01-10,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2020-01-14,10:30,Spring,Compra,balance,5.21,29.93,374.07,1
+atr,Ruptura,2020-01-16,13:00,Ruptura,Compra,desequilibrio arriba,12.0,35.64,445.5,1
+atr,Ruptura,2020-01-17,11:30,Ruptura,Venta,desequilibrio arriba,12.0,-25.36,-317.0,0
+atr,Ruptura,2020-01-22,11:30,Ruptura,Venta,desequilibrio arriba,12.0,17.64,220.5,1
+atr,Ruptura,2020-01-24,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-01-27,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2020-01-28,10:00,Upthrust,Venta,balance,6.09,-25.72,-321.46,0
+atr,Spring,2020-01-29,11:00,Spring,Compra,balance,5.3,30.46,380.77,1
+atr,Ruptura,2020-01-30,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-01-31,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-02-04,10:00,Ruptura,Compra,desequilibrio arriba,12.0,7.64,95.5,1
+atr,Ruptura,2020-02-06,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-34.36,-429.5,0
+atr,Spring,2020-02-07,10:30,Spring,Compra,balance,6.3,-26.57,-332.18,0
+atr,Ruptura,2020-02-11,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2020-02-12,10:30,Upthrust,Venta,balance,3.41,-15.0,-187.54,0
+atr,Ruptura,2020-02-18,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2020-02-20,10:30,Upthrust,Venta,balance,4.29,24.35,304.43,1
+atr,Ruptura,2020-02-24,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-02-25,10:00,Spring,Compra,balance,10.61,-43.79,-547.36,0
+atr,Ruptura,2020-02-27,11:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2020-03-03,12:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-03-10,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2020-03-11,10:30,Spring,Compra,balance,26.2,-106.15,-1326.82,0
+atr,Spring,2020-03-17,11:00,Spring,Compra,balance,49.84,297.68,3720.95,1
+atr,Ruptura,2020-03-18,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-03-19,10:00,Spring,Compra,balance,34.55,205.96,2574.52,1
+atr,Spring,2020-03-20,10:00,Spring,Compra,balance,32.02,190.75,2384.34,1
+atr,Upthrust,2020-03-25,10:00,Upthrust,Venta,balance,29.61,-119.79,-1497.36,0
+atr,Spring,2020-03-27,11:30,Spring,Compra,balance,22.55,-91.57,-1144.68,0
+atr,Upthrust,2020-03-30,10:00,Upthrust,Venta,balance,21.7,-88.15,-1101.82,0
+atr,Spring,2020-03-31,10:30,Spring,Compra,balance,16.71,-68.22,-852.71,0
+atr,Ruptura,2020-04-01,12:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-04-02,10:30,Spring,Compra,balance,17.59,104.18,1302.2,1
+atr,Upthrust,2020-04-03,10:30,Upthrust,Venta,balance,19.11,113.28,1416.04,1
+atr,Ruptura,2020-04-06,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-04-08,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2020-04-13,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2020-04-14,12:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2020-04-16,11:00,Spring,Compra,balance,13.34,-54.72,-683.96,0
+atr,Upthrust,2020-04-20,11:30,Upthrust,Venta,balance,12.16,71.6,895.05,1
+atr,Ruptura,2020-04-21,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2020-04-22,10:00,Upthrust,Venta,balance,10.88,-44.86,-560.75,0
+atr,Ruptura,2020-04-27,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-04-29,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-05-01,12:00,Ruptura,Venta,desequilibrio abajo,12.0,20.64,258.0,1
+atr,Ruptura,2020-05-04,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2020-05-05,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2020-05-06,11:00,Spring,Compra,balance,9.36,-38.79,-484.86,0
+atr,Upthrust,2020-05-07,10:30,Upthrust,Venta,balance,7.54,-31.5,-393.79,0
+atr,Ruptura,2020-05-08,13:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-05-13,12:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-05-14,12:30,Spring,Compra,balance,16.61,98.28,1228.54,1
+atr,Ruptura,2020-05-18,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2020-05-19,10:30,Upthrust,Venta,balance,10.02,-41.43,-517.89,0
+atr,Upthrust,2020-05-21,11:00,Upthrust,Venta,balance,9.11,53.28,666.04,1
+atr,Ruptura,2020-05-25,10:30,Ruptura,Compra,desequilibrio arriba,12.0,8.64,108.0,1
+atr,Ruptura,2020-05-26,12:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-05-27,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-05-28,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2020-06-01,11:30,Upthrust,Venta,balance,8.86,-36.79,-459.86,0
+atr,Upthrust,2020-06-04,11:30,Upthrust,Venta,balance,8.07,47.07,588.36,1
+atr,Upthrust,2020-06-08,11:30,Upthrust,Venta,balance,8.36,-34.79,-434.86,0
+atr,Ruptura,2020-06-11,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-06-12,12:00,Spring,Compra,balance,17.71,-72.22,-902.71,0
+atr,Ruptura,2020-06-15,11:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-06-17,12:00,Spring,Compra,balance,13.14,-53.93,-674.14,0
+atr,Upthrust,2020-06-18,11:30,Upthrust,Venta,balance,13.93,5.64,70.5,1
+atr,Ruptura,2020-06-19,12:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-06-24,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-06-25,10:00,Spring,Compra,balance,15.05,88.96,1112.02,1
+atr,Ruptura,2020-06-26,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2020-06-29,10:00,Spring,Compra,balance,10.45,61.32,766.48,1
+atr,Upthrust,2020-06-30,10:00,Upthrust,Venta,balance,8.46,-35.22,-440.21,0
+atr,Upthrust,2020-07-01,11:30,Upthrust,Venta,balance,11.7,-48.15,-601.82,0
+atr,Upthrust,2020-07-02,10:30,Upthrust,Venta,balance,8.91,52.1,651.3,1
+atr,Upthrust,2020-07-07,12:30,Upthrust,Venta,balance,7.68,44.71,558.89,1
+atr,Ruptura,2020-07-08,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-07-09,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2020-07-10,10:00,Upthrust,Venta,balance,9.46,-39.22,-490.21,0
+atr,Ruptura,2020-07-13,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-07-15,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2020-07-20,10:00,Upthrust,Venta,balance,6.91,-29.0,-362.54,0
+atr,Ruptura,2020-07-21,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-07-22,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-07-23,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2020-07-24,10:00,Spring,Compra,balance,7.79,45.35,566.93,1
+atr,Spring,2020-07-28,10:30,Spring,Compra,balance,7.43,-31.07,-388.43,0
+atr,Ruptura,2020-07-30,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-07-31,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2020-08-04,10:30,Upthrust,Venta,balance,6.77,-28.43,-355.39,0
+atr,Spring,2020-08-06,11:00,Spring,Compra,balance,7.27,42.25,528.09,1
+atr,Upthrust,2020-08-07,10:30,Upthrust,Venta,balance,7.04,-29.5,-368.79,0
+atr,Ruptura,2020-08-10,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2020-08-14,11:00,Upthrust,Venta,balance,6.5,-27.36,-342.0,0
+atr,Spring,2020-08-18,11:30,Spring,Compra,balance,5.71,32.93,411.57,1
+atr,Upthrust,2020-08-19,11:30,Upthrust,Venta,balance,3.5,-15.36,-192.0,0
+atr,Spring,2020-08-28,10:00,Spring,Compra,balance,6.73,-28.29,-353.61,0
+atr,Ruptura,2020-08-31,11:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2020-09-01,10:00,Spring,Compra,balance,6.23,36.03,450.41,1
+atr,Ruptura,2020-09-02,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2020-09-08,10:00,Spring,Compra,balance,15.8,-64.57,-807.18,0
+atr,Upthrust,2020-09-10,10:00,Upthrust,Venta,balance,11.82,69.57,869.61,1
+atr,Ruptura,2020-09-14,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-09-17,11:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2020-09-21,10:00,Spring,Compra,balance,15.68,-64.07,-800.93,0
+atr,Ruptura,2020-09-22,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2020-09-23,10:30,Spring,Compra,balance,7.29,-30.5,-381.29,0
+atr,Ruptura,2020-09-24,12:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2020-09-25,11:00,Upthrust,Venta,balance,12.52,-51.43,-642.89,0
+atr,Ruptura,2020-09-28,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2020-09-29,10:00,Spring,Compra,balance,6.91,-29.0,-362.54,0
+atr,Spring,2020-10-01,11:30,Spring,Compra,balance,10.36,-42.79,-534.86,0
+atr,Ruptura,2020-10-02,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-10-05,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2020-10-08,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-10-09,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2020-10-13,10:00,Spring,Compra,balance,7.71,-32.22,-402.71,0
+atr,Spring,2020-10-14,10:30,Spring,Compra,balance,9.02,-37.43,-467.89,0
+atr,Ruptura,2020-10-16,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2020-10-20,12:00,Upthrust,Venta,balance,8.86,20.64,258.0,1
+atr,Ruptura,2020-10-22,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-9.36,-117.0,0
+atr,Ruptura,2020-10-26,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-10-29,10:00,Spring,Compra,balance,13.0,76.64,958.0,1
+atr,Upthrust,2020-10-30,10:00,Upthrust,Venta,balance,13.48,79.53,994.16,1
+atr,Upthrust,2020-11-02,13:00,Upthrust,Venta,balance,11.54,67.85,848.18,1
+atr,Ruptura,2020-11-03,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2020-11-05,12:00,Upthrust,Venta,balance,12.38,-50.86,-635.75,0
+atr,Ruptura,2020-11-10,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2020-11-16,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2020-11-17,10:30,Spring,Compra,balance,7.23,42.03,525.41,1
+atr,Spring,2020-11-23,11:00,Spring,Compra,balance,8.21,-34.22,-427.71,0
+atr,Ruptura,2020-11-24,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2020-11-25,13:00,Spring,Compra,balance,6.93,-29.07,-363.43,0
+atr,Spring,2020-11-26,10:00,Spring,Compra,balance,3.73,-16.29,-203.61,0
+atr,Ruptura,2020-12-02,10:30,Ruptura,Compra,desequilibrio abajo,12.0,34.64,433.0,1
+atr,Ruptura,2020-12-08,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2020-12-09,10:00,Spring,Compra,balance,3.23,-14.29,-178.61,0
+atr,Spring,2020-12-10,10:00,Spring,Compra,balance,7.75,-32.36,-404.5,0
+atr,Ruptura,2020-12-14,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-12-16,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2020-12-17,12:30,Ruptura,Venta,desequilibrio arriba,12.0,-22.36,-279.5,0
+atr,Spring,2020-12-22,10:00,Spring,Compra,balance,5.93,-25.07,-313.43,0
+atr,Upthrust,2020-12-24,10:00,Upthrust,Venta,balance,3.23,-14.29,-178.61,0
+atr,Ruptura,2020-12-28,10:30,Ruptura,Compra,desequilibrio arriba,12.0,7.64,95.5,1
+atr,Spring,2020-12-30,11:00,Spring,Compra,balance,4.29,-18.5,-231.29,0
+atr,Spring,2020-12-31,10:00,Spring,Compra,balance,4.04,22.85,285.68,1
+atr,Upthrust,2021-01-05,10:30,Upthrust,Venta,balance,11.11,-45.79,-572.36,0
+atr,Ruptura,2021-01-08,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2021-01-11,10:00,Spring,Compra,balance,7.41,43.1,538.8,1
+atr,Spring,2021-01-12,10:30,Spring,Compra,balance,7.2,-30.15,-376.82,0
+atr,Spring,2021-01-13,10:30,Spring,Compra,balance,7.07,41.07,513.36,1
+atr,Upthrust,2021-01-14,11:00,Upthrust,Venta,balance,4.34,24.68,308.45,1
+atr,Ruptura,2021-01-15,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-01-22,10:00,Ruptura,Compra,desequilibrio abajo,12.0,20.64,258.0,1
+atr,Ruptura,2021-01-27,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-01-29,11:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-02-02,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2021-02-05,13:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-02-08,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-02-09,11:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-02-10,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2021-02-11,10:30,Spring,Compra,balance,5.05,-21.57,-269.68,0
+atr,Ruptura,2021-02-15,10:00,Ruptura,Compra,desequilibrio arriba,12.0,4.64,58.0,1
+atr,Ruptura,2021-02-16,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2021-02-19,13:00,Spring,Compra,balance,7.25,-30.36,-379.5,0
+atr,Ruptura,2021-02-23,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2021-02-24,10:00,Spring,Compra,balance,10.5,-43.36,-542.0,0
+atr,Spring,2021-02-26,11:00,Spring,Compra,balance,18.73,111.03,1387.91,1
+atr,Spring,2021-03-02,11:00,Spring,Compra,balance,9.55,-39.57,-494.68,0
+atr,Spring,2021-03-03,11:30,Spring,Compra,balance,11.59,-47.72,-596.46,0
+atr,Ruptura,2021-03-04,11:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2021-03-05,10:00,Upthrust,Venta,balance,16.89,-68.93,-861.64,0
+atr,Ruptura,2021-03-11,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2021-03-12,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-03-15,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2021-03-16,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-03-17,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2021-03-18,12:30,Upthrust,Venta,balance,8.32,48.57,607.11,1
+atr,Ruptura,2021-03-25,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-03-26,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2021-03-29,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2021-03-30,11:30,Spring,Compra,balance,6.86,-28.79,-359.86,0
+atr,Upthrust,2021-04-01,10:00,Upthrust,Venta,balance,4.12,-17.86,-223.25,0
+atr,Upthrust,2021-04-07,10:00,Upthrust,Venta,balance,4.18,-18.07,-225.93,0
+atr,Ruptura,2021-04-08,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-35.36,-442.0,0
+atr,Upthrust,2021-04-09,12:00,Upthrust,Venta,balance,5.77,-24.43,-305.39,0
+atr,Spring,2021-04-12,11:00,Spring,Compra,balance,4.34,24.68,308.45,1
+atr,Upthrust,2021-04-13,11:00,Upthrust,Venta,balance,6.34,-26.72,-333.96,0
+atr,Upthrust,2021-04-14,11:30,Upthrust,Venta,balance,4.62,26.39,329.88,1
+atr,Upthrust,2021-04-15,10:00,Upthrust,Venta,balance,4.05,-17.57,-219.68,0
+atr,Upthrust,2021-04-19,10:00,Upthrust,Venta,balance,3.79,21.35,266.93,1
+atr,Upthrust,2021-04-22,11:30,Upthrust,Venta,balance,5.52,-23.43,-292.89,0
+atr,Upthrust,2021-04-28,11:30,Upthrust,Venta,balance,4.21,23.93,299.07,1
+atr,Ruptura,2021-05-03,11:30,Ruptura,Venta,desequilibrio arriba,12.0,10.64,133.0,1
+atr,Ruptura,2021-05-04,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-05-05,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2021-05-10,11:30,Spring,Compra,balance,5.04,-21.5,-268.79,0
+atr,Ruptura,2021-05-11,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-05-14,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2021-05-21,11:30,Upthrust,Venta,balance,7.09,41.18,514.7,1
+atr,Spring,2021-05-26,12:00,Spring,Compra,balance,6.46,-27.22,-340.21,0
+atr,Ruptura,2021-05-28,10:30,Ruptura,Venta,desequilibrio arriba,12.0,2.64,33.0,1
+atr,Ruptura,2021-06-03,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-29.36,-367.0,0
+atr,Upthrust,2021-06-07,10:00,Upthrust,Venta,balance,4.68,26.71,333.89,1
+atr,Upthrust,2021-06-09,12:00,Upthrust,Venta,balance,4.79,-20.5,-256.29,0
+atr,Upthrust,2021-06-11,10:00,Upthrust,Venta,balance,3.34,18.68,233.45,1
+atr,Ruptura,2021-06-14,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-40.36,-504.5,0
+atr,Ruptura,2021-06-15,10:00,Ruptura,Venta,desequilibrio arriba,12.0,18.64,233.0,1
+atr,Spring,2021-06-16,10:00,Spring,Compra,balance,3.88,-16.86,-210.75,0
+atr,Spring,2021-06-22,10:30,Spring,Compra,balance,6.75,39.14,489.25,1
+atr,Upthrust,2021-06-23,10:00,Upthrust,Venta,balance,4.91,28.1,351.3,1
+atr,Upthrust,2021-06-24,10:00,Upthrust,Venta,balance,3.98,-17.29,-216.11,0
+atr,Ruptura,2021-06-28,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-34.36,-429.5,0
+atr,Upthrust,2021-06-30,10:00,Upthrust,Venta,balance,4.73,-20.29,-253.61,0
+atr,Ruptura,2021-07-02,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2021-07-07,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-07-08,12:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2021-07-14,11:30,Upthrust,Venta,balance,6.34,36.68,458.45,1
+atr,Spring,2021-07-16,11:00,Spring,Compra,balance,6.79,-28.5,-356.29,0
+atr,Ruptura,2021-07-19,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-07-22,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-07-23,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2021-07-27,10:00,Spring,Compra,balance,7.27,-30.43,-380.39,0
+atr,Ruptura,2021-07-30,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-08-02,12:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2021-08-06,10:30,Ruptura,Compra,desequilibrio arriba,12.0,4.64,58.0,1
+atr,Spring,2021-08-09,10:00,Spring,Compra,balance,4.79,27.35,341.93,1
+atr,Upthrust,2021-08-11,11:30,Upthrust,Venta,balance,4.59,-19.72,-246.46,0
+atr,Upthrust,2021-08-12,11:30,Upthrust,Venta,balance,3.45,-15.15,-189.32,0
+atr,Upthrust,2021-08-13,10:00,Upthrust,Venta,balance,2.55,13.96,174.52,1
+atr,Ruptura,2021-08-16,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2021-08-17,10:30,Spring,Compra,balance,6.77,-28.43,-355.39,0
+atr,Upthrust,2021-08-18,11:00,Upthrust,Venta,balance,5.75,33.14,414.25,1
+atr,Ruptura,2021-08-19,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2021-08-24,11:00,Upthrust,Venta,balance,3.98,22.53,281.66,1
+atr,Spring,2021-08-31,10:30,Spring,Compra,balance,5.68,9.64,120.5,1
+atr,Upthrust,2021-09-02,12:30,Upthrust,Venta,balance,3.75,21.14,264.25,1
+atr,Upthrust,2021-09-09,11:30,Upthrust,Venta,balance,7.18,41.71,521.39,1
+atr,Spring,2021-09-13,10:00,Spring,Compra,balance,5.34,-22.72,-283.96,0
+atr,Ruptura,2021-09-20,12:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2021-09-21,10:00,Spring,Compra,balance,9.5,-39.36,-492.0,0
+atr,Ruptura,2021-09-24,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-09-28,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2021-09-29,10:30,Upthrust,Venta,balance,8.86,51.78,647.29,1
+atr,Upthrust,2021-10-01,10:00,Upthrust,Venta,balance,13.25,78.14,976.75,1
+atr,Upthrust,2021-10-04,10:00,Upthrust,Venta,balance,9.98,58.53,731.66,1
+atr,Ruptura,2021-10-06,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-10-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2021-10-08,10:00,Spring,Compra,balance,8.91,-37.0,-462.54,0
+atr,Upthrust,2021-10-12,10:00,Upthrust,Venta,balance,10.7,-44.15,-551.82,0
+atr,Spring,2021-10-13,12:00,Spring,Compra,balance,11.48,67.53,844.16,1
+atr,Ruptura,2021-10-14,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2021-10-15,11:00,Ruptura,Compra,desequilibrio arriba,12.0,20.64,258.0,1
+atr,Ruptura,2021-10-19,10:30,Ruptura,Compra,desequilibrio arriba,12.0,28.64,358.0,1
+atr,Ruptura,2021-10-21,12:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-10-22,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2021-10-25,10:00,Spring,Compra,balance,4.75,27.14,339.25,1
+atr,Ruptura,2021-10-26,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-10-29,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-11-01,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-25.36,-317.0,0
+atr,Ruptura,2021-11-04,12:00,Ruptura,Compra,desequilibrio arriba,12.0,6.64,83.0,1
+atr,Ruptura,2021-11-05,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2021-11-10,12:30,Upthrust,Venta,balance,7.41,43.1,538.8,1
+atr,Spring,2021-11-11,10:00,Spring,Compra,balance,4.59,-19.72,-246.46,0
+atr,Spring,2021-11-12,10:00,Spring,Compra,balance,4.64,26.5,331.21,1
+atr,Upthrust,2021-11-15,10:00,Upthrust,Venta,balance,4.25,24.14,301.75,1
+atr,Ruptura,2021-11-18,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2021-11-19,10:30,Upthrust,Venta,balance,9.75,-40.36,-504.5,0
+atr,Ruptura,2021-11-22,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-11-23,12:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-11-25,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-6.36,-79.5,0
+atr,Ruptura,2021-11-26,11:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-11-29,12:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2021-12-01,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-12-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2021-12-09,11:00,Spring,Compra,balance,7.38,-30.86,-385.75,0
+atr,Spring,2021-12-10,11:30,Spring,Compra,balance,10.12,59.39,742.38,1
+atr,Spring,2021-12-14,10:00,Spring,Compra,balance,11.02,-45.43,-567.89,0
+atr,Ruptura,2021-12-16,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2021-12-17,11:30,Upthrust,Venta,balance,16.39,97.0,1212.46,1
+atr,Ruptura,2021-12-20,11:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-12-21,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2021-12-23,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2021-12-29,10:00,Upthrust,Venta,balance,4.62,26.39,329.88,1
+atr,Upthrust,2021-12-30,10:00,Upthrust,Venta,balance,4.61,-19.79,-247.36,0
+atr,Ruptura,2021-12-31,13:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-01-03,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-01-04,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2022-01-05,11:00,Upthrust,Venta,balance,6.8,39.46,493.27,1
+atr,Ruptura,2022-01-06,12:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2022-01-07,10:00,Spring,Compra,balance,10.57,-43.65,-545.57,0
+atr,Ruptura,2022-01-10,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-01-11,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2022-01-12,11:00,Upthrust,Venta,balance,10.43,61.21,765.14,1
+atr,Upthrust,2022-01-13,10:30,Upthrust,Venta,balance,6.64,38.5,481.21,1
+atr,Spring,2022-01-18,10:30,Spring,Compra,balance,12.61,-51.79,-647.36,0
+atr,Spring,2022-01-19,11:30,Spring,Compra,balance,12.79,75.35,941.93,1
+atr,Ruptura,2022-01-21,12:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-01-26,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2022-01-28,10:30,Spring,Compra,balance,24.84,147.68,1845.95,1
+atr,Upthrust,2022-02-01,10:00,Upthrust,Venta,balance,11.71,68.93,861.57,1
+atr,Ruptura,2022-02-02,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-02-03,11:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-02-07,10:30,Upthrust,Venta,balance,11.55,67.96,849.52,1
+atr,Ruptura,2022-02-09,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2022-02-10,10:00,Spring,Compra,balance,12.75,75.14,939.25,1
+atr,Ruptura,2022-02-11,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2022-02-14,10:30,Spring,Compra,balance,19.79,-80.5,-1006.29,0
+atr,Spring,2022-02-18,10:00,Spring,Compra,balance,12.0,-49.36,-617.0,0
+atr,Upthrust,2022-02-22,10:00,Upthrust,Venta,balance,21.27,126.25,1578.09,1
+atr,Ruptura,2022-02-28,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2022-03-01,10:30,Spring,Compra,balance,19.12,-77.86,-973.25,0
+atr,Upthrust,2022-03-03,10:30,Upthrust,Venta,balance,14.73,87.03,1087.91,1
+atr,Ruptura,2022-03-04,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-03-07,12:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2022-03-08,10:00,Spring,Compra,balance,21.68,-88.07,-1100.93,0
+atr,Upthrust,2022-03-09,10:30,Upthrust,Venta,balance,18.11,-73.79,-922.36,0
+atr,Spring,2022-03-10,10:00,Spring,Compra,balance,17.61,-71.79,-897.36,0
+atr,Upthrust,2022-03-14,10:30,Upthrust,Venta,balance,18.25,108.14,1351.75,1
+atr,Ruptura,2022-03-16,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2022-03-17,11:00,Upthrust,Venta,balance,13.64,-55.93,-699.14,0
+atr,Spring,2022-03-24,10:00,Spring,Compra,balance,8.66,50.6,632.55,1
+atr,Spring,2022-03-25,10:00,Spring,Compra,balance,8.73,51.03,637.91,1
+atr,Spring,2022-03-28,13:00,Spring,Compra,balance,11.86,69.78,872.29,1
+atr,Spring,2022-03-30,12:00,Spring,Compra,balance,8.54,-35.5,-443.79,0
+atr,Spring,2022-03-31,11:00,Spring,Compra,balance,8.07,-33.65,-420.57,0
+atr,Ruptura,2022-04-06,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2022-04-08,11:30,Upthrust,Venta,balance,11.27,-46.43,-580.39,0
+atr,Ruptura,2022-04-11,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-04-12,11:00,Upthrust,Venta,balance,14.36,-58.79,-734.86,0
+atr,Ruptura,2022-04-21,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-04-25,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-04-26,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-05-02,11:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2022-05-03,10:30,Upthrust,Venta,balance,13.2,-54.15,-676.82,0
+atr,Spring,2022-05-04,12:30,Spring,Compra,balance,10.95,64.32,803.98,1
+atr,Ruptura,2022-05-05,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2022-05-06,11:30,Upthrust,Venta,balance,27.68,164.71,2058.89,1
+atr,Ruptura,2022-05-09,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-05-10,10:30,Upthrust,Venta,balance,15.68,92.71,1158.89,1
+atr,Spring,2022-05-11,10:00,Spring,Compra,balance,21.7,-88.15,-1101.82,0
+atr,Ruptura,2022-05-12,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-05-13,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2022-05-16,10:00,Spring,Compra,balance,13.07,77.07,963.36,1
+atr,Upthrust,2022-05-19,10:00,Upthrust,Venta,balance,19.0,-77.36,-967.0,0
+atr,Ruptura,2022-05-20,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-05-23,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-05-24,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-05-25,10:00,Upthrust,Venta,balance,13.0,-53.36,-667.0,0
+atr,Ruptura,2022-05-26,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2022-05-31,11:00,Spring,Compra,balance,18.14,107.5,1343.71,1
+atr,Ruptura,2022-06-06,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2022-06-07,10:00,Spring,Compra,balance,11.23,66.03,825.41,1
+atr,Upthrust,2022-06-08,10:30,Upthrust,Venta,balance,10.2,-42.15,-526.82,0
+atr,Ruptura,2022-06-13,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-06-15,11:30,Upthrust,Venta,balance,14.12,-57.86,-723.25,0
+atr,Ruptura,2022-06-16,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-06-17,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2022-06-20,10:00,Upthrust,Venta,balance,8.23,-34.29,-428.61,0
+atr,Ruptura,2022-06-21,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-06-22,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-06-23,12:00,Upthrust,Venta,balance,15.32,90.57,1132.11,1
+atr,Ruptura,2022-06-24,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-06-27,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2022-06-29,10:00,Spring,Compra,balance,12.46,-51.22,-640.21,0
+atr,Ruptura,2022-06-30,11:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2022-07-01,11:00,Spring,Compra,balance,17.61,104.28,1303.54,1
+atr,Upthrust,2022-07-04,10:00,Upthrust,Venta,balance,7.18,-8.36,-104.5,0
+atr,Ruptura,2022-07-07,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-07-14,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-07-18,13:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2022-07-22,10:00,Upthrust,Venta,balance,8.32,-34.65,-433.07,0
+atr,Spring,2022-07-25,10:00,Spring,Compra,balance,8.8,-36.57,-457.18,0
+atr,Ruptura,2022-07-27,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-07-29,12:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-08-02,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-08-05,10:30,Upthrust,Venta,balance,12.07,71.07,888.36,1
+atr,Ruptura,2022-08-08,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2022-08-09,10:30,Spring,Compra,balance,7.84,-32.72,-408.96,0
+atr,Ruptura,2022-08-10,11:30,Ruptura,Compra,desequilibrio arriba,12.0,17.64,220.5,1
+atr,Upthrust,2022-08-12,11:00,Upthrust,Venta,balance,7.82,-32.65,-408.07,0
+atr,Upthrust,2022-08-15,11:00,Upthrust,Venta,balance,8.96,-37.22,-465.21,0
+atr,Spring,2022-08-17,11:30,Spring,Compra,balance,9.05,-37.57,-469.68,0
+atr,Spring,2022-08-18,10:00,Spring,Compra,balance,7.55,43.96,549.52,1
+atr,Ruptura,2022-08-19,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-08-22,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2022-08-23,10:30,Upthrust,Venta,balance,10.36,60.78,759.79,1
+atr,Ruptura,2022-08-25,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-08-26,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-08-29,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-09-01,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-09-02,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2022-09-05,11:30,Upthrust,Venta,balance,7.04,-29.5,-368.79,0
+atr,Spring,2022-09-08,10:00,Spring,Compra,balance,11.39,-46.93,-586.64,0
+atr,Ruptura,2022-09-09,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-09-12,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-09-14,13:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-09-16,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2022-09-20,12:00,Spring,Compra,balance,11.64,-47.93,-599.14,0
+atr,Ruptura,2022-09-22,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-09-23,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2022-09-26,13:00,Spring,Compra,balance,18.27,-74.43,-930.39,0
+atr,Ruptura,2022-09-27,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2022-09-30,10:00,Spring,Compra,balance,17.55,103.96,1299.52,1
+atr,Ruptura,2022-10-04,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2022-10-05,10:00,Spring,Compra,balance,11.14,-45.93,-574.14,0
+atr,Upthrust,2022-10-06,10:00,Upthrust,Venta,balance,12.77,75.25,940.59,1
+atr,Spring,2022-10-10,10:30,Spring,Compra,balance,12.02,-49.43,-617.89,0
+atr,Ruptura,2022-10-11,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-10-13,11:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-10-18,11:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2022-10-19,10:00,Spring,Compra,balance,15.62,92.39,1154.88,1
+atr,Spring,2022-10-24,10:30,Spring,Compra,balance,20.21,119.93,1499.07,1
+atr,Ruptura,2022-11-01,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2022-11-03,11:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2022-11-04,11:30,Upthrust,Venta,balance,21.48,127.53,1594.16,1
+atr,Spring,2022-11-08,10:00,Spring,Compra,balance,8.75,51.14,639.25,1
+atr,Ruptura,2022-11-11,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2022-11-14,10:00,Spring,Compra,balance,8.88,51.89,648.62,1
+atr,Upthrust,2022-11-15,10:00,Upthrust,Venta,balance,11.14,65.5,818.71,1
+atr,Spring,2022-11-18,10:30,Spring,Compra,balance,10.82,-44.65,-558.07,0
+atr,Upthrust,2022-11-24,10:00,Upthrust,Venta,balance,4.18,0.64,8.0,1
+atr,Spring,2022-11-25,10:30,Spring,Compra,balance,5.71,-24.22,-302.71,0
+atr,Ruptura,2022-11-28,11:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2022-11-29,10:30,Spring,Compra,balance,8.52,-35.43,-442.89,0
+atr,Spring,2022-12-01,11:00,Spring,Compra,balance,12.96,-53.22,-665.21,0
+atr,Upthrust,2022-12-08,12:30,Upthrust,Venta,balance,10.68,-44.07,-550.93,0
+atr,Spring,2022-12-09,10:00,Spring,Compra,balance,11.55,67.96,849.52,1
+atr,Ruptura,2022-12-12,11:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-12-13,12:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2022-12-15,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2022-12-16,11:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2022-12-19,10:30,Spring,Compra,balance,8.32,-34.65,-433.07,0
+atr,Upthrust,2022-12-21,10:00,Upthrust,Venta,balance,8.45,-35.15,-439.32,0
+atr,Ruptura,2022-12-30,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2023-01-04,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-01-10,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2023-01-11,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2023-01-12,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-01-13,11:00,Upthrust,Venta,balance,10.27,-42.43,-530.39,0
+atr,Upthrust,2023-01-17,12:30,Upthrust,Venta,balance,10.32,-42.65,-533.07,0
+atr,Ruptura,2023-01-25,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-01-26,11:30,Spring,Compra,balance,13.23,78.03,975.41,1
+atr,Ruptura,2023-01-30,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-02-01,10:30,Upthrust,Venta,balance,7.11,41.28,516.04,1
+atr,Ruptura,2023-02-02,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2023-02-03,10:00,Spring,Compra,balance,10.88,-44.86,-560.75,0
+atr,Ruptura,2023-02-06,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-02-07,11:30,Spring,Compra,balance,7.5,43.64,545.5,1
+atr,Ruptura,2023-02-09,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2023-02-10,10:00,Upthrust,Venta,balance,9.5,55.64,695.5,1
+atr,Upthrust,2023-02-14,10:30,Upthrust,Venta,balance,14.2,83.82,1047.73,1
+atr,Spring,2023-02-16,10:00,Spring,Compra,balance,8.88,51.89,648.62,1
+atr,Ruptura,2023-02-17,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-02-20,11:30,Spring,Compra,balance,3.41,-15.0,-187.54,0
+atr,Spring,2023-02-22,12:00,Spring,Compra,balance,9.62,56.39,704.88,1
+atr,Spring,2023-02-24,11:30,Spring,Compra,balance,10.12,-41.86,-523.25,0
+atr,Spring,2023-02-28,11:30,Spring,Compra,balance,8.89,52.0,649.96,1
+atr,Ruptura,2023-03-02,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2023-03-03,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-03-08,10:30,Upthrust,Venta,balance,8.0,-33.36,-417.0,0
+atr,Upthrust,2023-03-09,12:00,Upthrust,Venta,balance,8.88,51.89,648.62,1
+atr,Ruptura,2023-03-10,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-03-13,10:00,Spring,Compra,balance,26.8,159.46,1993.27,1
+atr,Ruptura,2023-03-16,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2023-03-17,10:00,Spring,Compra,balance,11.5,-47.36,-592.0,0
+atr,Upthrust,2023-03-20,12:30,Upthrust,Venta,balance,15.91,-65.0,-812.54,0
+atr,Ruptura,2023-03-21,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-03-22,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-03-23,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2023-03-24,11:00,Upthrust,Venta,balance,17.38,-70.86,-885.75,0
+atr,Ruptura,2023-03-27,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-03-29,12:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2023-03-31,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2023-04-03,11:00,Upthrust,Venta,balance,7.93,-33.07,-413.43,0
+atr,Spring,2023-04-04,10:30,Spring,Compra,balance,6.57,-27.65,-345.57,0
+atr,Spring,2023-04-10,11:30,Spring,Compra,balance,6.34,-26.72,-333.96,0
+atr,Spring,2023-04-11,10:30,Spring,Compra,balance,5.21,-22.22,-277.71,0
+atr,Spring,2023-04-12,11:30,Spring,Compra,balance,11.52,67.75,846.84,1
+atr,Ruptura,2023-04-18,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-41.36,-517.0,0
+atr,Ruptura,2023-04-19,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2023-04-20,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2023-04-24,11:00,Upthrust,Venta,balance,5.93,34.21,427.64,1
+atr,Ruptura,2023-04-25,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2023-04-26,11:30,Spring,Compra,balance,9.96,-41.22,-515.21,0
+atr,Upthrust,2023-05-01,11:30,Upthrust,Venta,balance,6.54,-27.5,-343.79,0
+atr,Ruptura,2023-05-02,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2023-05-04,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2023-05-08,11:00,Spring,Compra,balance,4.75,-20.36,-254.5,0
+atr,Ruptura,2023-05-09,12:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-05-10,10:00,Upthrust,Venta,balance,9.96,-41.22,-515.21,0
+atr,Ruptura,2023-05-12,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2023-05-15,13:00,Spring,Compra,balance,6.77,-28.43,-355.39,0
+atr,Spring,2023-05-17,10:00,Spring,Compra,balance,6.2,35.82,447.73,1
+atr,Upthrust,2023-05-19,11:00,Upthrust,Venta,balance,6.07,35.07,438.36,1
+atr,Upthrust,2023-05-22,11:00,Upthrust,Venta,balance,7.04,-29.5,-368.79,0
+atr,Spring,2023-05-23,10:00,Spring,Compra,balance,5.73,-24.29,-303.61,0
+atr,Ruptura,2023-05-24,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-05-25,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-05-30,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2023-06-01,10:30,Spring,Compra,balance,7.0,40.64,508.0,1
+atr,Ruptura,2023-06-02,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2023-06-06,13:00,Upthrust,Venta,balance,7.14,-29.93,-374.14,0
+atr,Spring,2023-06-07,10:30,Spring,Compra,balance,5.18,-22.07,-275.93,0
+atr,Spring,2023-06-08,10:00,Spring,Compra,balance,5.68,32.71,408.89,1
+atr,Upthrust,2023-06-09,12:30,Upthrust,Venta,balance,8.54,-35.5,-443.79,0
+atr,Upthrust,2023-06-12,12:30,Upthrust,Venta,balance,5.7,-24.15,-301.82,0
+atr,Ruptura,2023-06-13,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2023-06-14,10:30,Upthrust,Venta,balance,5.11,-21.79,-272.36,0
+atr,Spring,2023-06-16,11:30,Spring,Compra,balance,9.32,54.57,682.11,1
+atr,Spring,2023-06-23,10:00,Spring,Compra,balance,6.57,38.07,475.86,1
+atr,Upthrust,2023-06-26,11:00,Upthrust,Venta,balance,7.41,43.1,538.8,1
+atr,Ruptura,2023-06-29,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-07-10,11:00,Upthrust,Venta,balance,6.18,35.71,446.39,1
+atr,Ruptura,2023-07-11,12:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-07-12,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-07-14,12:30,Upthrust,Venta,balance,6.02,34.75,434.34,1
+atr,Upthrust,2023-07-25,11:00,Upthrust,Venta,balance,4.77,-20.43,-255.39,0
+atr,Ruptura,2023-07-27,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2023-07-31,10:00,Spring,Compra,balance,5.2,29.82,372.73,1
+atr,Spring,2023-08-01,10:30,Spring,Compra,balance,6.23,36.03,450.41,1
+atr,Ruptura,2023-08-02,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2023-08-03,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-08-04,10:30,Spring,Compra,balance,9.52,55.75,696.84,1
+atr,Upthrust,2023-08-07,10:00,Upthrust,Venta,balance,6.93,-29.07,-363.43,0
+atr,Upthrust,2023-08-10,11:30,Upthrust,Venta,balance,12.32,72.57,907.11,1
+atr,Spring,2023-08-11,10:00,Spring,Compra,balance,7.89,46.0,574.96,1
+atr,Spring,2023-08-14,10:00,Spring,Compra,balance,8.25,48.14,601.75,1
+atr,Spring,2023-08-15,11:30,Spring,Compra,balance,10.8,-44.57,-557.18,0
+atr,Upthrust,2023-08-16,10:30,Upthrust,Venta,balance,7.73,-32.29,-403.61,0
+atr,Spring,2023-08-17,10:00,Spring,Compra,balance,6.04,-25.5,-318.79,0
+atr,Ruptura,2023-08-18,12:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-08-21,10:30,Upthrust,Venta,balance,7.79,45.35,566.93,1
+atr,Ruptura,2023-08-22,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2023-08-24,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2023-08-25,10:30,Upthrust,Venta,balance,8.52,49.75,621.84,1
+atr,Upthrust,2023-08-28,12:30,Upthrust,Venta,balance,7.77,-32.43,-405.39,0
+atr,Spring,2023-08-30,10:30,Spring,Compra,balance,8.0,46.64,583.0,1
+atr,Upthrust,2023-08-31,11:30,Upthrust,Venta,balance,6.88,39.89,498.62,1
+atr,Spring,2023-09-01,10:00,Spring,Compra,balance,7.73,-32.29,-403.61,0
+atr,Spring,2023-09-05,11:00,Spring,Compra,balance,7.96,-31.36,-392.0,0
+atr,Ruptura,2023-09-06,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2023-09-11,11:30,Spring,Compra,balance,7.12,41.39,517.38,1
+atr,Upthrust,2023-09-14,10:30,Upthrust,Venta,balance,7.46,-31.22,-390.21,0
+atr,Spring,2023-09-18,10:00,Spring,Compra,balance,5.73,33.03,412.91,1
+atr,Ruptura,2023-09-21,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2023-09-22,11:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-09-25,10:00,Spring,Compra,balance,9.36,-38.79,-484.86,0
+atr,Upthrust,2023-09-29,10:00,Upthrust,Venta,balance,7.04,40.85,510.68,1
+atr,Spring,2023-10-02,11:30,Spring,Compra,balance,10.21,-42.22,-527.71,0
+atr,Spring,2023-10-03,10:00,Spring,Compra,balance,8.82,-36.65,-458.07,0
+atr,Upthrust,2023-10-04,10:00,Upthrust,Venta,balance,9.41,55.1,688.8,1
+atr,Spring,2023-10-05,10:00,Spring,Compra,balance,9.55,-39.57,-494.68,0
+atr,Upthrust,2023-10-06,11:00,Upthrust,Venta,balance,13.52,-55.43,-692.89,0
+atr,Spring,2023-10-11,10:30,Spring,Compra,balance,7.11,-29.79,-372.36,0
+atr,Ruptura,2023-10-12,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-10-13,10:30,Upthrust,Venta,balance,9.11,53.28,666.04,1
+atr,Spring,2023-10-17,10:30,Spring,Compra,balance,9.2,53.82,672.73,1
+atr,Spring,2023-10-18,10:00,Spring,Compra,balance,6.79,-28.5,-356.29,0
+atr,Ruptura,2023-10-19,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-10-23,10:00,Spring,Compra,balance,10.79,63.35,791.93,1
+atr,Upthrust,2023-10-24,11:30,Upthrust,Venta,balance,8.48,49.53,619.16,1
+atr,Ruptura,2023-10-26,11:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2023-10-30,11:00,Spring,Compra,balance,8.27,48.25,603.09,1
+atr,Spring,2023-10-31,10:30,Spring,Compra,balance,9.36,-38.79,-484.86,0
+atr,Ruptura,2023-11-02,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2023-11-08,10:30,Upthrust,Venta,balance,4.54,25.85,323.18,1
+atr,Spring,2023-11-09,10:00,Spring,Compra,balance,6.2,-26.15,-326.82,0
+atr,Upthrust,2023-11-10,10:30,Upthrust,Venta,balance,7.86,-32.79,-409.86,0
+atr,Upthrust,2023-11-13,11:00,Upthrust,Venta,balance,5.77,-24.43,-305.39,0
+atr,Ruptura,2023-11-15,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-11-16,10:30,Upthrust,Venta,balance,7.02,40.75,509.34,1
+atr,Upthrust,2023-11-22,10:00,Upthrust,Venta,balance,5.84,33.68,420.95,1
+atr,Spring,2023-11-23,10:00,Spring,Compra,balance,2.91,2.64,33.0,1
+atr,Spring,2023-11-24,10:00,Spring,Compra,balance,3.5,-15.36,-192.0,0
+atr,Spring,2023-11-27,10:00,Spring,Compra,balance,4.77,27.25,340.59,1
+atr,Ruptura,2023-11-29,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2023-11-30,10:00,Spring,Compra,balance,5.36,-22.79,-284.86,0
+atr,Ruptura,2023-12-01,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2023-12-04,13:00,Spring,Compra,balance,8.18,-34.07,-425.93,0
+atr,Ruptura,2023-12-05,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-4.36,-54.5,0
+atr,Ruptura,2023-12-06,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2023-12-13,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2023-12-14,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2023-12-21,10:00,Upthrust,Venta,balance,6.02,-25.43,-317.89,0
+atr,Upthrust,2023-12-27,10:30,Upthrust,Venta,balance,3.89,22.0,274.96,1
+atr,Spring,2023-12-29,10:00,Spring,Compra,balance,3.62,-15.86,-198.25,0
+atr,Spring,2024-01-02,10:00,Spring,Compra,balance,7.82,-32.65,-408.07,0
+atr,Spring,2024-01-04,10:00,Spring,Compra,balance,6.36,36.78,459.79,1
+atr,Spring,2024-01-09,11:30,Spring,Compra,balance,6.68,38.71,483.89,1
+atr,Spring,2024-01-11,10:00,Spring,Compra,balance,9.38,-38.86,-485.75,0
+atr,Upthrust,2024-01-12,10:30,Upthrust,Venta,balance,10.41,-11.36,-142.0,0
+atr,Ruptura,2024-01-16,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2024-01-17,12:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2024-01-19,12:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2024-01-22,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-01-23,10:30,Upthrust,Venta,balance,4.36,24.78,309.79,1
+atr,Ruptura,2024-01-24,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-01-25,12:30,Upthrust,Venta,balance,9.09,-37.72,-471.46,0
+atr,Upthrust,2024-01-26,12:30,Upthrust,Venta,balance,7.91,46.1,576.3,1
+atr,Upthrust,2024-01-29,10:30,Upthrust,Venta,balance,4.52,-19.43,-242.89,0
+atr,Spring,2024-01-30,10:30,Spring,Compra,balance,4.46,25.43,317.82,1
+atr,Ruptura,2024-01-31,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2024-02-01,10:00,Upthrust,Venta,balance,5.84,-24.72,-308.96,0
+atr,Ruptura,2024-02-02,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-02-06,11:00,Spring,Compra,balance,6.07,-25.65,-320.57,0
+atr,Ruptura,2024-02-09,13:00,Ruptura,Compra,desequilibrio arriba,12.0,25.64,320.5,1
+atr,Ruptura,2024-02-13,12:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2024-02-14,10:00,Upthrust,Venta,balance,6.88,-28.86,-360.75,0
+atr,Ruptura,2024-02-15,12:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-02-16,11:00,Spring,Compra,balance,8.5,49.64,620.5,1
+atr,Spring,2024-02-21,10:00,Spring,Compra,balance,5.73,33.03,412.91,1
+atr,Ruptura,2024-02-22,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2024-02-23,12:30,Upthrust,Venta,balance,7.54,-31.5,-393.79,0
+atr,Upthrust,2024-02-26,10:30,Upthrust,Venta,balance,4.91,28.1,351.3,1
+atr,Spring,2024-02-27,10:00,Spring,Compra,balance,5.32,-22.65,-283.07,0
+atr,Upthrust,2024-02-28,12:30,Upthrust,Venta,balance,6.59,-27.72,-346.46,0
+atr,Upthrust,2024-03-01,10:00,Upthrust,Venta,balance,6.75,-28.36,-354.5,0
+atr,Spring,2024-03-04,10:00,Spring,Compra,balance,3.57,-15.65,-195.57,0
+atr,Ruptura,2024-03-05,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2024-03-06,10:30,Upthrust,Venta,balance,6.77,-28.43,-355.39,0
+atr,Spring,2024-03-08,11:30,Spring,Compra,balance,12.16,-50.0,-625.04,0
+atr,Ruptura,2024-03-11,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2024-03-12,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2024-03-18,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2024-03-19,12:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2024-03-21,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-03-27,10:00,Upthrust,Venta,balance,4.71,26.93,336.57,1
+atr,Upthrust,2024-04-04,11:00,Upthrust,Venta,balance,5.68,-24.07,-300.93,0
+atr,Ruptura,2024-04-05,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2024-04-08,10:00,Upthrust,Venta,balance,9.39,-38.93,-486.64,0
+atr,Upthrust,2024-04-11,10:00,Upthrust,Venta,balance,11.34,66.68,833.45,1
+atr,Spring,2024-04-12,10:00,Spring,Compra,balance,9.77,-40.43,-505.39,0
+atr,Spring,2024-04-15,11:30,Spring,Compra,balance,11.07,-45.65,-570.57,0
+atr,Upthrust,2024-04-17,10:00,Upthrust,Venta,balance,8.73,51.03,637.91,1
+atr,Upthrust,2024-04-19,10:00,Upthrust,Venta,balance,11.34,66.68,833.45,1
+atr,Spring,2024-04-22,10:00,Spring,Compra,balance,7.93,-33.07,-413.43,0
+atr,Spring,2024-04-24,10:00,Spring,Compra,balance,7.12,-29.86,-373.25,0
+atr,Spring,2024-04-29,10:00,Spring,Compra,balance,5.46,31.43,392.82,1
+atr,Spring,2024-04-30,10:00,Spring,Compra,balance,6.7,-28.15,-351.82,0
+atr,Ruptura,2024-05-03,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-05-08,10:00,Spring,Compra,balance,5.8,33.46,418.27,1
+atr,Ruptura,2024-05-10,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-05-14,10:00,Upthrust,Venta,balance,5.66,-24.0,-300.04,0
+atr,Ruptura,2024-05-15,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-05-16,10:00,Spring,Compra,balance,3.89,-16.93,-211.64,0
+atr,Ruptura,2024-05-17,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-05-22,11:30,Upthrust,Venta,balance,3.75,21.14,264.25,1
+atr,Ruptura,2024-05-23,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-05-28,12:00,Spring,Compra,balance,6.55,-27.57,-344.68,0
+atr,Ruptura,2024-05-30,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-05-31,10:00,Upthrust,Venta,balance,8.91,52.1,651.3,1
+atr,Ruptura,2024-06-03,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-06-07,10:00,Spring,Compra,balance,9.36,54.78,684.79,1
+atr,Spring,2024-06-10,10:00,Spring,Compra,balance,5.7,32.82,410.23,1
+atr,Spring,2024-06-11,10:30,Spring,Compra,balance,6.91,40.1,501.3,1
+atr,Ruptura,2024-06-12,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-06-14,12:30,Upthrust,Venta,balance,10.54,-43.5,-543.79,0
+atr,Spring,2024-06-17,10:30,Spring,Compra,balance,5.55,31.96,399.52,1
+atr,Upthrust,2024-06-18,11:00,Upthrust,Venta,balance,6.29,-26.5,-331.29,0
+atr,Ruptura,2024-06-19,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-1.36,-17.0,0
+atr,Upthrust,2024-06-21,12:30,Upthrust,Venta,balance,9.39,55.0,687.46,1
+atr,Upthrust,2024-06-24,13:00,Upthrust,Venta,balance,9.25,54.14,676.75,1
+atr,Upthrust,2024-06-26,12:00,Upthrust,Venta,balance,8.07,47.07,588.36,1
+atr,Upthrust,2024-06-27,11:30,Upthrust,Venta,balance,7.07,-29.65,-370.57,0
+atr,Ruptura,2024-06-28,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-07-01,12:30,Spring,Compra,balance,10.38,-42.86,-535.75,0
+atr,Ruptura,2024-07-02,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2024-07-03,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2024-07-04,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-1.36,-17.0,0
+atr,Upthrust,2024-07-08,12:00,Upthrust,Venta,balance,4.34,24.68,308.45,1
+atr,Ruptura,2024-07-09,11:30,Ruptura,Venta,desequilibrio arriba,12.0,6.64,83.0,1
+atr,Upthrust,2024-07-10,10:30,Upthrust,Venta,balance,3.14,17.5,218.71,1
+atr,Upthrust,2024-07-16,10:30,Upthrust,Venta,balance,6.54,-27.5,-343.79,0
+atr,Spring,2024-07-17,10:00,Spring,Compra,balance,9.57,-39.65,-495.57,0
+atr,Upthrust,2024-07-18,10:30,Upthrust,Venta,balance,7.61,44.28,553.54,1
+atr,Upthrust,2024-07-19,10:00,Upthrust,Venta,balance,12.91,76.1,951.3,1
+atr,Upthrust,2024-07-22,10:00,Upthrust,Venta,balance,7.27,42.25,528.09,1
+atr,Upthrust,2024-07-23,11:00,Upthrust,Venta,balance,9.0,-37.36,-467.0,0
+atr,Ruptura,2024-07-24,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2024-07-25,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2024-07-26,11:00,Upthrust,Venta,balance,10.5,-43.36,-542.0,0
+atr,Ruptura,2024-07-29,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2024-07-31,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2024-08-01,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2024-08-02,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2024-08-05,12:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-08-06,11:30,Upthrust,Venta,balance,23.93,-97.07,-1213.43,0
+atr,Upthrust,2024-08-07,10:30,Upthrust,Venta,balance,14.75,-60.36,-754.5,0
+atr,Spring,2024-08-09,10:30,Spring,Compra,balance,14.07,83.07,1038.36,1
+atr,Spring,2024-08-12,10:30,Spring,Compra,balance,11.5,-47.36,-592.0,0
+atr,Ruptura,2024-08-13,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-08-14,10:30,Spring,Compra,balance,7.61,-31.79,-397.36,0
+atr,Ruptura,2024-08-15,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-08-16,10:00,Spring,Compra,balance,7.8,45.46,568.27,1
+atr,Spring,2024-08-21,11:00,Spring,Compra,balance,8.32,-34.65,-433.07,0
+atr,Spring,2024-08-22,10:30,Spring,Compra,balance,6.91,-29.0,-362.54,0
+atr,Upthrust,2024-08-23,12:30,Upthrust,Venta,balance,14.96,-61.22,-765.21,0
+atr,Upthrust,2024-08-30,10:30,Upthrust,Venta,balance,7.98,-33.29,-416.11,0
+atr,Ruptura,2024-09-02,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-4.36,-54.5,0
+atr,Ruptura,2024-09-04,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2024-09-06,10:00,Upthrust,Venta,balance,15.54,91.85,1148.18,1
+atr,Upthrust,2024-09-09,10:30,Upthrust,Venta,balance,8.91,52.1,651.3,1
+atr,Upthrust,2024-09-10,10:30,Upthrust,Venta,balance,10.27,60.25,753.09,1
+atr,Spring,2024-09-11,12:30,Spring,Compra,balance,18.0,106.64,1333.0,1
+atr,Ruptura,2024-09-17,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-09-18,13:00,Spring,Compra,balance,8.21,-34.22,-427.71,0
+atr,Ruptura,2024-09-19,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-09-20,13:00,Spring,Compra,balance,10.16,-42.0,-525.04,0
+atr,Upthrust,2024-09-23,11:30,Upthrust,Venta,balance,8.59,50.18,627.2,1
+atr,Spring,2024-09-24,11:30,Spring,Compra,balance,9.05,37.64,470.5,1
+atr,Spring,2024-09-25,12:30,Spring,Compra,balance,6.11,-25.79,-322.36,0
+atr,Ruptura,2024-09-26,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2024-09-27,12:00,Upthrust,Venta,balance,7.18,41.71,521.39,1
+atr,Upthrust,2024-09-30,11:00,Upthrust,Venta,balance,6.61,-27.79,-347.36,0
+atr,Ruptura,2024-10-01,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-10-02,10:00,Spring,Compra,balance,10.68,62.71,783.89,1
+atr,Spring,2024-10-03,11:30,Spring,Compra,balance,11.41,67.1,838.8,1
+atr,Ruptura,2024-10-04,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2024-10-10,10:30,Spring,Compra,balance,7.82,-32.65,-408.07,0
+atr,Spring,2024-10-18,10:00,Spring,Compra,balance,5.41,31.1,388.8,1
+atr,Upthrust,2024-10-21,10:00,Upthrust,Venta,balance,6.14,-25.93,-324.14,0
+atr,Upthrust,2024-10-22,11:30,Upthrust,Venta,balance,9.16,-38.0,-475.04,0
+atr,Ruptura,2024-10-29,11:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2024-10-30,10:00,Spring,Compra,balance,8.02,46.75,584.34,1
+atr,Ruptura,2024-10-31,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2024-11-04,10:00,Spring,Compra,balance,9.23,-38.29,-478.61,0
+atr,Ruptura,2024-11-11,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-11-12,10:30,Spring,Compra,balance,7.21,-30.22,-377.71,0
+atr,Upthrust,2024-11-13,10:00,Upthrust,Venta,balance,8.02,46.75,584.34,1
+atr,Ruptura,2024-11-15,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2024-11-18,10:00,Spring,Compra,balance,7.95,46.32,578.98,1
+atr,Spring,2024-11-19,10:00,Spring,Compra,balance,16.66,98.6,1232.55,1
+atr,Upthrust,2024-11-21,10:00,Upthrust,Venta,balance,15.11,89.28,1116.04,1
+atr,Upthrust,2024-11-22,10:30,Upthrust,Venta,balance,12.82,-52.65,-658.07,0
+atr,Ruptura,2024-11-25,12:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2024-11-26,10:00,Upthrust,Venta,balance,7.2,-30.15,-376.82,0
+atr,Ruptura,2024-11-29,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-12-03,13:00,Spring,Compra,balance,6.89,9.64,120.5,1
+atr,Ruptura,2024-12-04,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2024-12-06,13:00,Upthrust,Venta,balance,8.21,-34.22,-427.71,0
+atr,Spring,2024-12-09,10:00,Spring,Compra,balance,4.55,-19.57,-244.68,0
+atr,Upthrust,2024-12-10,11:00,Upthrust,Venta,balance,4.68,26.71,333.89,1
+atr,Ruptura,2024-12-12,12:00,Ruptura,Venta,desequilibrio abajo,12.0,45.64,570.5,1
+atr,Ruptura,2024-12-17,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2024-12-18,10:00,Spring,Compra,balance,5.7,32.82,410.23,1
+atr,Ruptura,2024-12-19,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2024-12-20,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2024-12-23,12:00,Spring,Compra,balance,15.38,90.89,1136.12,1
+atr,Ruptura,2024-12-26,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2024-12-30,12:00,Spring,Compra,balance,16.21,95.93,1199.07,1
+atr,Spring,2024-12-31,10:30,Spring,Compra,balance,10.3,-42.57,-532.18,0
+atr,Spring,2025-01-02,11:30,Spring,Compra,balance,18.32,-74.65,-933.07,0
+atr,Ruptura,2025-01-06,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2025-01-08,11:00,Spring,Compra,balance,16.64,-67.93,-849.14,0
+atr,Ruptura,2025-01-10,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-01-13,11:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-01-14,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-01-15,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2025-01-16,11:00,Spring,Compra,balance,11.27,-46.43,-580.39,0
+atr,Ruptura,2025-01-17,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-32.36,-404.5,0
+atr,Upthrust,2025-01-21,10:00,Upthrust,Venta,balance,9.05,52.96,662.02,1
+atr,Ruptura,2025-01-22,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-0.36,-4.5,0
+atr,Ruptura,2025-01-23,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2025-01-24,10:30,Upthrust,Venta,balance,6.04,-25.5,-318.79,0
+atr,Ruptura,2025-01-27,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-01-28,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-01-31,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-02-05,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-02-06,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2025-02-10,10:00,Upthrust,Venta,balance,5.91,-25.0,-312.54,0
+atr,Ruptura,2025-02-11,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-02-14,12:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2025-02-17,10:30,Spring,Compra,balance,3.18,17.71,221.39,1
+atr,Spring,2025-02-19,11:30,Spring,Compra,balance,7.07,41.07,513.36,1
+atr,Ruptura,2025-02-28,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-03-04,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2025-03-05,12:30,Spring,Compra,balance,25.55,151.96,1899.52,1
+atr,Upthrust,2025-03-06,11:00,Upthrust,Venta,balance,19.75,117.14,1464.25,1
+atr,Spring,2025-03-07,10:00,Spring,Compra,balance,17.52,-71.43,-892.89,0
+atr,Spring,2025-03-12,10:00,Spring,Compra,balance,18.04,-73.5,-918.79,0
+atr,Spring,2025-03-13,10:30,Spring,Compra,balance,19.54,-79.5,-993.79,0
+atr,Spring,2025-03-20,10:00,Spring,Compra,balance,15.95,94.32,1178.98,1
+atr,Spring,2025-03-21,10:00,Spring,Compra,balance,13.38,-54.86,-685.75,0
+atr,Ruptura,2025-03-24,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2025-03-25,10:00,Upthrust,Venta,balance,7.61,-31.79,-397.36,0
+atr,Ruptura,2025-03-28,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-03-31,11:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2025-04-01,10:00,Spring,Compra,balance,14.02,-57.43,-717.89,0
+atr,Spring,2025-04-02,10:00,Spring,Compra,balance,14.39,85.0,1062.46,1
+atr,Ruptura,2025-04-03,10:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-04-04,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-04-07,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2025-04-08,11:30,Upthrust,Venta,balance,36.16,-146.0,-1825.04,0
+atr,Upthrust,2025-04-09,11:00,Upthrust,Venta,balance,61.23,-246.29,-3078.61,0
+atr,Ruptura,2025-04-14,12:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-04-16,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-04-21,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-04-23,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2025-04-25,11:00,Spring,Compra,balance,21.82,129.57,1619.61,1
+atr,Upthrust,2025-04-28,10:00,Upthrust,Venta,balance,11.79,-48.5,-606.29,0
+atr,Spring,2025-04-29,10:00,Spring,Compra,balance,14.77,87.25,1090.59,1
+atr,Spring,2025-04-30,11:30,Spring,Compra,balance,22.66,134.6,1682.55,1
+atr,Upthrust,2025-05-02,10:00,Upthrust,Venta,balance,14.88,-60.86,-760.75,0
+atr,Ruptura,2025-05-05,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-05-06,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2025-05-07,10:00,Spring,Compra,balance,10.43,-43.07,-538.43,0
+atr,Ruptura,2025-05-08,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-05-12,10:30,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2025-05-14,10:00,Upthrust,Venta,balance,10.23,60.03,750.41,1
+atr,Ruptura,2025-05-15,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2025-05-16,10:00,Spring,Compra,balance,7.75,-32.36,-404.5,0
+atr,Ruptura,2025-05-19,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2025-05-20,11:00,Spring,Compra,balance,8.5,-35.36,-442.0,0
+atr,Ruptura,2025-05-21,11:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-05-22,11:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-05-27,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2025-06-04,12:00,Upthrust,Venta,balance,9.88,-40.86,-510.75,0
+atr,Spring,2025-06-05,10:30,Spring,Compra,balance,13.29,-54.5,-681.29,0
+atr,Upthrust,2025-06-06,11:30,Upthrust,Venta,balance,12.54,-51.5,-643.79,0
+atr,Spring,2025-06-09,10:00,Spring,Compra,balance,6.48,37.53,469.16,1
+atr,Upthrust,2025-06-10,10:00,Upthrust,Venta,balance,7.61,-31.79,-397.36,0
+atr,Upthrust,2025-06-11,12:00,Upthrust,Venta,balance,13.23,78.03,975.41,1
+atr,Ruptura,2025-06-12,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-06-13,11:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-06-17,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-06-19,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-1.36,-17.0,0
+atr,Upthrust,2025-06-20,10:30,Upthrust,Venta,balance,12.73,75.03,937.91,1
+atr,Upthrust,2025-06-23,12:00,Upthrust,Venta,balance,12.91,76.1,951.3,1
+atr,Ruptura,2025-06-24,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2025-06-25,10:00,Upthrust,Venta,balance,5.45,31.32,391.48,1
+atr,Ruptura,2025-06-26,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-06-30,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2025-07-01,10:30,Upthrust,Venta,balance,7.48,43.53,544.16,1
+atr,Spring,2025-07-02,10:00,Spring,Compra,balance,7.41,43.1,538.8,1
+atr,Ruptura,2025-07-07,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2025-07-08,12:00,Spring,Compra,balance,8.88,-36.86,-460.75,0
+atr,Ruptura,2025-07-11,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2025-07-16,11:30,Spring,Compra,balance,10.96,-45.22,-565.21,0
+atr,Ruptura,2025-07-21,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-07-22,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-07-23,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2025-07-29,10:00,Spring,Compra,balance,4.95,-21.15,-264.32,0
+atr,Spring,2025-07-30,10:00,Spring,Compra,balance,5.61,32.28,403.54,1
+atr,Ruptura,2025-08-01,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-08-04,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-08-05,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2025-08-06,10:00,Spring,Compra,balance,8.23,48.03,600.41,1
+atr,Ruptura,2025-08-07,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2025-08-11,10:00,Spring,Compra,balance,5.84,-24.72,-308.96,0
+atr,Upthrust,2025-08-12,10:00,Upthrust,Venta,balance,10.2,-42.15,-526.82,0
+atr,Upthrust,2025-08-13,10:30,Upthrust,Venta,balance,6.54,37.85,473.18,1
+atr,Spring,2025-08-14,10:00,Spring,Compra,balance,8.07,47.07,588.36,1
+atr,Spring,2025-08-18,13:00,Spring,Compra,balance,7.3,42.46,530.77,1
+atr,Upthrust,2025-08-19,10:30,Upthrust,Venta,balance,6.2,35.82,447.73,1
+atr,Spring,2025-08-25,10:00,Spring,Compra,balance,5.0,-21.36,-267.0,0
+atr,Ruptura,2025-08-26,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-08-27,10:30,Ruptura,Compra,desequilibrio arriba,12.0,38.64,483.0,1
+atr,Spring,2025-08-28,11:00,Spring,Compra,balance,8.14,47.5,593.71,1
+atr,Ruptura,2025-09-02,11:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2025-09-03,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-09-04,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-09-05,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-09-08,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2025-09-09,13:00,Spring,Compra,balance,7.7,44.82,560.23,1
+atr,Upthrust,2025-09-12,11:30,Upthrust,Venta,balance,5.0,-21.36,-267.0,0
+atr,Ruptura,2025-09-16,10:00,Ruptura,Venta,desequilibrio arriba,12.0,10.64,133.0,1
+atr,Ruptura,2025-09-18,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2025-09-19,10:00,Upthrust,Venta,balance,6.48,37.53,469.16,1
+atr,Spring,2025-09-25,10:30,Spring,Compra,balance,12.32,-50.65,-633.07,0
+atr,Upthrust,2025-09-26,10:30,Upthrust,Venta,balance,12.98,-53.29,-666.11,0
+atr,Ruptura,2025-09-29,11:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2025-09-30,10:30,Upthrust,Venta,balance,7.59,44.18,552.2,1
+atr,Upthrust,2025-10-01,10:00,Upthrust,Venta,balance,9.18,-38.07,-475.93,0
+atr,Spring,2025-10-02,10:00,Spring,Compra,balance,5.79,-24.5,-306.29,0
+atr,Ruptura,2025-10-03,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2025-10-06,13:00,Upthrust,Venta,balance,7.89,-32.93,-411.64,0
+atr,Upthrust,2025-10-07,10:30,Upthrust,Venta,balance,5.73,33.03,412.91,1
+atr,Ruptura,2025-10-14,10:30,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2025-10-15,11:30,Upthrust,Venta,balance,11.18,65.71,821.39,1
+atr,Spring,2025-10-16,10:30,Spring,Compra,balance,10.8,63.46,793.27,1
+atr,Upthrust,2025-10-17,10:00,Upthrust,Venta,balance,22.7,-92.15,-1151.82,0
+atr,Spring,2025-10-22,10:00,Spring,Compra,balance,7.82,-32.65,-408.07,0
+atr,Ruptura,2025-10-27,11:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2025-10-28,10:00,Upthrust,Venta,balance,6.27,-26.43,-330.39,0
+atr,Ruptura,2025-10-29,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2025-10-30,10:00,Spring,Compra,balance,15.16,-62.0,-775.04,0
+atr,Spring,2025-10-31,11:00,Spring,Compra,balance,10.46,-43.22,-540.21,0
+atr,Spring,2025-11-03,13:00,Spring,Compra,balance,14.41,-32.36,-404.5,0
+atr,Ruptura,2025-11-04,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-11-10,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-11-12,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-11-14,11:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2025-11-18,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2025-11-19,11:30,Upthrust,Venta,balance,16.86,99.78,1247.29,1
+atr,Spring,2025-11-21,10:30,Spring,Compra,balance,26.48,157.53,1969.16,1
+atr,Ruptura,2025-11-26,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2025-11-27,10:00,Spring,Compra,balance,4.46,0.64,8.0,1
+atr,Upthrust,2025-12-01,10:30,Upthrust,Venta,balance,10.73,-44.29,-553.61,0
+atr,Upthrust,2025-12-02,10:00,Upthrust,Venta,balance,7.71,-32.22,-402.71,0
+atr,Spring,2025-12-03,10:00,Spring,Compra,balance,9.84,57.68,720.95,1
+atr,Ruptura,2025-12-05,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2025-12-10,10:30,Upthrust,Venta,balance,9.62,56.39,704.88,1
+atr,Ruptura,2025-12-15,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2025-12-26,12:00,Ruptura,Venta,desequilibrio arriba,12.0,-13.36,-167.0,0
+atr,Ruptura,2025-12-31,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2026-01-07,10:30,Spring,Compra,balance,5.79,-24.5,-306.29,0
+atr,Ruptura,2026-01-08,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-01-12,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2026-01-15,12:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-01-20,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2026-01-21,12:00,Upthrust,Venta,balance,19.52,-79.43,-992.89,0
+atr,Ruptura,2026-01-22,12:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-01-27,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-15.36,-192.0,0
+atr,Ruptura,2026-01-28,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2026-01-30,10:00,Upthrust,Venta,balance,15.98,-65.29,-816.11,0
+atr,Upthrust,2026-02-09,10:30,Upthrust,Venta,balance,13.39,-54.93,-686.64,0
+atr,Upthrust,2026-02-11,10:00,Upthrust,Venta,balance,12.36,72.78,909.79,1
+atr,Spring,2026-02-16,10:00,Spring,Compra,balance,8.14,-33.93,-424.14,0
+atr,Spring,2026-02-17,11:00,Spring,Compra,balance,18.75,111.14,1389.25,1
+atr,Spring,2026-02-20,10:00,Spring,Compra,balance,13.82,81.57,1019.61,1
+atr,Spring,2026-02-24,10:00,Spring,Compra,balance,13.82,81.57,1019.61,1
+atr,Spring,2026-02-27,10:30,Spring,Compra,balance,15.29,53.64,670.5,1
+atr,Ruptura,2026-03-02,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2026-03-03,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-03-09,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-03-10,11:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2026-03-11,10:00,Upthrust,Venta,balance,17.89,-72.93,-911.64,0
+atr,Ruptura,2026-03-12,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2026-03-18,10:00,Spring,Compra,balance,13.59,-55.72,-696.46,0
+atr,Ruptura,2026-03-19,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2026-03-23,12:00,Upthrust,Venta,balance,52.46,12.64,158.0,1
+atr,Spring,2026-03-24,10:00,Spring,Compra,balance,21.3,126.46,1580.77,1
+atr,Ruptura,2026-03-25,12:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-03-26,12:30,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Ruptura,2026-03-27,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2026-03-31,11:00,Upthrust,Venta,balance,21.11,-85.79,-1072.36,0
+atr,Upthrust,2026-04-01,10:00,Upthrust,Venta,balance,19.25,-78.36,-979.5,0
+atr,Ruptura,2026-04-02,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2026-04-06,11:00,Upthrust,Venta,balance,14.38,-58.86,-735.75,0
+atr,Spring,2026-04-07,12:30,Spring,Compra,balance,24.2,-98.15,-1226.82,0
+atr,Ruptura,2026-04-08,11:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2026-04-10,12:00,Spring,Compra,balance,12.91,-5.36,-67.0,0
+atr,Ruptura,2026-04-14,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2026-04-16,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-04-17,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2026-04-20,11:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-04-21,11:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2026-04-24,10:00,Spring,Compra,balance,13.3,78.46,980.77,1
+atr,Upthrust,2026-04-27,11:00,Upthrust,Venta,balance,7.59,44.18,552.2,1
+atr,Spring,2026-04-28,11:00,Spring,Compra,balance,14.0,54.64,683.0,1
+atr,Spring,2026-04-29,10:30,Spring,Compra,balance,10.55,-43.57,-544.68,0
+atr,Ruptura,2026-04-30,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Upthrust,2026-05-04,10:30,Upthrust,Venta,balance,14.3,84.46,1055.77,1
+atr,Ruptura,2026-05-05,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2026-05-06,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2026-05-07,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-05-12,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-05-13,10:00,Ruptura,Venta,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2026-05-19,10:00,Spring,Compra,balance,16.27,-66.43,-830.39,0
+atr,Upthrust,2026-05-21,10:30,Upthrust,Venta,balance,18.18,-74.07,-925.93,0
+atr,Ruptura,2026-05-26,10:30,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2026-05-27,10:00,Spring,Compra,balance,9.77,-40.43,-505.39,0
+atr,Spring,2026-06-01,12:30,Spring,Compra,balance,11.18,65.71,821.39,1
+atr,Upthrust,2026-06-02,10:30,Upthrust,Venta,balance,7.14,-29.93,-374.14,0
+atr,Ruptura,2026-06-04,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2026-06-08,10:00,Upthrust,Venta,balance,17.36,-70.79,-884.86,0
+atr,Spring,2026-06-09,10:30,Spring,Compra,balance,15.75,-64.36,-804.5,0
+atr,Upthrust,2026-06-10,10:00,Upthrust,Venta,balance,22.75,-92.36,-1154.5,0
+atr,Upthrust,2026-06-11,10:30,Upthrust,Venta,balance,18.3,108.46,1355.77,1
+atr,Ruptura,2026-06-15,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2026-06-18,10:00,Spring,Compra,balance,15.34,90.68,1133.45,1
+atr,Spring,2026-06-22,11:00,Spring,Compra,balance,14.75,-60.36,-754.5,0
+atr,Ruptura,2026-06-23,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2026-06-24,13:00,Upthrust,Venta,balance,19.73,117.03,1462.91,1
+atr,Spring,2026-06-29,10:30,Spring,Compra,balance,16.27,96.25,1203.09,1
+atr,Upthrust,2026-07-02,10:30,Upthrust,Venta,balance,14.93,88.21,1102.64,1
+atr,Upthrust,2026-07-03,11:30,Upthrust,Venta,balance,5.71,-8.36,-104.5,0
+atr,Ruptura,2026-07-06,10:30,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2026-07-09,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2026-07-13,11:00,Upthrust,Venta,balance,11.86,69.78,872.29,1
+atr,Upthrust,2026-07-14,10:30,Upthrust,Venta,balance,17.23,-70.29,-878.61,0
+atr,Ruptura,2026-07-15,12:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2026-07-16,10:00,Spring,Compra,balance,11.54,67.85,848.18,1
+atr,Ruptura,2026-07-17,10:30,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2026-07-20,11:30,Spring,Compra,balance,14.59,-59.72,-746.46,0
+atr,Ruptura,2026-07-27,10:00,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2026-07-28,10:30,Spring,Compra,balance,14.12,83.39,1042.38,1
+atr,Upthrust,2026-08-05,10:30,Upthrust,Venta,balance,9.39,55.0,687.46,1
+atr,Upthrust,2026-08-07,11:00,Upthrust,Venta,balance,12.64,74.5,931.21,1
+atr,Spring,2026-08-10,10:00,Spring,Compra,balance,6.71,38.93,486.57,1
+atr,Spring,2026-08-11,10:00,Spring,Compra,balance,8.12,-33.86,-423.25,0
+atr,Upthrust,2026-08-12,10:00,Upthrust,Venta,balance,10.04,-41.5,-518.79,0
+atr,Spring,2026-08-14,10:00,Spring,Compra,balance,4.43,-19.07,-238.43,0
+atr,Ruptura,2026-08-18,11:00,Ruptura,Venta,desequilibrio abajo,12.0,15.64,195.5,1
+atr,Upthrust,2026-08-19,13:00,Upthrust,Venta,balance,14.39,28.64,358.0,1
+atr,Spring,2026-08-20,10:30,Spring,Compra,balance,12.23,72.03,900.41,1
+atr,Spring,2026-08-21,10:00,Spring,Compra,balance,8.52,49.75,621.84,1
+atr,Spring,2026-08-24,11:00,Spring,Compra,balance,10.91,-45.0,-562.54,0
+atr,Ruptura,2026-08-25,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2026-08-27,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Upthrust,2026-08-28,10:00,Upthrust,Venta,balance,6.66,-28.0,-350.04,0
+atr,Ruptura,2026-08-31,10:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2026-09-01,10:00,Spring,Compra,balance,11.3,66.46,830.77,1
+atr,Spring,2026-09-04,10:00,Spring,Compra,balance,8.11,-33.79,-422.36,0
+atr,Spring,2026-09-08,11:30,Spring,Compra,balance,12.16,-50.0,-625.04,0
+atr,Spring,2026-09-09,10:00,Spring,Compra,balance,10.73,-44.29,-553.61,0
+atr,Ruptura,2026-09-11,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-09-14,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-09-16,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Spring,2026-09-18,11:00,Spring,Compra,balance,10.43,-43.07,-538.43,0
+atr,Ruptura,2026-09-21,10:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Spring,2026-09-22,13:00,Spring,Compra,balance,9.02,52.75,659.34,1
+atr,Ruptura,2026-09-24,10:00,Ruptura,Compra,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2026-09-25,10:00,Spring,Compra,balance,10.04,-41.5,-518.79,0
+atr,Ruptura,2026-09-28,11:00,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-09-30,10:00,Ruptura,Compra,desequilibrio arriba,12.0,-49.36,-617.0,0
+atr,Ruptura,2026-10-01,10:00,Ruptura,Venta,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Upthrust,2026-10-02,11:30,Upthrust,Venta,balance,17.39,-27.36,-342.0,0
+atr,Upthrust,2026-10-08,10:00,Upthrust,Venta,balance,10.93,-45.07,-563.43,0
+atr,Upthrust,2026-10-09,11:00,Upthrust,Venta,balance,9.39,-38.93,-486.64,0
+atr,Spring,2026-10-13,11:00,Spring,Compra,balance,7.77,-32.43,-405.39,0
+atr,Spring,2026-10-19,10:00,Spring,Compra,balance,9.71,56.93,711.57,1
+atr,Ruptura,2026-10-22,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Spring,2026-10-23,11:00,Spring,Compra,balance,15.71,-64.22,-802.71,0
+atr,Spring,2026-10-27,10:30,Spring,Compra,balance,13.46,79.43,992.82,1
+atr,Upthrust,2026-10-28,10:30,Upthrust,Venta,balance,9.73,-40.29,-503.61,0
+atr,Spring,2026-10-29,10:30,Spring,Compra,balance,14.29,-58.5,-731.29,0
+atr,Ruptura,2026-10-30,10:30,Ruptura,Venta,desequilibrio abajo,12.0,-49.36,-617.0,0
+atr,Upthrust,2026-11-02,11:30,Upthrust,Venta,balance,14.3,84.46,1055.77,1
+atr,Ruptura,2026-11-03,10:00,Ruptura,Compra,desequilibrio abajo,12.0,58.64,733.0,1
+atr,Spring,2026-11-10,10:00,Spring,Compra,balance,19.41,-79.0,-987.54,0
+atr,Ruptura,2026-11-11,11:00,Ruptura,Compra,desequilibrio arriba,12.0,58.64,733.0,1
+atr,Ruptura,2026-11-19,10:30,Ruptura,Venta,desequilibrio arriba,12.0,58.64,733.0,1
 contexto,Ruptura,2017-12-05,10:00,Ruptura,Venta,desequilibrio abajo,12.0,32.64,408.0,1
 contexto,Upthrust,2017-12-07,10:30,Upthrust,Venta,balance,1.25,-6.36,-79.5,0
 contexto,Ruptura,2017-12-08,11:00,Ruptura,Compra,desequilibrio arriba,12.0,5.64,70.5,1
