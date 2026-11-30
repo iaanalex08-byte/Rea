@@ -1,0 +1,17 @@
+rasgo,valor,ops,gana%,PF,PF_18_22,PF_23_26,ticks_op,real
+Contexto OV,a favor,182,57.7,1.33,1.15,1.6,4.77,False
+Contexto OV,balance,291,60.8,1.62,1.86,1.42,8.1,False
+Contexto OV,en contra,34,58.8,1.49,1.61,1.18,5.74,False
+Entrada vs área OV,fuera a favor,373,59.2,1.52,1.48,1.55,6.99,False
+Entrada vs área OV,dentro,123,61.0,1.5,1.8,1.21,6.63,False
+Entrada vs área OV,fuera en contra,11,54.5,0.99,0.9,inf,-0.13,False
+Tendencia del OV,lateral,236,58.9,1.46,1.33,1.61,6.15,False
+Tendencia del OV,a favor,232,61.2,1.59,1.78,1.4,8.02,False
+Tendencia del OV,en contra,39,53.8,1.19,1.2,1.19,2.78,False
+Extremo OV roto antes de las 10:12,a favor,324,60.8,1.57,1.59,1.55,7.65,False
+Extremo OV roto antes de las 10:12,en contra,46,50.0,0.95,0.74,1.24,-0.91,False
+Extremo OV roto antes de las 10:12,ninguno,132,59.8,1.57,1.82,1.34,7.19,False
+Extremo OV roto antes de las 10:12,los dos,5,60.0,1.49,0.89,2.09,7.14,False
+Hora del extremo OV a favor,Londres,188,60.6,1.52,1.32,1.77,6.88,False
+Hora del extremo OV a favor,Pre-apertura,217,57.6,1.36,1.64,1.16,5.35,False
+Hora del extremo OV a favor,Asia,102,61.8,1.85,1.69,2.19,9.47,False
