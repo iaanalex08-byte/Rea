@@ -1,0 +1,32 @@
+rasgo,valor,ops,gana%,PF,PF_18_22,PF_23_26,ticks_op,real
+Contexto OV,a favor,443,49.0,1.09,1.11,1.08,1.56,False
+Contexto OV,balance,1462,49.9,1.11,1.14,1.08,1.93,False
+Contexto OV,en contra,402,46.8,0.97,0.76,1.41,-0.54,False
+Entrada vs área OV,dentro,865,50.3,1.11,1.09,1.13,1.86,False
+Entrada vs área OV,fuera a favor,1262,48.7,1.09,1.04,1.15,1.51,False
+Entrada vs área OV,fuera en contra,180,47.2,0.94,0.86,0.99,-1.19,False
+Tendencia del OV,a favor,637,49.8,1.06,1.08,1.03,1.02,False
+Tendencia del OV,en contra,571,47.6,1.04,0.91,1.22,0.79,False
+Tendencia del OV,lateral,1099,49.6,1.12,1.1,1.14,2.0,False
+Extremo OV roto antes de las 10:12,a favor,1016,49.6,1.14,1.15,1.13,2.36,False
+Extremo OV roto antes de las 10:12,en contra,483,48.2,1.08,1.0,1.15,1.36,False
+Extremo OV roto antes de las 10:12,los dos,75,44.0,0.88,0.39,1.15,-2.41,False
+Extremo OV roto antes de las 10:12,ninguno,733,49.7,1.03,1.0,1.09,0.58,False
+Hora del extremo OV a favor,Asia,951,48.9,1.06,1.05,1.08,1.12,False
+Hora del extremo OV a favor,Londres,720,51.2,1.21,1.08,1.4,3.38,False
+Hora del extremo OV a favor,Pre-apertura,636,47.2,0.98,1.0,0.97,-0.31,False
+Entrada vs área de ayer,dentro,740,48.5,1.03,1.0,1.07,0.52,False
+Entrada vs área de ayer,fuera a favor,1067,49.3,1.12,1.14,1.09,1.97,False
+Entrada vs área de ayer,fuera en contra,500,49.8,1.1,0.95,1.32,1.62,False
+Entrada vs POC de ayer,a favor,1464,48.8,1.08,1.08,1.08,1.42,False
+Entrada vs POC de ayer,en contra,843,49.8,1.08,0.99,1.23,1.45,False
+Modelo B · filtro A,no,713,48.5,1.04,0.96,1.14,0.65,False
+Modelo B · filtro A,sí,1594,49.4,1.1,1.09,1.12,1.78,False
+Modelo B · filtro C,no,773,47.2,1.01,0.85,1.28,0.16,False
+Modelo B · filtro C,sí,1534,50.1,1.12,1.17,1.07,2.07,False
+Modelo B · sin BOS en contra,no,472,43.6,0.86,0.89,0.83,-2.76,False
+Modelo B · sin BOS en contra,sí,1835,50.6,1.15,1.1,1.22,2.51,False
+Modelo B · VWAP a favor,no,189,52.4,1.16,1.08,1.24,2.62,False
+Modelo B · VWAP a favor,sí,2118,48.9,1.08,1.05,1.12,1.32,False
+Modelo B · gap no en contra,no,752,48.8,1.08,0.99,1.17,1.38,False
+Modelo B · gap no en contra,sí,1555,49.3,1.09,1.08,1.1,1.45,False
