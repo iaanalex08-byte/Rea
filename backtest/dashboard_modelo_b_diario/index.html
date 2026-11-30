@@ -36,6 +36,18 @@
 .w8 tr.sel td { font-weight: var(--cds-font-weight-medium); }
 .w8 details summary { cursor: pointer; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
 .w8 details p { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); max-width: 72ch; line-height: 1.5; }
+.w8-spec { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--cds-gap-md); }
+.w8-spec div { display: flex; flex-direction: column; gap: 2px; }
+.w8-spec b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-heading); font-variant-numeric: tabular-nums; }
+.w8-cal { overflow-x: auto; }
+.w8-cal table { min-width: 720px; table-layout: fixed; }
+.w8-cal th, .w8-cal td { text-align: center; padding: 4px 2px; }
+.w8-cal th:first-child, .w8-cal td:first-child { text-align: left; width: 52px; }
+.w8-cal td.c { border-radius: 4px; border-bottom: 2px solid var(--color-bg); font-size: var(--cds-font-size-caption); line-height: 1.3; }
+.w8-cal td.c span { display: block; color: var(--color-fg-muted); }
+.w8-cal td.tot { font-weight: var(--cds-font-weight-medium); width: 84px; }
+.w8-legend { display: flex; gap: var(--cds-gap-md); flex-wrap: wrap; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); align-items: center; }
+.w8-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -2px; margin-right: 4px; }
 @media (max-width: 480px) { .w8-tile.hero { grid-column: span 1; } }
 </style>
 
@@ -81,6 +93,48 @@
     <h2>Curva de capital con 1 ES</h2>
     <p class="w8-note">Saldo acumulado después de costos, operación por operación.</p>
     <div class="w8-chart" data-draw="ch-curva" data-source="curva"></div>
+  </section>
+
+  <section class="w8-sec" id="esperanza">
+    <h2>Esperanza matemática, R:R y salidas</h2>
+    <div class="w8-tiles">
+      <div class="w8-tile"><span class="w8-lbl">Esperanza por operación</span><span class="w8-num" data-draw="k-esp" data-source="resumen" data-field="esperanza_usd" data-row="0">—</span><span class="w8-sub"><span data-draw="k-espt" data-source="resumen" data-field="esperanza_ticks" data-row="0">—</span> ticks con 1 ES</span></div>
+      <div class="w8-tile"><span class="w8-lbl">Esperanza en R</span><span class="w8-num" data-draw="k-espr" data-source="resumen" data-field="esperanza_r" data-row="0">—</span><span class="w8-sub">del riesgo de 45 ticks</span></div>
+      <div class="w8-tile"><span class="w8-lbl">R:R real</span><span class="w8-num" data-draw="k-rr" data-source="resumen" data-field="rr" data-row="0">—</span><span class="w8-sub">ganancia media / pérdida media</span></div>
+      <div class="w8-tile"><span class="w8-lbl">Esperanza con 1 MES</span><span class="w8-num" data-draw="k-espm" data-source="resumen" data-field="esperanza_mes" data-row="0">—</span><span class="w8-sub">con 1 tick y $2.49 de costo</span></div>
+    </div>
+    <div class="w8-tile">
+      <span class="w8-lbl">Stop y objetivos (por contrato ES)</span>
+      <div class="w8-spec" id="bracket">
+        <div><span class="w8-sub">Stop loss</span><b data-draw="sp-sl">—</b></div>
+        <div><span class="w8-sub">TP1, mitad del contrato</span><b data-draw="sp-tp1">—</b></div>
+        <div><span class="w8-sub">TP2, otra mitad</span><b data-draw="sp-tp2">—</b></div>
+        <div><span class="w8-sub">R:R nominal</span><b data-draw="sp-rr">—</b></div>
+      </div>
+    </div>
+    <div class="w8-tw">
+      <table data-source="salidas" data-row-key="salida">
+        <thead><tr><th data-field="salida">Cómo terminó</th><th data-field="ticks">Ticks por contrato</th><th data-field="veces">Veces</th><th data-field="pct">% de las operaciones</th></tr></thead>
+        <tbody data-draw="tb-sal"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="w8-sec" id="calendario">
+    <h2>Calendario de días ganados y perdidos</h2>
+    <p class="w8-note">Cada celda es un mes: días ganados-perdidos y neto con 1 ES. Verde gana, rojo pierde; más intenso, más dinero.</p>
+    <div class="w8-legend"><span><i style="background: color-mix(in srgb, var(--color-ok) 70%, transparent)"></i>mes con ganancia</span><span><i style="background: color-mix(in srgb, var(--color-bad) 70%, transparent)"></i>mes con pérdida</span></div>
+    <div class="w8-cal w8-chart" data-draw="cal" data-source="calendario" style="min-height: 0"></div>
+  </section>
+
+  <section class="w8-sec" id="semana">
+    <h2>Por día de la semana</h2>
+    <div class="w8-tw">
+      <table data-source="dias_semana" data-row-key="dia">
+        <thead><tr><th data-field="dia">Día</th><th data-field="ops">Operaciones</th><th data-field="ganados">Ganados</th><th data-field="perdidos">Perdidos</th><th data-field="winrate">Winrate %</th><th data-field="pf">Profit factor</th><th data-field="neto">Neto 1 ES</th></tr></thead>
+        <tbody data-draw="tb-sem"></tbody>
+      </table>
+    </div>
   </section>
 
   <section class="w8-sec" id="tabla-anual">
@@ -147,6 +201,9 @@ window.W8 = {
   pf(rs) { const g = d3.sum(rs, (r) => (r.t > 0 ? r.t : 0)), p = -d3.sum(rs, (r) => (r.t < 0 ? r.t : 0)); return p ? Math.round((g / p) * 100) / 100 : null; },
   eq(rs) { const gs = rs.filter((r) => r.t > 0), ps = rs.filter((r) => r.t <= 0); if (!gs.length || !ps.length) return null; const a = d3.mean(gs, (r) => r.t), b = -d3.mean(ps, (r) => r.t); return Math.round(1000 * b / (a + b)) / 10; },
   usd: d3.format('$,.0f'),
+  SL: 45, TP1: 30, TP2: 60,
+  MESES: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
+  DIAS: ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes'],
   tip(el) {
     let t = el.querySelector('.w8-tip');
     if (!t) { t = document.createElement('div'); t.className = 'w8-tip'; t.hidden = true; el.appendChild(t); }
@@ -179,6 +236,10 @@ dash.calc('resumen', {
       racha_ganadora: s.bw, racha_perdedora: s.bl, usd_peor_racha: Math.round(s.worstU),
       pf: window.W8.pf(rs), neto: Math.round(d3.sum(rs, (r) => r.u)), caida: Math.round(dd),
       ganancia_media: Math.round(d3.mean(gs, (r) => r.u)), perdida_media: ps.length ? Math.round(d3.mean(ps, (r) => r.u)) : 0,
+      esperanza_usd: Math.round(100 * d3.mean(rs, (r) => r.u)) / 100, esperanza_ticks: Math.round(100 * d3.mean(rs, (r) => r.t)) / 100,
+      esperanza_r: Math.round(1000 * d3.mean(rs, (r) => r.t) / window.W8.SL) / 1000,
+      rr: ps.length ? Math.round(100 * d3.mean(gs, (r) => r.t) / -d3.mean(ps, (r) => r.t)) / 100 : null,
+      esperanza_mes: Math.round(100 * d3.mean(rs, (r) => ((r.t + 1.36 * +r.tamano - +r.tamano) * 1.25 - 2.49 * +r.tamano))) / 100,
     }];
   },
 });
@@ -240,6 +301,37 @@ dash.calc('ultimas', {
     return all.slice(-25).reverse();
   },
 });
+
+dash.calc('calendario', {
+  title: 'Calendario por mes',
+  description: 'Días ganados, perdidos y neto con 1 ES por mes, del tipo de día y el modo elegidos.',
+  inputs: ['ops'],
+  fn: (ops) => d3.groups(window.W8.rows(ops, window.W8.cur()), (r) => r.fecha.slice(0, 7)).map(([k, g]) => ({
+    clave: k, anio: k.slice(0, 4), mes: +k.slice(5, 7), ganados: g.filter((r) => r.g).length, perdidos: g.filter((r) => !r.g).length,
+    neto: Math.round(d3.sum(g, (r) => r.u)) })),
+});
+
+dash.calc('dias_semana', {
+  title: 'Por día de la semana',
+  description: 'Operaciones, días ganados y perdidos, winrate, profit factor y neto con 1 ES por día de la semana.',
+  inputs: ['ops'],
+  fn: (ops) => d3.groups(window.W8.rows(ops, window.W8.cur()), (r) => new Date(r.fecha + 'T12:00:00Z').getUTCDay()).sort((a, b) => a[0] - b[0]).map(([k, g]) => ({
+    dia: window.W8.DIAS[k - 1] || String(k), ops: g.length, ganados: g.filter((r) => r.g).length, perdidos: g.filter((r) => !r.g).length,
+    winrate: Math.round(1000 * g.filter((r) => r.g).length / g.length) / 10, pf: window.W8.pf(g), neto: Math.round(d3.sum(g, (r) => r.u)) })),
+});
+
+dash.calc('salidas', {
+  title: 'Cómo terminaron las operaciones',
+  description: 'Cuántas operaciones terminaron en TP1 + TP2, stop, TP1 y stop, o al cierre, por contrato completo antes de costos.',
+  inputs: ['ops'],
+  fn: (ops) => {
+    const rs = window.W8.rows(ops, window.W8.cur());
+    const cat = (r) => { const raw = Math.round((r.t / +r.tamano + 1.36) * 100) / 100;
+      return raw === 45 ? ['TP1 + TP2', '+45'] : raw === -45 ? ['Stop completo', '−45'] : raw === -7.5 ? ['TP1 y luego stop', '−7.5'] : ['Cierre a las 15:59', 'variable']; };
+    return d3.groups(rs, (r) => cat(r)[0]).map(([k, g]) => ({ salida: k, ticks: cat(g[0])[1], veces: g.length, pct: Math.round(1000 * g.length / rs.length) / 10 }))
+      .sort((a, b) => b.veces - a.veces);
+  },
+});
 </script>
 
 
@@ -273,6 +365,46 @@ dash.calc('ultimas', {
   dash.draw('k-dd', field('caida', window.W8.usd));
   dash.draw('k-gp', field('ganancia_media', window.W8.usd));
   dash.draw('k-pp', field('perdida_media', window.W8.usd));
+
+
+  dash.draw('k-esp', field('esperanza_usd', (x) => (x >= 0 ? '+' : '−') + '$' + Math.abs(x).toFixed(2)));
+  dash.draw('k-espt', field('esperanza_ticks', (x) => (x >= 0 ? '+' : '') + x.toFixed(2)));
+  dash.draw('k-espr', field('esperanza_r', (x) => (x >= 0 ? '+' : '') + x.toFixed(3) + ' R'));
+  dash.draw('k-rr', field('rr', (x) => (x == null ? '—' : '1 : ' + x.toFixed(2))));
+  dash.draw('k-espm', field('esperanza_mes', (x) => (x >= 0 ? '+' : '−') + '$' + Math.abs(x).toFixed(2)));
+  dash.draw('sp-sl', (el) => { el.textContent = window.W8.SL + ' ticks · ' + (window.W8.SL / 4) + ' pts'; });
+  dash.draw('sp-tp1', (el) => { el.textContent = window.W8.TP1 + ' ticks · ' + (window.W8.TP1 / 4) + ' pts'; });
+  dash.draw('sp-tp2', (el) => { el.textContent = window.W8.TP2 + ' ticks · ' + (window.W8.TP2 / 4) + ' pts'; });
+  dash.draw('sp-rr', (el) => { el.textContent = '1 : ' + ((window.W8.TP1 + window.W8.TP2) / 2 / window.W8.SL).toFixed(1); });
+  dash.draw('cal', (el) => {
+    const d = dash.data('calendario');
+    el.classList.toggle('dash-skeleton', d.status === 'loading');
+    if (d.status !== 'ok') { el.replaceChildren(); return; }
+    const rows = d.data, max = d3.max(rows, (r) => Math.abs(r.neto)) || 1, anios = [...new Set(rows.map((r) => r.anio))].sort();
+    const tbl = document.createElement('table'), thead = document.createElement('thead'), hr = document.createElement('tr');
+    for (const h of ['Año', ...window.W8.MESES, 'Año 1 ES']) { const th = document.createElement('th'); th.textContent = h; hr.appendChild(th); }
+    thead.appendChild(hr); tbl.appendChild(thead);
+    const tb = document.createElement('tbody');
+    for (const a of anios) {
+      const tr = document.createElement('tr'), td0 = document.createElement('td'); td0.textContent = a; tr.appendChild(td0);
+      for (let m = 1; m <= 12; m++) {
+        const r = rows.find((x) => x.anio === a && x.mes === m), td = document.createElement('td');
+        if (r) {
+          td.className = 'c';
+          const pct = Math.round(15 + 60 * Math.min(1, Math.abs(r.neto) / max));
+          td.style.background = `color-mix(in srgb, var(${r.neto >= 0 ? '--color-ok' : '--color-bad'}) ${pct}%, transparent)`;
+          td.textContent = r.ganados + '-' + r.perdidos;
+          const sp = document.createElement('span'); sp.textContent = window.W8.usd(r.neto); td.appendChild(sp);
+          td.setAttribute('aria-label', `${window.W8.MESES[m - 1]} ${a}: ${r.ganados} ganados, ${r.perdidos} perdidos, ${window.W8.usd(r.neto)}`);
+        }
+        tr.appendChild(td);
+      }
+      const tot = document.createElement('td'), n = d3.sum(rows.filter((x) => x.anio === a), (x) => x.neto);
+      tot.className = 'tot ' + (n >= 0 ? 'ok' : 'bad'); tot.textContent = window.W8.usd(n); tr.appendChild(tot);
+      tb.appendChild(tr);
+    }
+    tbl.appendChild(tb); el.replaceChildren(tbl);
+  });
 
   dash.draw('selvar', (sel) => {
     sel.replaceChildren(...Object.entries(window.W8.REGLAS).map(([v, t]) => new Option(t, v)));
@@ -386,6 +518,8 @@ dash.calc('ultimas', {
   table('tb-anual', 'por_anio', [['anio'], ['ops'], ['winrate', f1], ['racha_ganadora'], ['racha_perdedora'], ['pf', f2, (r) => (r.pf != null && r.pf < 1 ? 'bad' : '')], ['neto', usd, sign('neto')]]);
   const pfc = (f) => (r) => (r[f] != null && r[f] < 1 ? 'bad' : '');
   table('tb-comp', 'comparar', [['version'], ['variante'], ['ops'], ['winrate', f1], ['equilibrio', (v) => (v == null ? '—' : v.toFixed(1))], ['racha_ganadora'], ['racha_perdedora'], ['pf', f2, pfc('pf')], ['pf_is', f2, pfc('pf_is')], ['pf_oos', f2, pfc('pf_oos')], ['neto', usd, sign('neto')]], (r) => r.clave === window.W8.ver() + ' ' + window.W8.cur());
+  table('tb-sal', 'salidas', [['salida'], ['ticks'], ['veces'], ['pct', f1]]);
+  table('tb-sem', 'dias_semana', [['dia'], ['ops'], ['ganados'], ['perdidos'], ['winrate', f1], ['pf', f2, (r) => (r.pf != null && r.pf < 1 ? 'bad' : '')], ['neto', usd, sign('neto')]]);
   table('tb-ult', 'ultimas', [['fecha'], ['contexto'], ['hora'], ['tipo'], ['dir'], ['stop_pts', (v) => (v === 1 ? 'completo' : 'medio')], ['ticks_netos', f2, sign('ticks_netos')], ['usd_1es', usd, sign('usd_1es')], ['racha']]);
 })();
 </script>
