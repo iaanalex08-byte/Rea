@@ -60,7 +60,7 @@ def resumen(x, ok, fechas):
 
 def main():
     rows = pickle.load(open('svp_senales.pkl', 'rb'))
-    S = pd.DataFrame([{k: v for k, v in r.items() if k != 'camino'} for r in rows])
+    S = pd.DataFrame([{k: v for k, v in r.items() if k not in ('camino', 'alt')} for r in rows])
     CAM = [r['camino'] for r in rows]
     stops = ['ext', 8, 16, 24, 32, 40]
     objs = ['poc', 'opuesto', '1R', '1.5R', '2R', '3R', 8, 16, 24, 40]

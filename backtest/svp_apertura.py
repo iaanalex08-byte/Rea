@@ -11,7 +11,7 @@ from optimizar_svp import evaluar, pf, IS_END
 from svp_final import rachas, lucid
 
 rows = pickle.load(open('svp_senales.pkl', 'rb'))
-S = pd.DataFrame([{k: v for k, v in r.items() if k != 'camino'} for r in rows]); CAM = [r['camino'] for r in rows]
+S = pd.DataFrame([{k: v for k, v in r.items() if k not in ('camino', 'alt')} for r in rows]); CAM = [r['camino'] for r in rows]
 g = S[(S.tf == 30) & (S.ref == 'ov') & S.tipo.isin(['upthrust', 'spring']) & (S.hora == '10:00') & (S.contexto != 'balance')]
 x, ok = evaluar(g, [CAM[i] for i in g.index], 'ext', '3R')
 t = g.assign(x=x)[ok].sort_values('fecha')

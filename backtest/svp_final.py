@@ -42,7 +42,7 @@ def lucid(u, target=3000, dd=2000):
 
 def main():
     rows = pickle.load(open('svp_senales.pkl', 'rb'))
-    S = pd.DataFrame([{k: v for k, v in r.items() if k != 'camino'} for r in rows])
+    S = pd.DataFrame([{k: v for k, v in r.items() if k not in ('camino', 'alt')} for r in rows])
     CAM = [r['camino'] for r in rows]
     elegidas = []
     for nombre, f in REGLAS.items():
