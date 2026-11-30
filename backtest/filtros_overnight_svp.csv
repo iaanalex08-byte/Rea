@@ -1,0 +1,46 @@
+regla,rasgo,valor,ops,gana%,PF,PF_18_22,PF_23_26,real
+A,Hora del extremo OV,Pre-apertura,111,36.0,1.51,2.91,0.94,False
+A,Hora del extremo OV,Londres,75,45.3,1.9,1.6,2.42,False
+A,Hora del extremo OV,Asia,25,32.0,1.41,1.61,0.75,False
+A,Tendencia del OV,en contra,111,38.7,1.55,1.89,1.31,False
+A,Tendencia del OV,lateral,89,38.2,1.52,2.1,1.0,False
+A,Tendencia del OV,a favor,11,45.5,3.3,2.7,6.31,False
+A,Forma del perfil OV,D,70,42.9,1.76,3.01,0.97,False
+A,Forma del perfil OV,en contra,107,40.2,1.72,1.61,1.84,False
+A,Forma del perfil OV,a favor,34,26.5,1.16,2.09,0.54,False
+A,Tamaño del OV vs ayer,grande,60,48.3,1.44,1.3,1.58,False
+A,Tamaño del OV vs ayer,medio,73,37.0,1.68,1.88,1.51,False
+A,Tamaño del OV vs ayer,chico,78,33.3,1.67,2.69,0.86,False
+A,Apertura vs área OV,dentro del área,144,36.8,1.47,1.89,1.06,False
+A,Apertura vs área OV,arriba del VAH,58,41.4,1.83,2.87,1.24,False
+A,Apertura vs área OV,abajo del VAL,9,55.6,3.31,0.62,6.0,False
+B,Hora del extremo OV,Londres,142,57.0,1.69,2.09,1.19,False
+B,Hora del extremo OV,Pre-apertura,147,51.7,1.28,1.93,0.89,False
+B,Hora del extremo OV,Asia,195,53.3,1.43,1.31,1.61,False
+B,Tendencia del OV,lateral,241,54.4,1.5,1.4,1.63,False
+B,Tendencia del OV,a favor,168,54.8,1.49,2.24,0.78,False
+B,Tendencia del OV,en contra,75,50.7,1.21,1.48,1.04,False
+B,Forma del perfil OV,en contra,133,52.6,1.34,1.48,1.19,False
+B,Forma del perfil OV,D,146,52.7,1.3,1.18,1.44,False
+B,Forma del perfil OV,a favor,205,55.6,1.65,2.24,1.0,False
+B,Tamaño del OV vs ayer,chico,133,50.4,1.23,1.45,0.98,False
+B,Tamaño del OV vs ayer,medio,148,58.1,1.75,1.76,1.73,False
+B,Tamaño del OV vs ayer,grande,203,53.2,1.42,1.8,1.07,False
+B,Apertura vs área OV,dentro del área,399,52.4,1.37,1.5,1.22,False
+B,Apertura vs área OV,abajo del VAL,40,60.0,1.67,4.55,0.89,False
+B,Apertura vs área OV,arriba del VAH,45,62.2,2.01,2.78,1.45,False
+C,Hora del extremo OV,Londres,66,45.5,1.44,1.59,1.23,False
+C,Hora del extremo OV,Asia,87,35.6,1.04,0.94,1.16,False
+C,Hora del extremo OV,Pre-apertura,61,55.7,2.66,2.16,3.97,False
+C,Tendencia del OV,lateral,108,41.7,1.27,1.36,1.16,False
+C,Tendencia del OV,a favor,22,36.4,1.69,3.97,0.3,False
+C,Tendencia del OV,en contra,84,50.0,1.91,1.46,3.09,False
+C,Forma del perfil OV,D,68,50.0,1.47,1.32,1.8,False
+C,Forma del perfil OV,a favor,78,39.7,1.65,1.37,2.07,False
+C,Forma del perfil OV,en contra,68,44.1,1.56,1.84,1.22,False
+C,Tamaño del OV vs ayer,chico,71,40.8,1.14,0.94,1.49,False
+C,Tamaño del OV vs ayer,grande,61,39.3,1.54,1.9,1.07,False
+C,Tamaño del OV vs ayer,medio,82,51.2,2.21,1.93,2.69,False
+C,Apertura vs área OV,dentro del área,154,42.9,1.47,1.41,1.56,False
+C,Apertura vs área OV,abajo del VAL,27,37.0,0.76,0.38,1.2,False
+C,Apertura vs área OV,arriba del VAH,33,57.6,3.46,3.04,6.02,False
