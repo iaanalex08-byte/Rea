@@ -1,20 +1,6 @@
 //@version=6
-// ════════════════════════════════════════════════════════════════════════════
-//  SVP RTH + OVERNIGHT  ·  Session Volume Profile (sesión americana y overnight)
-//  Réplica del SVP de TradingView con dos sesiones personalizadas:
-//      · Overnight (ETH)        18:00 - 09:30  America/New_York
-//      · Sesión americana (RTH) 09:30 - 17:00  America/New_York
-//  Entradas de cada sesión (igual que el SVP nativo):
-//      Volumen: Arriba/Abajo · Total · Delta
-//      Volumen del área de valor: 70
-//      Diseño de las filas: Número de filas · Tamaño de la fila: 100
-//      Ampliar POC / VAH / VAL a la derecha: desactivado
-//  Uso: futuros (ES, MES, NQ, MNQ…) en 30 min con horario extendido (ETH).
-// ════════════════════════════════════════════════════════════════════════════
-indicator("SVP RTH + Overnight", "SVP RTH/ON", overlay = true, max_polylines_count = 100,
-     max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500, max_bars_back = 5000)
+indicator("SVP RTH + Overnight", "SVP RTH/ON", overlay = true, max_polylines_count = 100, max_boxes_count = 500, max_lines_count = 500, max_labels_count = 500, max_bars_back = 5000)
 
-// ───────────────────────────── GENERAL ─────────────────────────────
 G0 = "General"
 tz        = input.string("America/New_York", "Zona horaria", group = G0)
 showLive  = input.bool(true, "Mostrar perfil en desarrollo (sesión actual)", group = G0)
@@ -23,7 +9,6 @@ EXT_NONE  = "Ninguna"
 EXT_NAKED = "Hasta que se toque (naked)"
 EXT_RIGHT = "Siempre a la derecha"
 
-// ───────────────────────────── OVERNIGHT ─────────────────────────────
 G1  = "Overnight (ETH) - Entradas"
 G1s = "Overnight (ETH) - Estilo"
 o_on      = input.bool(true, "Activar ON", group = G1)
@@ -56,7 +41,6 @@ o_bgCol   = input.color(color.new(#1E3A8A, 88), "Color fondo ON", group = G1s)
 o_lw      = input.int(2, "Grosor de líneas ON", minval = 1, maxval = 4, group = G1s)
 o_lbl     = input.bool(false, "Mostrar etiquetas ON", group = G1s)
 
-// ───────────────────────────── RTH ─────────────────────────────
 G2  = "Sesion americana (RTH) - Entradas"
 G2s = "Sesion americana (RTH) - Estilo"
 r_on      = input.bool(true, "Activar RTH", group = G2)
@@ -89,7 +73,6 @@ r_bgCol   = input.color(color.new(#1B5E20, 88), "Color fondo RTH", group = G2s)
 r_lw      = input.int(2, "Grosor de líneas RTH", minval = 1, maxval = 4, group = G2s)
 r_lbl     = input.bool(false, "Mostrar etiquetas RTH", group = G2s)
 
-// ───────────────────────────── TIPOS ─────────────────────────────
 type Cfg
     bool   enabled
     string name
@@ -98,7 +81,7 @@ type Cfg
     int    vaPct
     bool   byTicks
     int    rsize
-    array<bool> extOn     // POC, VAH, VAL
+    array<bool> extOn
     string extMode
     int    keep
     int    widthPct
@@ -132,15 +115,13 @@ type Prof
     float bot
     array<polyline> pl
     array<box>   bx
-    array<line>  ln     // 0 POC · 1 VAH · 2 VAL · 3 High · 4 Low
+    array<line>  ln
     array<label> lb
-    array<bool>  live   // nivel extendiéndose (naked) aún sin tocar
+    array<bool>  live
 
 newProf(int b) =>
-    Prof.new(array.new<float>(), array.new<float>(), array.new<float>(), array.new<bool>(), b, b,
-         na, na, na, na, na, array.new<polyline>(), array.new<box>(), array.new<line>(), array.new<label>(), array.new<bool>())
+    Prof.new(array.new<float>(), array.new<float>(), array.new<float>(), array.new<bool>(), b, b, na, na, na, na, na, array.new<polyline>(), array.new<box>(), array.new<line>(), array.new<label>(), array.new<bool>())
 
-// ───────────────────────────── CÁLCULO ─────────────────────────────
 method clear(Prof p) =>
     for x in p.pl
         x.delete()
@@ -156,8 +137,6 @@ method clear(Prof p) =>
     p.lb.clear()
     p.live.clear()
 
-// Reparte el volumen de cada vela entre las filas que toca (proporcional al rango),
-// separando volumen alcista/bajista. Value Area = expansión desde el POC.
 method calc(Prof p, Cfg c) =>
     float top = p.hi.max()
     float bot = p.lo.min()
@@ -208,8 +187,6 @@ method calc(Prof p, Cfg c) =>
     p.val := bot + loI * step
     [tot, upv, step, loI, hiI]
 
-// ───────────────────────────── DIBUJO ─────────────────────────────
-// Histograma como polígono relleno (filas a..b) → admite 100+ filas sin límite de cajas
 method poly(Prof p, int x0, bool right, float step, array<int> w, int a, int b, color col) =>
     if b >= a
         pts = array.new<chart.point>()
@@ -228,8 +205,7 @@ method addLevel(Prof p, Cfg c, bool show, float y, color col, string txt, bool f
         bool extR = finished and ext and c.extMode == EXT_RIGHT
         ln := line.new(p.t0, y, p.t1, y, color = col, width = c.lw, extend = extR ? extend.right : extend.none)
         if c.labels
-            lb := label.new(p.t1, y, c.name + " " + txt + "  " + str.tostring(y, format.mintick),
-                 style = label.style_label_left, color = color.new(color.black, 100), textcolor = col, size = lblSize)
+            lb := label.new(p.t1, y, c.name + " " + txt + "  " + str.tostring(y, format.mintick), style = label.style_label_left, color = color.new(color.black, 100), textcolor = col, size = lblSize)
     p.ln.push(ln)
     p.lb.push(lb)
     p.live.push(show and finished and ext and c.extMode == EXT_NAKED)
@@ -266,7 +242,6 @@ method draw(Prof p, Cfg c, bool finished) =>
                 wTot.set(j, int(math.round(maxW * tot.get(j) / mx)))
                 wAlt.set(j, int(math.round(maxW * upv.get(j) / mx)))
             bool ud = c.vtype == "Arriba/Abajo"
-            // capa total (en "Arriba/Abajo" es el color bajista; el alcista se pinta encima)
             p.poly(x0, c.right, step, wTot, 0, loI - 1,   ud ? c.dn   : c.up)
             p.poly(x0, c.right, step, wTot, loI, hiI,     ud ? c.dnVa : c.upVa)
             p.poly(x0, c.right, step, wTot, hiI + 1, n - 1, ud ? c.dn : c.up)
@@ -293,7 +268,6 @@ method extendLevels(Prof p) =>
             if high >= y and low <= y
                 p.live.set(i, false)
 
-// ───────────────────────────── MOTOR POR SESIÓN ─────────────────────────────
 runSession(Cfg c) =>
     var Prof cur = na
     var array<Prof> done = array.new<Prof>()
@@ -321,15 +295,10 @@ runSession(Cfg c) =>
     if barstate.islast and showLive and inS and not na(cur) and cur.hi.size() > 0
         cur.draw(c, false)
     Prof last = done.size() > 0 ? done.last() : na
-    [inS, na(last) ? na : last.poc, na(last) ? na : last.vah, na(last) ? na : last.val,
-     na(last) ? na : last.top, na(last) ? na : last.bot]
+    [inS, na(last) ? na : last.poc, na(last) ? na : last.vah, na(last) ? na : last.val, na(last) ? na : last.top, na(last) ? na : last.bot]
 
-onCfg = Cfg.new(o_on, "ON", o_sess, o_vtype, o_va, o_rmode == "Ticks por fila", o_rsize,
-     array.from(o_extPoc, o_extVah, o_extVal), o_ext, o_keep, o_width, o_place == "Derecha",
-     o_upVa, o_dnVa, o_up, o_dn, o_poc, o_pocCol, o_vaLn, o_vaLnCol, o_hl, o_hlCol, o_box, o_boxCol, o_lw, o_lbl)
-rthCfg = Cfg.new(r_on, "RTH", r_sess, r_vtype, r_va, r_rmode == "Ticks por fila", r_rsize,
-     array.from(r_extPoc, r_extVah, r_extVal), r_ext, r_keep, r_width, r_place == "Derecha",
-     r_upVa, r_dnVa, r_up, r_dn, r_poc, r_pocCol, r_vaLn, r_vaLnCol, r_hl, r_hlCol, r_box, r_boxCol, r_lw, r_lbl)
+onCfg = Cfg.new(o_on, "ON", o_sess, o_vtype, o_va, o_rmode == "Ticks por fila", o_rsize, array.from(o_extPoc, o_extVah, o_extVal), o_ext, o_keep, o_width, o_place == "Derecha", o_upVa, o_dnVa, o_up, o_dn, o_poc, o_pocCol, o_vaLn, o_vaLnCol, o_hl, o_hlCol, o_box, o_boxCol, o_lw, o_lbl)
+rthCfg = Cfg.new(r_on, "RTH", r_sess, r_vtype, r_va, r_rmode == "Ticks por fila", r_rsize, array.from(r_extPoc, r_extVah, r_extVal), r_ext, r_keep, r_width, r_place == "Derecha", r_upVa, r_dnVa, r_up, r_dn, r_poc, r_pocCol, r_vaLn, r_vaLnCol, r_hl, r_hlCol, r_box, r_boxCol, r_lw, r_lbl)
 
 [oIn, oPoc, oVah, oVal, oHi, oLo] = runSession(onCfg)
 [rIn, rPoc, rVah, rVal, rHi, rLo] = runSession(rthCfg)
@@ -337,10 +306,8 @@ rthCfg = Cfg.new(r_on, "RTH", r_sess, r_vtype, r_va, r_rmode == "Ticks por fila"
 bgcolor(o_bg and oIn ? o_bgCol : r_bg and rIn ? r_bgCol : na, title = "Fondo de sesión")
 
 if barstate.islast and not timeframe.isintraday
-    label.new(bar_index, high, "SVP RTH/ON: usa un marco intradía (ej. 30 min)", style = label.style_label_down,
-         color = color.orange, textcolor = color.black)
+    label.new(bar_index, high, "SVP RTH/ON: usa un marco intradía (ej. 30 min)", style = label.style_label_down, color = color.orange, textcolor = color.black)
 
-// ───────────────────────────── VALORES Y ALERTAS ─────────────────────────────
 plot(rPoc, "RTH POC previo", display = display.data_window)
 plot(rVah, "RTH VAH previo", display = display.data_window)
 plot(rVal, "RTH VAL previo", display = display.data_window)
