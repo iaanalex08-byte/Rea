@@ -149,7 +149,7 @@
 
   <section class="w8-sec" id="comparar">
     <h2>Las tres formas de operar</h2>
-    <p class="w8-note">Cada tipo de día y el total en los cuatro modos. La fila en negritas es la que estás viendo.</p>
+    <p class="w8-note">Cada tipo de día y el total en los cinco modos. La fila en negritas es la que estás viendo.</p>
     <div class="w8-tw">
       <table data-source="comparar" data-row-key="clave">
         <thead><tr><th data-field="version">Modo</th><th data-field="variante">Tipo de día</th><th data-field="ops">Operaciones</th><th data-field="winrate">Winrate %</th><th data-field="equilibrio">Necesita %</th><th data-field="racha_ganadora">Mejor racha</th><th data-field="racha_perdedora">Peor racha</th><th data-field="pf">Profit factor</th><th data-field="pf_is">PF 2018–22</th><th data-field="pf_oos">PF 2023–26</th><th data-field="neto">Neto 1 ES</th></tr></thead>
@@ -178,6 +178,7 @@
     <p>Entrada a las 9:12 de la Ciudad de México todos los días (10:12 de Nueva York en el invierno de EE. UU., 11:12 en verano), al cierre de la vela de 3 minutos. Dirección por la EMA 20 de 3 minutos. Stop de 45 ticks, la mitad sale en 30 ticks y la otra mitad en 60, sin break-even, cierre a las 15:59 de Nueva York.</p>
     <p>Con la regla del perfil: si en la última hora (20 velas de 3 minutos) hubo un BOS en contra de la EMA, se opera al revés, a favor del BOS, con tamaño completo. Si no, y el perfil overnight está en contra (el área de valor del overnight está en desequilibrio del otro lado o la entrada está fuera de esa área del lado contrario), se opera a favor de la EMA con medio tamaño. Los demás días, a favor de la EMA con tamaño completo.</p>
     <p>Regla del perfil + break-even: la misma regla, pero al tocar TP1 el stop de la otra mitad pasa al precio de entrada.</p>
+    <p>Regla del perfil · 45 / 30 / 160 con break-even: la misma regla, con TP2 en 160 ticks (40 puntos) y el stop de la otra mitad al precio de entrada al tocar TP1. Salió de la búsqueda de 1,060 combinaciones de stop y objetivo como la de más winrate sin perder profit factor.</p>
     <p>Todos los días a favor de la EMA: sin perfil ni BOS. Solo días buenos: se saltan los días con BOS en contra, perfil en contra o con los dos extremos del overnight ya rotos antes de entrar.</p>
     <p>Perfil overnight de 18:00 a 9:30 de Nueva York, con área de valor de 70 %. Si una vela toca el stop y el objetivo, cuenta el stop. Costos de ES: 1 tick más $4.50 por contrato. Resultados por contrato: los días de medio tamaño cuentan la mitad.</p>
   </details>
@@ -186,7 +187,7 @@
 <script>
 window.W8 = {
   REGLAS: { todas: 'Todos los días', Normal: 'Días normales', 'BOS en contra': 'Días con BOS en contra', 'Perfil en contra': 'Días con perfil overnight en contra' },
-  VERS: { regla: 'Todos los días con la regla del perfil', regla_be: 'Regla del perfil + break-even al tocar TP1', base: 'Todos los días a favor de la EMA', buenos: 'Solo días buenos' },
+  VERS: { regla: 'Todos los días con la regla del perfil', regla_be: 'Regla del perfil + break-even al tocar TP1', regla_be160: 'Regla del perfil · 45 / 30 / 160 con break-even', base: 'Todos los días a favor de la EMA', buenos: 'Solo días buenos' },
   cur() { const v = dash.params().regla; return window.W8.REGLAS[v] ? v : 'todas'; },
   ver() { const v = dash.params().version; return window.W8.VERS[v] ? v : 'regla'; },
   rows(ops, v, ver) { const w = ver || window.W8.ver(); return ops.filter((r) => r.version === w && (v === 'todas' || r.regla === v)).map((r) => ({ ...r, t: +r.ticks_netos, u: +r.usd_1es, g: r.gana === '1' })); },
@@ -203,6 +204,7 @@ window.W8 = {
   eq(rs) { const gs = rs.filter((r) => r.t > 0), ps = rs.filter((r) => r.t <= 0); if (!gs.length || !ps.length) return null; const a = d3.mean(gs, (r) => r.t), b = -d3.mean(ps, (r) => r.t); return Math.round(1000 * b / (a + b)) / 10; },
   usd: d3.format('$,.0f'),
   SL: 45, TP1: 30, TP2: 60,
+  tp2() { return window.W8.ver() === 'regla_be160' ? 160 : window.W8.TP2; },
   MESES: ['Ene', 'Feb', 'Mar', 'Abr', 'May', 'Jun', 'Jul', 'Ago', 'Sep', 'Oct', 'Nov', 'Dic'],
   DIAS: ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes'],
   tip(el) {
@@ -279,12 +281,12 @@ dash.calc('curva', {
 
 dash.calc('comparar', {
   title: 'Todos los días contra selectivo',
-  description: 'Operaciones, winrate, winrate necesario, rachas, profit factor por periodo y neto con 1 ES de cada tipo de día y del total, en los cuatro modos.',
+  description: 'Operaciones, winrate, winrate necesario, rachas, profit factor por periodo y neto con 1 ES de cada tipo de día y del total, en los cinco modos.',
   inputs: ['ops'],
-  fn: (ops) => ['regla', 'regla_be', 'base', 'buenos'].flatMap((ver) => ['Normal', 'BOS en contra', 'Perfil en contra', 'todas'].map((v) => {
+  fn: (ops) => ['regla', 'regla_be', 'regla_be160', 'base', 'buenos'].flatMap((ver) => ['Normal', 'BOS en contra', 'Perfil en contra', 'todas'].map((v) => {
     const rs = window.W8.rows(ops, v, ver), s = window.W8.streaks(rs);
     if (!rs.length) return null;
-    return { clave: ver + ' ' + v, version: { regla: 'Con la regla', regla_be: 'Regla + BE', base: 'Solo EMA', buenos: 'Solo días buenos' }[ver], variante: v === 'todas' ? 'Total' : v, ops: rs.length, winrate: Math.round(1000 * rs.filter((r) => r.g).length / rs.length) / 10,
+    return { clave: ver + ' ' + v, version: { regla: 'Con la regla', regla_be: 'Regla + BE', regla_be160: '45/30/160 + BE', base: 'Solo EMA', buenos: 'Solo días buenos' }[ver], variante: v === 'todas' ? 'Total' : v, ops: rs.length, winrate: Math.round(1000 * rs.filter((r) => r.g).length / rs.length) / 10,
       equilibrio: window.W8.eq(rs), racha_ganadora: s.bw, racha_perdedora: s.bl, pf: window.W8.pf(rs),
       pf_is: window.W8.pf(rs.filter((r) => r.fecha <= '2022-12-31')), pf_oos: window.W8.pf(rs.filter((r) => r.fecha > '2022-12-31')),
       neto: Math.round(d3.sum(rs, (r) => r.u)) };
@@ -328,7 +330,7 @@ dash.calc('salidas', {
   fn: (ops) => {
     const rs = window.W8.rows(ops, window.W8.cur());
     const cat = (r) => { const raw = Math.round((r.t / +r.tamano + 1.36) * 100) / 100;
-      return raw === 45 ? ['TP1 + TP2', '+45'] : raw === -45 ? ['Stop completo', '−45'] : raw === -7.5 ? ['TP1 y luego stop', '−7.5'] : raw === 15 ? ['TP1 y luego break-even', '+15'] : ['Cierre a las 15:59', 'variable']; };
+      return raw === 45 ? ['TP1 + TP2', '+45'] : raw === 95 ? ['TP1 + TP2', '+95'] : raw === -45 ? ['Stop completo', '−45'] : raw === -7.5 ? ['TP1 y luego stop', '−7.5'] : raw === 15 ? ['TP1 y luego break-even', '+15'] : ['Cierre a las 15:59', 'variable']; };
     return d3.groups(rs, (r) => cat(r)[0]).map(([k, g]) => ({ salida: k, ticks: cat(g[0])[1], veces: g.length, pct: Math.round(1000 * g.length / rs.length) / 10 }))
       .sort((a, b) => b.veces - a.veces);
   },
@@ -375,8 +377,8 @@ dash.calc('salidas', {
   dash.draw('k-espm', field('esperanza_mes', (x) => (x >= 0 ? '+' : '−') + '$' + Math.abs(x).toFixed(2)));
   dash.draw('sp-sl', (el) => { el.textContent = window.W8.SL + ' ticks · ' + (window.W8.SL / 4) + ' pts'; });
   dash.draw('sp-tp1', (el) => { el.textContent = window.W8.TP1 + ' ticks · ' + (window.W8.TP1 / 4) + ' pts'; });
-  dash.draw('sp-tp2', (el) => { el.textContent = window.W8.TP2 + ' ticks · ' + (window.W8.TP2 / 4) + ' pts'; });
-  dash.draw('sp-rr', (el) => { el.textContent = '1 : ' + ((window.W8.TP1 + window.W8.TP2) / 2 / window.W8.SL).toFixed(1); });
+  dash.draw('sp-tp2', (el) => { el.textContent = window.W8.tp2() + ' ticks · ' + (window.W8.tp2() / 4) + ' pts'; });
+  dash.draw('sp-rr', (el) => { el.textContent = '1 : ' + ((window.W8.TP1 + window.W8.tp2()) / 2 / window.W8.SL).toFixed(1); });
   dash.draw('cal', (el) => {
     const d = dash.data('calendario');
     el.classList.toggle('dash-skeleton', d.status === 'loading');
